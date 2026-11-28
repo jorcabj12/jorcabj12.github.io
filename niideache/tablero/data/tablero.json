@@ -1,6 +1,6 @@
 {
- "actualizado": "28/11 14:40",
- "stats": "Suscriptores: 24 | Vistas de Shorts (90 días): 39.776\nNivel 1 (fans): 500 subs [4%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "28/11 17:47",
+ "stats": "Suscriptores: 24 | Vistas de Shorts (90 días): 42.450\nNivel 1 (fans): 500 subs [4%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-11-28",
@@ -45,8 +45,8 @@
    "fecha": "2026-11-28",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Los 5 símbolos de la etiqueta de tu ropa (y el truco con Claude) #shorts",
+   "caption": "Tu ropa tiene 5 símbolos: tina = lavado, triángulo = lavandina, cuadrado = secado, plancha y círculo = tintorería. Tres puntos en la plancha = 200°. Cruz encima = NO. Truco: foto a la etiqueta → Claude te dice cómo lavarla sin arruinarla. ¿Qué prenda arruinaste vos? 👇 #claude #inteligenciaartificial #ropa #tipsdecasa #niideache",
    "guion": "Tu remera tiene cinco dibujitos que casi nadie sabe leer. Tina es lavado, triángulo lavandina, cuadrado secado. La plancha es planchar y el círculo, tintorería. Cada punto, más calor: tres en la plancha son doscientos grados. Una cruz encima: ni se te ocurra. El truco: foto a la etiqueta, se la pasás a Claude y te dice cómo lavarla sin arruinarla.",
    "estilo": "tipográfico",
    "panel": {
@@ -74,11 +74,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-11-28-b.mp4"
   },
   {
    "fecha": "2026-11-28",
