@@ -1,13 +1,13 @@
 {
- "actualizado": "28/11 08:53",
+ "actualizado": "28/11 11:48",
  "stats": "Suscriptores: 24 | Vistas de Shorts (90 días): 39.776\nNivel 1 (fans): 500 subs [4%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-11-28",
    "slot": "a",
    "hora": "13:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Qatar: el GP donde los pilotos vomitaron 🥵 #shorts",
+   "caption": "Hoy Colapinto clasifica en Qatar 🏎️ En 2023 esa carrera fue un horno: +30° de noche y casi 50° adentro del auto 🥵 Ocon vomitó en el casco, Sargeant abandonó y Stroll casi se desmaya. Por eso ahora se corre en noviembre. ¿Vos aguantarías? #f1 #colapinto #qatargp #niideache",
    "guion": "Hoy Colapinto clasifica en Qatar, donde en dos mil veintitrés los pilotos terminaron vomitando. De noche, más de treinta grados y humedad pegajosa. Adentro del auto, casi cincuenta. Ocon vomitó en el casco en la vuelta quince. Sargeant abandonó y Stroll casi se desmaya. Un piloto puede perder tres kilos de sudor. Por eso ahora se corre en noviembre.",
    "estilo": "pixel noche",
    "panel": {
@@ -35,11 +35,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-11-28-a.mp4"
   },
   {
    "fecha": "2026-11-28",
