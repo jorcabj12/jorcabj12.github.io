@@ -1,6 +1,6 @@
 {
- "actualizado": "28/11 17:47",
- "stats": "Suscriptores: 24 | Vistas de Shorts (90 días): 42.450\nNivel 1 (fans): 500 subs [4%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "28/11 19:46",
+ "stats": "Suscriptores: 25 | Vistas de Shorts (90 días): 42.450\nNivel 1 (fans): 500 subs [5%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-11-28",
@@ -74,7 +74,7 @@
      }
     ]
    },
-   "estado": "listo",
+   "estado": "publicado YouTube: https://youtube.com/shorts/QhKG2Fd4iOs | Instagram: https://www.instagram.com/reel/DgTS8kNC_A9/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -84,40 +84,32 @@
    "fecha": "2026-11-28",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Los electrones del cable de tu cargador van más lentos que una tortuga. Avanzan menos de un milímetro por segundo. Para cruzar un metro tardarían horas. Y con la corriente alterna van y vienen cincuenta veces por segundo. O sea, nunca llegan a tu celular. Lo que vuela casi a la velocidad de la luz es el empujón, como una fila de bolitas.",
+   "titulo": "Tu corazón llena 40 bañeras por día 🫀 #shorts",
+   "caption": "Tu corazón late unas 100.000 veces por día y bombea más de 7.000 litros: 40 bañeras 🫀 En 80 años, casi 3.000 millones de latidos y más de 80 piletas olímpicas. ¿Lo sabías? #corazon #cuerpohumano #ciencia #niideache",
+   "guion": "Tu corazón late unas cien mil veces por día. Más de setenta por minuto, sin un solo descanso. Y en cada latido empuja unos setenta mililitros de sangre. Al día bombea más de siete mil litros. Es como llenar cuarenta bañeras. En ochenta años late casi tres mil millones de veces: más de ochenta piletas olímpicas.",
    "estilo": "isométrico",
    "panel": {
     "ganchos": [
      {
-      "texto": "Los electrones del cable de tu cargador van más lentos que una tortuga.",
-      "puntaje": 4.35,
-      "frena": 4.5,
-      "entero": 4.3,
-      "comenta": 4.25
+      "texto": "Tu corazón late unas cien mil veces por día.",
+      "puntaje": 4.1
      },
      {
-      "texto": "La electricidad que carga tu celular nunca llega a tu celular.",
-      "puntaje": 4.18,
-      "frena": 4.3,
-      "entero": 4.1,
-      "comenta": 4.14
+      "texto": "Tu corazón llena cuarenta bañeras por día.",
+      "puntaje": 4.0
      },
      {
-      "texto": "¿Qué pasa adentro de la pared cuando cargás el celular?",
-      "puntaje": 3.97,
-      "frena": 4.1,
-      "entero": 3.9,
-      "comenta": 3.91
+      "texto": "¿Cuántas veces late tu corazón en toda tu vida?",
+      "puntaje": 3.7
      }
-    ]
+    ],
+    "nota": "Reel de respaldo armado a las 19:40 (el propuesto repetía el tema de los electrones del 14/11)."
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-11-28-d.mp4"
   },
   {
    "fecha": "2026-11-27",
