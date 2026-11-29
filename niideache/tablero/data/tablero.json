@@ -1,6 +1,6 @@
 {
- "actualizado": "29/11 15:00",
- "stats": "Suscriptores: 26 | Vistas de Shorts (90 días): 42.450\nNivel 1 (fans): 500 subs [5%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "29/11 17:45",
+ "stats": "Suscriptores: 26 | Vistas de Shorts (90 días): 44.836\nNivel 1 (fans): 500 subs [5%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-11-29",
@@ -45,8 +45,8 @@
    "fecha": "2026-11-29",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "El punto más lejos del centro de la Tierra NO es el Everest #shorts",
+   "caption": "La cima del Everest no es el punto más lejos del centro de la Tierra 🌍 Es la del Chimborazo, en Ecuador: la Tierra es panzona y esa montaña queda 2 km más afuera. ¿Lo sabías? 🐶❓ #everest #chimborazo #geografia #niideache",
    "guion": "La cima del Everest no es el punto más lejos del centro de la Tierra. Es la del Chimborazo, en Ecuador, dos mil quinientos metros más bajo. El truco: la Tierra es panzona. En el ecuador, el radio es veintiún kilómetros más largo que en los polos. Y el Chimborazo está casi sobre el ecuador. Por eso su cima está dos kilómetros más lejos del centro.",
    "estilo": "flat vector",
    "panel": {
@@ -74,11 +74,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "producido",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-11-29-b.mp4"
   },
   {
    "fecha": "2026-11-29",
