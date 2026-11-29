@@ -1,7 +1,124 @@
 {
- "actualizado": "29/11 04:44",
+ "actualizado": "29/11 09:06",
  "stats": "Suscriptores: 25 | Vistas de Shorts (90 días): 42.450\nNivel 1 (fans): 500 subs [5%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-11-29",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Hoy Colapinto larga catorce en Qatar: ahí se hizo la parada en boxes récord. McLaren le cambió las cuatro ruedas a Norris en un segundo y ochenta. Unos veinte mecánicos, una tarea cada uno. En ese tiempo, un F1 a fondo hace ciento cincuenta metros. Vos, para cambiar una sola rueda, tardás un cuarto de hora. Quinientas veces más. Y eran cuatro.",
+   "estilo": "comic",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Hoy Colapinto larga catorce en Qatar: ahí se hizo la parada en boxes récord.",
+      "puntaje": 4.31,
+      "frena": 4.4,
+      "entero": 4.2,
+      "comenta": 4.33
+     },
+     {
+      "texto": "Cuatro ruedas cambiadas en un segundo y ochenta.",
+      "puntaje": 4.12,
+      "frena": 4.3,
+      "entero": 4.0,
+      "comenta": 4.06
+     },
+     {
+      "texto": "¿Cuánto tardás en cambiar una rueda? Ellos, cuatro en 1,8 segundos.",
+      "puntaje": 4.0,
+      "frena": 4.0,
+      "entero": 3.9,
+      "comenta": 4.1
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-11-29",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "La cima del Everest no es el punto más lejos del centro de la Tierra. Es la del Chimborazo, en Ecuador, dos mil quinientos metros más bajo. El truco: la Tierra es panzona. En el ecuador, el radio es veintiún kilómetros más largo que en los polos. Y el Chimborazo está casi sobre el ecuador. Por eso su cima está dos kilómetros más lejos del centro.",
+   "estilo": "flat vector",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "La cima del Everest no es el punto más lejos del centro de la Tierra.",
+      "puntaje": 4.22,
+      "frena": 4.3,
+      "entero": 4.2,
+      "comenta": 4.16
+     },
+     {
+      "texto": "El lugar más cerca del espacio no es el Everest.",
+      "puntaje": 4.08,
+      "frena": 4.2,
+      "entero": 4.0,
+      "comenta": 4.04
+     },
+     {
+      "texto": "Hay una montaña más alta que el Everest, según cómo midas.",
+      "puntaje": 3.9,
+      "frena": 4.0,
+      "entero": 3.8,
+      "comenta": 3.9
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-11-29",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Hablando sos cuatro veces más rápido que tipeando en el celu. Tipeando hacemos unas treinta y seis palabras por minuto. Hablando, unas ciento cincuenta. Truco: en la app de Claude tocá el micrófono y largá todo, como un audio. Después pedile: ordená esto en una lista, o pasalo a un mail. Un minuto hablando vale cuatro de tipear.",
+   "estilo": "minimal negro",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Hablando sos cuatro veces más rápido que tipeando en el celu.",
+      "puntaje": 3.95,
+      "frena": 4.0,
+      "entero": 3.9,
+      "comenta": 3.95
+     },
+     {
+      "texto": "Dejá de tipear: mandale un audio a Claude.",
+      "puntaje": 3.82,
+      "frena": 3.9,
+      "entero": 3.7,
+      "comenta": 3.86
+     },
+     {
+      "texto": "¿Cuántas palabras por minuto tipeás en el celu? Menos de 40.",
+      "puntaje": 3.7,
+      "frena": 3.8,
+      "entero": 3.6,
+      "comenta": 3.7
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-11-28",
    "slot": "a",
