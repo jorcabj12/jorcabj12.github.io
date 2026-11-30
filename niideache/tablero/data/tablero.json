@@ -1,7 +1,124 @@
 {
- "actualizado": "29/11 21:30",
- "stats": "Suscriptores: 26 | Vistas de Shorts (90 días): 44.836\nNivel 1 (fans): 500 subs [5%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "30/11 08:52",
+ "stats": "Suscriptores: 27 | Vistas de Shorts (90 días): 44.836\nNivel 1 (fans): 500 subs [5%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-11-30",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Dos de cada tres satélites que funcionan son de una sola empresa. Hay unos diecisiete mil activos. Más de once mil son de Starlink, la internet de Elon Musk. Vuelan a veintisiete mil kilómetros por hora. Buenos Aires a Mendoza en dos minutos. La vuelta al mundo, en hora y media. ¿Viste de noche una fila de lucecitas? Son ellos.",
+   "estilo": "glow sketch",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Dos de cada tres satélites que funcionan son de una sola empresa.",
+      "puntaje": 4.07,
+      "frena": 4.2,
+      "entero": 4.0,
+      "comenta": 4.0
+     },
+     {
+      "texto": "Esa fila de lucecitas que viste de noche no era un ovni.",
+      "puntaje": 3.93,
+      "frena": 4.1,
+      "entero": 3.7,
+      "comenta": 4.0
+     },
+     {
+      "texto": "Hay un satélite que va de Buenos Aires a Mendoza en dos minutos.",
+      "puntaje": 3.8,
+      "frena": 4.0,
+      "entero": 3.8,
+      "comenta": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-11-30",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Este juego nadie lo pudo terminar con el ciento noventa y seis. Dalo vuelta y sumá: cincuenta y siete más setenta y cinco, ciento treinta y dos. Otra vez: trescientos sesenta y tres. Capicúa, ganaste. El ciento noventa y seis, nunca. Una compu hizo mil millones de vueltas. Ni un capicúa. Y nadie demostró que no llegue.",
+   "estilo": "pizarrón",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Este juego nadie lo pudo terminar con el ciento noventa y seis.",
+      "puntaje": 4.13,
+      "frena": 4.1,
+      "entero": 4.1,
+      "comenta": 4.2
+     },
+     {
+      "texto": "Hay un número de tres cifras que ninguna computadora pudo domar.",
+      "puntaje": 3.8,
+      "frena": 3.9,
+      "entero": 3.8,
+      "comenta": 3.7
+     },
+     {
+      "texto": "Pensá un número, dalo vuelta y sumalo. Casi siempre ganás.",
+      "puntaje": 3.8,
+      "frena": 3.8,
+      "entero": 3.7,
+      "comenta": 3.9
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-11-30",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Tu currículum tiene siete segundos para convencer. Un estudio siguió la mirada de reclutadores: siete coma cuatro segundos. Leen nombre, puesto, fechas y estudios. Lo demás, ni lo ven. Truco: pegale a Claude tu CV y el aviso. Pedile que reordene para que lo que pide el aviso quede arriba. Sin inventar nada: lo mismo, mejor ordenado.",
+   "estilo": "Lego",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Tu currículum tiene siete segundos para convencer.",
+      "puntaje": 3.93,
+      "frena": 4.1,
+      "entero": 3.9,
+      "comenta": 3.8
+     },
+     {
+      "texto": "Nadie lee tu CV: lo miran siete segundos.",
+      "puntaje": 3.9,
+      "frena": 4.0,
+      "entero": 3.8,
+      "comenta": 3.9
+     },
+     {
+      "texto": "Pegale tu CV a Claude y pedile esto.",
+      "puntaje": 3.57,
+      "frena": 3.6,
+      "entero": 3.6,
+      "comenta": 3.5
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-11-29",
    "slot": "a",
@@ -227,123 +344,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-11-28-d.mp4"
-  },
-  {
-   "fecha": "2026-11-27",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "Black Friday: US$ 137.000 por segundo 💸 #shorts",
-   "caption": "Hoy es Black Friday 💸 En EE.UU. se gastan unos US$ 137.000 por segundo (US$ 11.800 millones online en un día). ¿Y el nombre? No es por el 'rojo al negro': se lo puso la policía de Filadelfia por el caos de tránsito 🚓 ¿Vos comprás algo hoy? #blackfriday #compras #historia #niideache",
-   "guion": "Hoy es Black Friday: en Estados Unidos se gastan casi ciento cuarenta mil dólares por segundo. El año pasado fueron once mil ochocientos millones online, en un solo día. Mientras mirás esto, más de tres millones. ¿Y el nombre? No es por las cuentas que pasan del rojo al negro. Se lo puso la policía de Filadelfia, por el caos de autos y gente.",
-   "estilo": "pizarrón",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Hoy es Black Friday: en Estados Unidos se gastan 140 mil dólares por segundo.",
-      "puntaje": 4.31,
-      "frena": 4.4,
-      "entero": 4.2,
-      "comenta": 4.33
-     },
-     {
-      "texto": "Hoy es Black Friday, y su nombre no significa lo que te contaron.",
-      "puntaje": 4.12,
-      "frena": 4.2,
-      "entero": 4.0,
-      "comenta": 4.16
-     },
-     {
-      "texto": "Mientras ves este reel se gastan 3 millones de dólares.",
-      "puntaje": 4.05,
-      "frena": 4.3,
-      "entero": 3.8,
-      "comenta": 4.05
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/h0jzjT20f18 | Instagram: https://www.instagram.com/reel/DgQFAYuhH-m/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-11-27-a.mp4"
-  },
-  {
-   "fecha": "2026-11-27",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "El largo ideal de un mail (y cómo lograrlo con Claude) #shorts",
-   "caption": "Los mails de 50 a 125 palabras son los más respondidos: más de la mitad recibe respuesta (análisis de +40 millones de mails). Truco: pegá tu borrador en Claude, pedile menos de 100 palabras con el pedido arriba y que te diga qué sacó. ¿Qué mail te cuesta más? 👇 #claude #inteligenciaartificial #productividad #mails #niideache",
-   "guion": "Los mails de cincuenta a ciento veinticinco palabras son los más respondidos. Más de la mitad recibe respuesta, en un análisis de cuarenta millones de mails. Más largos, peor. Truco: escribilo como te salga y pegáselo a Claude. Pedile menos de cien palabras, con el pedido arriba. Y que te diga qué sacó.",
-   "estilo": "glow sketch",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Los mails de 50 a 125 palabras son los más respondidos.",
-      "puntaje": 4.08,
-      "frena": 4.1,
-      "entero": 4.0,
-      "comenta": 4.14
-     },
-     {
-      "texto": "Tus mails no los responde nadie por una razón: son largos.",
-      "puntaje": 3.95,
-      "frena": 4.1,
-      "entero": 3.8,
-      "comenta": 3.95
-     },
-     {
-      "texto": "El truco para que te contesten un mail en 10 segundos.",
-      "puntaje": 3.71,
-      "frena": 3.8,
-      "entero": 3.6,
-      "comenta": 3.73
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/LmBC0WOH2gE | Instagram: https://www.instagram.com/reel/DgQuKT6s06v/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-11-27-b.mp4"
-  },
-  {
-   "fecha": "2026-11-27",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "El problema que NADIE pudo resolver: siempre termina en 1 🤯 #shorts",
-   "caption": "Pensá un número: par, dividilo por 2; impar, ×3+1. Repetí… y siempre termina en 1 🤯 El 27 tarda 111 pasos y sube hasta 9.232. Probado con más de 295 trillones de números y nadie lo pudo demostrar: es la conjetura de Collatz (1937). ¿Cuántos pasos te da tu edad? 👇 #matematica #collatz #numeros #niideache",
-   "guion": "Pensá un número: termina en uno, y nadie sabe por qué. Par: dividilo por dos. Impar: por tres, más uno. Repetí. El veintisiete tarda ciento once pasos y llega a nueve mil doscientos treinta y dos. Se probó con más de doscientos noventa y cinco trillones. Nadie pudo demostrarlo. Es la conjetura de Collatz, de mil novecientos treinta y siete.",
-   "estilo": "Lego",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Pensá un número: te demuestro que termina en 1 (y nadie sabe por qué).",
-      "puntaje": 4.35,
-      "frena": 4.4,
-      "entero": 4.3,
-      "comenta": 4.35
-     },
-     {
-      "texto": "Un problema de primaria que ningún matemático pudo resolver.",
-      "puntaje": 4.18,
-      "frena": 4.3,
-      "entero": 4.1,
-      "comenta": 4.14
-     },
-     {
-      "texto": "Si tu número es par, dividilo por dos. Si es impar...",
-      "puntaje": 3.9,
-      "frena": 3.9,
-      "entero": 3.9,
-      "comenta": 3.9
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/gonrT_SblWQ | Instagram: https://www.instagram.com/reel/DgQ75MFRfUE/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-11-27-d.mp4"
   }
  ]
 }
