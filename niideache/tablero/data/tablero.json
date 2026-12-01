@@ -1,6 +1,6 @@
 {
- "actualizado": "01/12 16:35",
- "stats": "Suscriptores: 28 | Vistas de Shorts (90 días): 46.576\nNivel 1 (fans): 500 subs [5%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "01/12 17:46",
+ "stats": "Suscriptores: 28 | Vistas de Shorts (90 días): 48.348\nNivel 1 (fans): 500 subs [5%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [2%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-01",
@@ -45,9 +45,9 @@
    "fecha": "2026-12-01",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Todo el oro que se sacó en la historia entra en un cubo de veintidós metros. Son unas doscientas veinte mil toneladas. Un litro de oro pesa casi veinte kilos. El cubo es como un edificio de siete pisos. Derretido, llenaría cuatro piletas olímpicas y media. Y repartido entre todos, nos tocan veintisiete gramos a cada uno.",
+   "titulo": "Todo el oro del mundo entra en un cubo de 22 metros 🟨 #shorts",
+   "caption": "Todo el oro de la historia entra en un cubo de 22 metros 🟨 220.000 toneladas, 7 pisos de alto, 4,5 piletas olímpicas… y repartido te tocan 27 gramos. ¿Tenés los tuyos? 👇 #oro #datos #ciencia #niideache",
+   "guion": "Todo el oro de la historia entra en un cubo de veintidós metros. Doscientas veinte mil toneladas. Un litro pesa casi veinte kilos. Siete pisos de alto. Llenaría cuatro piletas y media. Repartido, te tocan veintisiete gramos.",
    "estilo": "isométrico",
    "panel": {
     "ganchos": [
@@ -78,7 +78,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-01-b.mp4"
   },
   {
    "fecha": "2026-12-01",
