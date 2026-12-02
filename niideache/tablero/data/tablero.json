@@ -1,6 +1,6 @@
 {
- "actualizado": "02/12 11:47",
- "stats": "Suscriptores: 30 | Vistas de Shorts (90 días): 48.337\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "02/12 17:47",
+ "stats": "Suscriptores: 30 | Vistas de Shorts (90 días): 48.893\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-02",
@@ -35,7 +35,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/maRwRvpuvD0 | Instagram: https://www.instagram.com/reel/Dgc89C7x_dc/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -45,8 +45,8 @@
    "fecha": "2026-12-02",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Las gallinas comen piedras a propósito 🐔🪨 #shorts",
+   "caption": "Las gallinas comen piedras A PROPÓSITO 🐔🪨 No tienen dientes: las piedritas van a la molleja, un estómago de músculo, y muelen el grano. Los dinosaurios hacían lo mismo 🦕 Y ojo: la molleja del asado es otra cosa, es una glándula 👀 ¿Vos comés molleja? #gallinas #animales #asado #dinosaurios #niideache",
    "guion": "Las gallinas comen piedras a propósito. No tienen dientes. Van a la molleja: un estómago de músculo. Ahí las piedras muelen como dientes. Los dinosaurios también lo hacían. La molleja del asado es otra cosa: una glándula.",
    "estilo": "rayos X",
    "panel": {
@@ -74,11 +74,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-02-b.mp4"
   },
   {
    "fecha": "2026-12-02",
