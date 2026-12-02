@@ -1,6 +1,6 @@
 {
- "actualizado": "02/12 17:47",
- "stats": "Suscriptores: 30 | Vistas de Shorts (90 días): 48.893\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "02/12 19:47",
+ "stats": "Suscriptores: 31 | Vistas de Shorts (90 días): 48.893\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-02",
@@ -74,7 +74,7 @@
      }
     ]
    },
-   "estado": "listo",
+   "estado": "publicado YouTube: https://youtube.com/shorts/OitizZlZrg4 | Instagram: https://www.instagram.com/reel/DgdlBPeupWw/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -84,8 +84,8 @@
    "fecha": "2026-12-02",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "¿Cuánta yerba toma un argentino por año? 🧉 #shorts",
+   "caption": "¿Cuánta yerba toma un argentino por año? 🧉 ¿2, 6 o 12 kilos? Casi 6: 266,8 millones de kilos en 2025, unas 730 toneladas por día… y aun así menos que en 2023. ¿Cuántos kilos tomás vos? Fuente: INYM. #yerbamate #mate #datosargentinos #niideache",
    "guion": "¿Cuánta yerba toma un argentino por año? ¿Dos kilos, seis o doce? Casi seis: cinco kilos setecientos. Son doscientos sesenta y seis millones de kilos. Unas setecientas toneladas por día. Igual tomamos menos que en 2023.",
    "estilo": "juego/quiz",
    "panel": {
@@ -117,7 +117,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-02-d.mp4"
   },
   {
    "fecha": "2026-12-01",
