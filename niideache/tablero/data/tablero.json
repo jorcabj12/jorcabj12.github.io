@@ -1,5 +1,5 @@
 {
- "actualizado": "03/12 17:48",
+ "actualizado": "03/12 19:46",
  "stats": "Suscriptores: 32 | Vistas de Shorts (90 días): 50.889\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -56,7 +56,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/gXdZerfsxrQ | Instagram: https://www.instagram.com/reel/DggKwysBhfP/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -66,9 +66,9 @@
    "fecha": "2026-12-03",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Tu perro tiene trescientos millones de sensores de olor. Vos, unos seis. Huele hasta cien mil veces mejor. Nota una cucharadita de azúcar en dos piletas olímpicas. Huele en estéreo, fosa por fosa. Y su nariz es única, como tu huella.",
+   "titulo": "Tu perro huele 100.000 veces mejor que vos 🐶👃 #shorts",
+   "caption": "Tu perro tiene hasta 300 millones de sensores de olor. Vos, unos 6 millones 👃🐶 Nota una cucharadita de azúcar en dos piletas olímpicas y su nariz es única como tu huella. ¿Qué olfatea primero el tuyo? #perros #olfato #mascotas #niideache",
+   "guion": "Tu perro tiene hasta trescientos millones de sensores de olor. Vos, unos seis. Huele hasta cien mil veces mejor. Nota una cucharadita de azúcar en dos piletas. Y huele en estéreo. Su nariz es única, como tu huella.",
    "estilo": "comic",
    "panel": {
     "ganchos": [
@@ -86,11 +86,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-03-d.mp4"
   },
   {
    "fecha": "2026-12-02",
