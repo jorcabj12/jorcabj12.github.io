@@ -1,6 +1,6 @@
 {
  "actualizado": "03/12 17:48",
- "stats": "Suscriptores: 31 | Vistas de Shorts (90 días): 50.889\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "stats": "Suscriptores: 32 | Vistas de Shorts (90 días): 50.889\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-03",
@@ -36,8 +36,8 @@
    "fecha": "2026-12-03",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "El primer SMS de la historia se mandó un 3 de diciembre #shorts",
+   "caption": "El primer SMS de la historia se mandó un día como hoy, en 1992: \"Merry Christmas\" 📱 Salió de una compu, nadie pudo contestarlo… y en 2021 lo vendieron como NFT por 107.000 euros. ¿Cuál fue tu primer celu? 👇 #sms #celulares #historia #efemerides #niideache",
    "guion": "El primer mensaje de texto se mandó un día como hoy. Decía \"Merry Christmas\". Salió de una compu: los celus no podían escribir. El que lo recibió no pudo contestar. En 2021 lo subastaron como NFT. Ciento siete mil euros.",
    "estilo": "pixel noche",
    "panel": {
@@ -60,7 +60,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-03-b.mp4"
   },
   {
    "fecha": "2026-12-03",
