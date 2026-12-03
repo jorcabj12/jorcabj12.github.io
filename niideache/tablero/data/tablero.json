@@ -1,13 +1,13 @@
 {
- "actualizado": "03/12 08:55",
+ "actualizado": "03/12 11:47",
  "stats": "Suscriptores: 31 | Vistas de Shorts (90 días): 48.893\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-03",
    "slot": "a",
    "hora": "13:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Boca ganó 3 copas en menos de un mes 🏆 #shorts",
+   "caption": "Boca ganó 3 copas en 25 días 🏆 Anoche, 3-0 a Platense: quinta Copa Argentina, récord (River tiene 3). ¿Cuál gritaste más? 👇 #boca #copaargentina #futbolargentino #niideache",
    "guion": "Boca ganó tres copas en menos de un mes. Anoche, la Copa Argentina: tres a cero a Platense. Goles de Villa, Velasco y Bareiro. Es su quinta: nadie tiene más. River, el segundo, tiene tres. Y este año puede ganar dos más.",
    "estilo": "estudio oscuro",
    "panel": {
@@ -26,11 +26,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-03-a.mp4"
   },
   {
    "fecha": "2026-12-03",
