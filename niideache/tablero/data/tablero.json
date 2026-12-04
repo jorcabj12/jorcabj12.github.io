@@ -1,6 +1,6 @@
 {
- "actualizado": "03/12 19:46",
- "stats": "Suscriptores: 32 | Vistas de Shorts (90 días): 50.889\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "04/12 01:36",
+ "stats": "Suscriptores: 33 | Vistas de Shorts (90 días): 50.889\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-03",
@@ -86,7 +86,7 @@
      }
     ]
    },
-   "estado": "listo",
+   "estado": "publicado YouTube: https://youtube.com/shorts/C147SVoDsnA | Instagram: https://www.instagram.com/reel/DggYfa0qflB/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -208,114 +208,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-02-d.mp4"
-  },
-  {
-   "fecha": "2026-12-01",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "¿El granizo más grande del mundo cayó en Córdoba? 🧊 #shorts",
-   "caption": "¿El granizo más grande del mundo cayó en Córdoba? 🧊 Villa Carlos Paz, 2018: una piedra de hasta 23,7 cm, más grande que tu celular. El récord oficial es de 20 cm. Hoy hay alerta: ¿de qué tamaño te tocó? 👇 #granizo #cordoba #clima #niideache",
-   "guion": "El granizo más grande del mundo pudo caer en Córdoba. Villa Carlos Paz, febrero de dos mil dieciocho. Medía hasta veintitrés centímetros: más que tu celular. El récord oficial: veinte centímetros, en Estados Unidos. Uno así cae a más de ciento sesenta por hora. Crece en capas, subiendo y bajando en la nube.",
-   "estilo": "pixel noche",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "El granizo más grande del mundo pudo caer en Córdoba.",
-      "puntaje": 4.2,
-      "frena": 4.4,
-      "entero": 4.1,
-      "comenta": 4.1
-     },
-     {
-      "texto": "Hoy hay alerta por granizo: mirá lo que cayó en Carlos Paz.",
-      "puntaje": 3.9,
-      "frena": 4.2,
-      "entero": 3.7,
-      "comenta": 3.8
-     },
-     {
-      "texto": "Una piedra de hielo más larga que tu celular cayó del cielo.",
-      "puntaje": 3.8,
-      "frena": 4.0,
-      "entero": 3.8,
-      "comenta": 3.6
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/aHm5ZBZH2dY | Instagram: https://www.instagram.com/reel/DgabUiaPb5l/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-01-a.mp4"
-  },
-  {
-   "fecha": "2026-12-01",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "Todo el oro del mundo entra en un cubo de 22 metros 🟨 #shorts",
-   "caption": "Todo el oro de la historia entra en un cubo de 22 metros 🟨 220.000 toneladas, 7 pisos de alto, 4,5 piletas olímpicas… y repartido te tocan 27 gramos. ¿Tenés los tuyos? 👇 #oro #datos #ciencia #niideache",
-   "guion": "Todo el oro de la historia entra en un cubo de veintidós metros. Doscientas veinte mil toneladas. Un litro pesa casi veinte kilos. Siete pisos de alto. Llenaría cuatro piletas y media. Repartido, te tocan veintisiete gramos.",
-   "estilo": "isométrico",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Todo el oro que se sacó en la historia entra en un cubo de veintidós metros.",
-      "puntaje": 4.1,
-      "frena": 4.2,
-      "entero": 4.1,
-      "comenta": 3.9
-     },
-     {
-      "texto": "Si repartimos todo el oro del mundo, te tocan veintisiete gramos.",
-      "puntaje": 3.9,
-      "frena": 4.0,
-      "entero": 3.8,
-      "comenta": 3.9
-     },
-     {
-      "texto": "Un litro de oro pesa casi veinte kilos.",
-      "puntaje": 3.5,
-      "frena": 3.7,
-      "entero": 3.4,
-      "comenta": 3.3
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/VZFN4NycCCs | Instagram: https://www.instagram.com/reel/DgbHQnXhoA8/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-01-b.mp4"
-  },
-  {
-   "fecha": "2026-12-01",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "Boca: 2 copas en 14 días y primer tricampeón de la Sudamericana #shorts",
-   "caption": "Boca: 2 copas en 14 días 🏆🏆 La Liga con gol en el 95' y la Sudamericana 2-0 al Mineiro. Primer tricampeón de la historia, cortó 18 años sin copas internacionales y Argentina ya suma 12. ¿Cuál gritaste más? 👇 #boca #copasudamericana #futbolargentino #niideache",
-   "guion": "Boca ganó dos copas en catorce días. La Liga, con gol en el noventa y cinco. Y la Sudamericana: dos a cero al Mineiro. Primer tricampeón de la historia. Cortó dieciocho años sin copas internacionales. Argentina ya suma doce.",
-   "estilo": "tipográfico (fútbol)",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Boca ganó dos copas en catorce días.",
-      "puntaje": 4.6
-     },
-     {
-      "texto": "El primer tricampeón de la historia es argentino.",
-      "puntaje": 4.3
-     },
-     {
-      "texto": "18 años esperando una copa internacional.",
-      "puntaje": 4.0
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/XgrR95urOXw | Instagram: https://www.instagram.com/reel/DgbPBz_v1nP/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-01-d.mp4"
   }
  ]
 }
