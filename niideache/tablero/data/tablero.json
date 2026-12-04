@@ -1,6 +1,6 @@
 {
- "actualizado": "04/12 12:06",
- "stats": "Suscriptores: 33 | Vistas de Shorts (90 días): 50.889\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "04/12 17:48",
+ "stats": "Suscriptores: 33 | Vistas de Shorts (90 días): 53.417\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-04",
@@ -26,7 +26,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/DIzzBY1bWXI | Instagram: https://www.instagram.com/reel/DgiGXo5K-0N/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -36,8 +36,8 @@
    "fecha": "2026-12-04",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "El pulpo tiene 3 corazones (y uno se frena cuando nada) #shorts",
+   "caption": "El pulpo tiene 3 corazones 🐙❤️❤️❤️ Dos riegan las branquias, uno el cuerpo… y ese se frena cuando nada. Encima tiene sangre azul por el cobre. ¿Para qué querrías tres? #pulpo #animales #biologia #niideache",
    "guion": "El pulpo tiene tres corazones. Dos riegan las branquias; uno, el cuerpo. Y ese se frena cuando nada. Por eso prefiere caminar. Su sangre es azul: usa cobre, no hierro. Tres corazones y ni uno roto.",
    "estilo": "glow sketch",
    "panel": {
@@ -60,7 +60,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-04-b.mp4"
   },
   {
    "fecha": "2026-12-04",
