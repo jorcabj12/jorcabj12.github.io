@@ -1,6 +1,6 @@
 {
- "actualizado": "05/12 17:44",
- "stats": "Suscriptores: 34 | Vistas de Shorts (90 días): 56.970\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "05/12 19:44",
+ "stats": "Suscriptores: 35 | Vistas de Shorts (90 días): 56.965\nNivel 1 (fans): 500 subs [7%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-05",
@@ -56,7 +56,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/BNFXTBZvy-c | Instagram: https://www.instagram.com/reel/DglUcE6hxNF/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -66,8 +66,8 @@
    "fecha": "2026-12-05",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Ahora estás respirando en modo manual 🫁 #shorts",
+   "caption": "Ahora estás respirando en modo manual. Perdón 🫁 Respirás más de 17.000 veces por día sin pensarlo… hasta ahora. ¿Ya se te soltó? #respiracion #cuerpohumano #datocurioso #niideache",
    "guion": "Ahora estás respirando en modo manual. Perdón. Respirás de doce a veinte veces por minuto, sin pensar: más de diecisiete mil por día. Lo maneja el piloto automático, pero podés tomar el control. Cuando te distraigas, vuelve solo.",
    "estilo": "minimal negro",
    "panel": {
@@ -86,11 +86,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-05-d.mp4"
   },
   {
    "fecha": "2026-12-04",
