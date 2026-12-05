@@ -1,5 +1,5 @@
 {
- "actualizado": "04/12 19:46",
+ "actualizado": "05/12 05:06",
  "stats": "Suscriptores: 33 | Vistas de Shorts (90 días): 53.417\nNivel 1 (fans): 500 subs [6%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -86,7 +86,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/WG_qnClqvdU | Instagram: https://www.instagram.com/reel/Dgi9WDvJQVo/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -181,123 +181,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-03-d.mp4"
-  },
-  {
-   "fecha": "2026-12-02",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "126 millones de vistas en un día: el récord del tráiler de Star Wars 🚀 #shorts",
-   "caption": "126 millones de vistas en 24 horas 🚀 El tráiler de Star Wars: Starfighter rompió el récord de Lucasfilm (Los últimos Jedi tenía 120 M). Pero Avengers: Doomsday hizo 563 M 👀 ¿Equipo Star Wars o Marvel? #starwars #starfighter #marvel #cine #niideache",
-   "guion": "Ciento veintiséis millones de vistas en un día. El tráiler de Star Wars. Récord: superó a Los últimos Jedi. Casi mil quinientas por segundo. Pero Avengers hizo cuatro veces más. Starfighter llega a los cines en mayo.",
-   "estilo": "noticiero",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Ciento veintiséis millones de vistas en un día.",
-      "puntaje": 4.1,
-      "frena": 4.3,
-      "entero": 4.0,
-      "comenta": 3.9
-     },
-     {
-      "texto": "Star Wars le ganó a Star Wars, pero perdió con Avengers.",
-      "puntaje": 3.9,
-      "frena": 4.0,
-      "entero": 3.8,
-      "comenta": 4.0
-     },
-     {
-      "texto": "El tráiler de Star Wars rompió un récord de 9 años.",
-      "puntaje": 3.8,
-      "frena": 3.9,
-      "entero": 3.7,
-      "comenta": 3.7
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/maRwRvpuvD0 | Instagram: https://www.instagram.com/reel/Dgc89C7x_dc/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-02-a.mp4"
-  },
-  {
-   "fecha": "2026-12-02",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "Las gallinas comen piedras a propósito 🐔🪨 #shorts",
-   "caption": "Las gallinas comen piedras A PROPÓSITO 🐔🪨 No tienen dientes: las piedritas van a la molleja, un estómago de músculo, y muelen el grano. Los dinosaurios hacían lo mismo 🦕 Y ojo: la molleja del asado es otra cosa, es una glándula 👀 ¿Vos comés molleja? #gallinas #animales #asado #dinosaurios #niideache",
-   "guion": "Las gallinas comen piedras a propósito. No tienen dientes. Van a la molleja: un estómago de músculo. Ahí las piedras muelen como dientes. Los dinosaurios también lo hacían. La molleja del asado es otra cosa: una glándula.",
-   "estilo": "rayos X",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Las gallinas comen piedras a propósito.",
-      "puntaje": 4.2,
-      "frena": 4.3,
-      "entero": 4.1,
-      "comenta": 4.1
-     },
-     {
-      "texto": "¿Por qué una gallina se traga una piedra?",
-      "puntaje": 3.9,
-      "frena": 4.0,
-      "entero": 3.9,
-      "comenta": 3.8
-     },
-     {
-      "texto": "La molleja de la gallina no es la del asado.",
-      "puntaje": 3.8,
-      "frena": 3.6,
-      "entero": 3.8,
-      "comenta": 4.1
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/OitizZlZrg4 | Instagram: https://www.instagram.com/reel/DgdlBPeupWw/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-02-b.mp4"
-  },
-  {
-   "fecha": "2026-12-02",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "¿Cuánta yerba toma un argentino por año? 🧉 #shorts",
-   "caption": "¿Cuánta yerba toma un argentino por año? 🧉 ¿2, 6 o 12 kilos? Casi 6: 266,8 millones de kilos en 2025, unas 730 toneladas por día… y aun así menos que en 2023. ¿Cuántos kilos tomás vos? Fuente: INYM. #yerbamate #mate #datosargentinos #niideache",
-   "guion": "¿Cuánta yerba toma un argentino por año? ¿Dos kilos, seis o doce? Casi seis: cinco kilos setecientos. Son doscientos sesenta y seis millones de kilos. Unas setecientas toneladas por día. Igual tomamos menos que en 2023.",
-   "estilo": "juego/quiz",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "¿Cuánta yerba toma un argentino por año?",
-      "puntaje": 4.3,
-      "frena": 4.2,
-      "entero": 4.5,
-      "comenta": 4.3
-     },
-     {
-      "texto": "Adiviná cuántos kilos de yerba tomás por año.",
-      "puntaje": 4.1,
-      "frena": 4.0,
-      "entero": 4.0,
-      "comenta": 4.4
-     },
-     {
-      "texto": "Los argentinos toman 730 toneladas de yerba por día.",
-      "puntaje": 4.0,
-      "frena": 4.2,
-      "entero": 3.9,
-      "comenta": 3.9
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/qF_Uu-B9Hnc | Instagram: https://www.instagram.com/reel/Dgdz1I4NAY-/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-02-d.mp4"
   }
  ]
 }
