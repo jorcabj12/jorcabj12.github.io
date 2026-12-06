@@ -1,7 +1,97 @@
 {
- "actualizado": "06/12 04:52",
+ "actualizado": "06/12 08:57",
  "stats": "Suscriptores: 36 | Vistas de Shorts (90 días): 56.965\nNivel 1 (fans): 500 subs [7%] + 3M vistas [1%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-06",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Boca le ganó la Anual a Central por un punto, en la última jugada. Hoy se cruzan a las diez en Arroyito. Boca no gana ahí desde 2021. Central no le gana hace siete partidos. Boca va por su cuarto título del año.",
+   "estilo": "tipográfico (fútbol)",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Boca le ganó la Anual a Central por un punto.",
+      "puntaje": 4.5
+     },
+     {
+      "texto": "Central no le gana a Boca hace siete partidos.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "Boca no gana en Arroyito desde 2021.",
+      "puntaje": 4.0
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-06",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Esta cucharadita de miel es la vida entera de doce abejas. Cada una hace un doceavo. Vive unas seis semanas. Medio kilo son dos millones de flores y más de dos vueltas al mundo volando. Untala con respeto.",
+   "estilo": "isométrico",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Esta cucharadita de miel es la vida entera de doce abejas.",
+      "puntaje": 4.4
+     },
+     {
+      "texto": "Una abeja trabaja toda su vida por un doceavo de cucharadita.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "Medio kilo de miel son dos millones de flores.",
+      "puntaje": 3.8
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-06",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Esa nube pesa quinientas toneladas. Como cien elefantes. Un cúmulo mide un kilómetro por lado con medio gramo de agua por metro cúbico. Son gotitas mínimas que el aire sostiene. Si se juntan, llueve.",
+   "estilo": "comic",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Esa nube pesa quinientas toneladas.",
+      "puntaje": 4.6
+     },
+     {
+      "texto": "Arriba tuyo flotan cien elefantes.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Las nubes no son livianas: pesan como un barco.",
+      "puntaje": 3.7
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-05",
    "slot": "a",
