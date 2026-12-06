@@ -1,6 +1,6 @@
 {
- "actualizado": "06/12 17:45",
- "stats": "Suscriptores: 36 | Vistas de Shorts (90 días): 60.109\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "06/12 19:44",
+ "stats": "Suscriptores: 37 | Vistas de Shorts (90 días): 60.109\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-06",
@@ -56,7 +56,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/NcV8h67FVTo | Instagram: https://www.instagram.com/reel/Dgn5KSAM5mO/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -66,8 +66,8 @@
    "fecha": "2026-12-06",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Una nube pesa como 100 elefantes ☁️🐘 #shorts",
+   "caption": "Esa nube que ves pesa unas 500 toneladas: como 100 elefantes ☁️🐘 Son gotitas mínimas que el aire sostiene; cuando se juntan, llueve. ¿Cuántos elefantes tenés arriba ahora? #nubes #ciencia #clima #niideache",
    "guion": "Esa nube pesa quinientas toneladas. Como cien elefantes. Un cúmulo mide un kilómetro por lado con medio gramo de agua por metro cúbico. Son gotitas mínimas que el aire sostiene. Si se juntan, llueve.",
    "estilo": "comic",
    "panel": {
@@ -86,11 +86,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-06-d.mp4"
   },
   {
    "fecha": "2026-12-05",
