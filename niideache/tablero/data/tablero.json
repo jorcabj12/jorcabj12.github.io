@@ -1,13 +1,13 @@
 {
- "actualizado": "07/12 10:52",
+ "actualizado": "07/12 11:46",
  "stats": "Suscriptores: 36 | Vistas de Shorts (90 días): 60.109\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-07",
    "slot": "a",
    "hora": "13:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Póker de Correa: River 6-1 y final con Central #shorts",
+   "caption": "Cuatro goles de Correa, tres en el segundo tiempo ⚽⚽⚽⚽ River 6-1 Independiente y Central 2-0 Boca, que no le ganaba desde 2019. El sábado, final en La Plata. ¿Quién sale campeón? 👇 #river #rosariocentral #torneoclausura #futbolargentino #niideache",
    "guion": "Correa le hizo cuatro goles a Independiente. Tres, en el segundo tiempo. River ganó seis a uno y es finalista. Central le ganó dos a cero a Boca. No le ganaba desde 2019. El sábado, final en La Plata.",
    "estilo": "noticiero",
    "panel": {
@@ -26,11 +26,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-07-a.mp4"
   },
   {
    "fecha": "2026-12-07",
