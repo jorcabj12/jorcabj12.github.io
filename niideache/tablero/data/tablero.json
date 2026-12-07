@@ -1,7 +1,97 @@
 {
- "actualizado": "06/12 21:25",
- "stats": "Suscriptores: 37 | Vistas de Shorts (90 días): 60.109\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "07/12 08:56",
+ "stats": "Suscriptores: 36 | Vistas de Shorts (90 días): 60.109\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-07",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Correa le hizo cuatro goles a Independiente. Tres, en el segundo tiempo. River ganó seis a uno y es finalista. Central le ganó dos a cero a Boca. No le ganaba desde 2019. El sábado, final en La Plata.",
+   "estilo": "noticiero",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Correa le hizo cuatro goles a Independiente.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Central le ganó a Boca por primera vez desde 2019.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "La final del Clausura es River contra Central.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-07",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Hoy no es feriado: es no laborable. Parece lo mismo, pero no. Decide tu empleador si se trabaja. Y si trabajás, cobrás normal. Mañana sí es feriado. Si trabajás, te pagan doble.",
+   "estilo": "juego/quiz",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Hoy no es feriado: es no laborable.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "Si hoy trabajaste, no te pagan doble.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Mañana sí cobrás doble si trabajás.",
+      "puntaje": 3.4
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-07",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Una araña cruza ríos con hilos de veinticinco metros. Es la araña de corteza de Darwin. En Madagascar. A igual peso, la seda supera cinco veces al acero. Y la suya es más dura que el kevlar. Spider-Man quedó corto.",
+   "estilo": "glow sketch",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Una araña cruza ríos con hilos de veinticinco metros.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "A igual peso, la seda de araña es cinco veces más fuerte que el acero.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "Spider-Man se quedó corto: hay una araña real que hace esto.",
+      "puntaje": 3.5
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-06",
    "slot": "a",
@@ -181,96 +271,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-05-d.mp4"
-  },
-  {
-   "fecha": "2026-12-04",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "Colapinto va de Buenos Aires a Rosario el domingo 🏎️ #shorts",
-   "caption": "Colapinto va de Buenos Aires a Rosario en hora y media 🏎️ Domingo 10:00, última carrera del año en Abu Dabi: 58 vueltas, 306 km. Llega con 35 puntos. ¿Cuántos suma? 👇 #colapinto #f1 #formula1 #niideache",
-   "guion": "Domingo: Colapinto va de Buenos Aires a Rosario. Cincuenta y ocho vueltas: trescientos kilómetros. En auto, tres horas; él, una y media. Cierra el año con treinta y cinco puntos y dos sextos puestos. Larga a las diez.",
-   "estilo": "flat vector",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Domingo: Colapinto va de Buenos Aires a Rosario.",
-      "puntaje": 4.3
-     },
-     {
-      "texto": "Trescientos kilómetros en una hora y media: la última de Colapinto.",
-      "puntaje": 3.9
-     },
-     {
-      "texto": "Treinta y cinco puntos: así cierra Colapinto su año.",
-      "puntaje": 3.8
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/DIzzBY1bWXI | Instagram: https://www.instagram.com/reel/DgiGXo5K-0N/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-04-a.mp4"
-  },
-  {
-   "fecha": "2026-12-04",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "El pulpo tiene 3 corazones (y uno se frena cuando nada) #shorts",
-   "caption": "El pulpo tiene 3 corazones 🐙❤️❤️❤️ Dos riegan las branquias, uno el cuerpo… y ese se frena cuando nada. Encima tiene sangre azul por el cobre. ¿Para qué querrías tres? #pulpo #animales #biologia #niideache",
-   "guion": "El pulpo tiene tres corazones. Dos riegan las branquias; uno, el cuerpo. Y ese se frena cuando nada. Por eso prefiere caminar. Su sangre es azul: usa cobre, no hierro. Tres corazones y ni uno roto.",
-   "estilo": "glow sketch",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "El pulpo tiene tres corazones.",
-      "puntaje": 4.2
-     },
-     {
-      "texto": "Cuando el pulpo nada, se le frena un corazón.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "La sangre del pulpo es azul, y es por el cobre.",
-      "puntaje": 3.7
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/YB6oT5onURc | Instagram: https://www.instagram.com/reel/Dgivtm0NSt7/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-04-b.mp4"
-  },
-  {
-   "fecha": "2026-12-04",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "Tus aparatos apagados siguen gastando luz #shorts",
-   "caption": "Apagado no es lo mismo que sin gastar 🔴⚡ Esa lucecita roja de la tele, el micro o el cargador se lleva entre el 5 y el 10% de tu luz. Zapatilla con botón y chau. ¿Cuántas lucecitas tenés en tu casa? #ahorro #luz #tips #niideache",
-   "guion": "Tus aparatos apagados siguen gastando luz. Esa lucecita roja consume. Se llama consumo en espera: entre el cinco y el diez por ciento de tu luz. De cada cien pesos, hasta diez. Una zapatilla con botón y chau.",
-   "estilo": "Lego",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Tus aparatos apagados siguen gastando luz.",
-      "puntaje": 4.3
-     },
-     {
-      "texto": "De cada cien pesos de luz, hasta diez los tirás.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "Esa lucecita roja te cobra.",
-      "puntaje": 4.0
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/WG_qnClqvdU | Instagram: https://www.instagram.com/reel/Dgi9WDvJQVo/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-04-d.mp4"
   }
  ]
 }
