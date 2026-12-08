@@ -1,6 +1,6 @@
 {
- "actualizado": "08/12 17:45",
- "stats": "Suscriptores: 39 | Vistas de Shorts (90 días): 66.231\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "08/12 19:49",
+ "stats": "Suscriptores: 39 | Vistas de Shorts (90 días): 66.226\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-08",
@@ -56,7 +56,7 @@
      }
     ]
    },
-   "estado": "listo",
+   "estado": "publicado YouTube: https://youtube.com/shorts/M_ldRhy7VrA | Instagram: https://www.instagram.com/reel/DgtCyIuIe45/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -66,8 +66,8 @@
    "fecha": "2026-12-08",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "¿Por qué te gotea la nariz cuando llorás? 😢 #shorts",
+   "caption": "Cuando llorás, lo que te gotea por la nariz NO es moco: son lágrimas 😢 El párpado tiene agujeritos que las mandan por un tubito hasta la nariz, y parpadear las bombea como una jeringa. ¿Lo sabías? 👇 #lagrimas #cuerpohumano #ciencia #niideache",
    "guion": "Cuando llorás, te gotea la nariz: no es moco. Son lágrimas. El párpado tiene agujeritos cerca de la nariz. Bajan por un tubito hasta la nariz. Parpadear las bombea como una jeringa. Si llorás mucho, no da abasto.",
    "estilo": "rayos X",
    "panel": {
@@ -90,7 +90,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-08-d.mp4"
   },
   {
    "fecha": "2026-12-07",
