@@ -1,6 +1,6 @@
 {
- "actualizado": "07/12 19:46",
- "stats": "Suscriptores: 37 | Vistas de Shorts (90 días): 63.011\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "08/12 01:30",
+ "stats": "Suscriptores: 37 | Vistas de Shorts (90 días): 63.006\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-07",
@@ -86,7 +86,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/7oBSYQGpbSE | Instagram: https://www.instagram.com/reel/Dgqru8aoIXt/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -181,96 +181,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-06-d.mp4"
-  },
-  {
-   "fecha": "2026-12-05",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "Independiente no gana en el Monumental desde 2009 #shorts",
-   "caption": "Independiente no gana en el Monumental desde 2009: 17 años 😮 Mañana tiene la chance en la semi del Clausura contra River (19 h). A las 22, Central-Boca. Si empatan: alargue y penales. Final el sábado 12/12 en La Plata. ¿Se corta la racha? 👇 #independiente #river #torneoclausura #futbolargentino #niideache",
-   "guion": "Independiente no gana en el Monumental desde 2009. Diecisiete años. Mañana a las siete puede cortarla: es semifinal del Clausura contra River. A las diez, Central-Boca. Si empatan, alargue y penales. La final, el sábado.",
-   "estilo": "noticiero",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Independiente no gana en el Monumental desde 2009.",
-      "puntaje": 4.2
-     },
-     {
-      "texto": "Mañana se juegan las semis y hay una racha de 17 años en juego.",
-      "puntaje": 3.8
-     },
-     {
-      "texto": "Cuatro equipos, un domingo, una sola final en La Plata.",
-      "puntaje": 3.4
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/cDcYK3P_I8A | Instagram: https://www.instagram.com/reel/DgkrV5SB5Ym/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-05-a.mp4"
-  },
-  {
-   "fecha": "2026-12-05",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "Con 25° el asfalto está a 52°: cuidá las patas de tu perro 🐾 #shorts",
-   "caption": "Con 25° de aire, el asfalto al sol está a 52° 🔥🐾 Probá el dorso de la mano 7 segundos: si no aguantás, tu perro tampoco. ¿A qué hora lo sacás vos? #perros #calor #mascotas #niideache",
-   "guion": "A veinticinco grados, el asfalto al sol está a cincuenta y dos. Con treinta y uno: sesenta y dos. A cincuenta y dos ya quema la piel. Coco va descalzo. Probá con el dorso: siete segundos. Si no aguantás, él tampoco.",
-   "estilo": "pizarrón",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Con veinticinco grados, el asfalto al sol está a cincuenta y dos.",
-      "puntaje": 4.3
-     },
-     {
-      "texto": "Hacé esta prueba de siete segundos antes de sacar a tu perro.",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "Tu perro camina descalzo sobre una sartén.",
-      "puntaje": 3.9
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/BNFXTBZvy-c | Instagram: https://www.instagram.com/reel/DglUcE6hxNF/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-05-b.mp4"
-  },
-  {
-   "fecha": "2026-12-05",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "Ahora estás respirando en modo manual 🫁 #shorts",
-   "caption": "Ahora estás respirando en modo manual. Perdón 🫁 Respirás más de 17.000 veces por día sin pensarlo… hasta ahora. ¿Ya se te soltó? #respiracion #cuerpohumano #datocurioso #niideache",
-   "guion": "Ahora estás respirando en modo manual. Perdón. Respirás de doce a veinte veces por minuto, sin pensar: más de diecisiete mil por día. Lo maneja el piloto automático, pero podés tomar el control. Cuando te distraigas, vuelve solo.",
-   "estilo": "minimal negro",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Ahora estás respirando en modo manual.",
-      "puntaje": 4.5
-     },
-     {
-      "texto": "Más de diecisiete mil veces por día hacés algo sin darte cuenta.",
-      "puntaje": 3.6
-     },
-     {
-      "texto": "Tu cuerpo tiene un piloto automático y te lo acabo de apagar.",
-      "puntaje": 4.1
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/PSSqCGyPiL4 | Instagram: https://www.instagram.com/reel/DgliHC5he8l/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-05-d.mp4"
   }
  ]
 }
