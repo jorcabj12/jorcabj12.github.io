@@ -1,6 +1,6 @@
 {
- "actualizado": "08/12 15:50",
- "stats": "Suscriptores: 40 | Vistas de Shorts (90 días): 63.006\nNivel 1 (fans): 500 subs [8%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [4%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "08/12 17:45",
+ "stats": "Suscriptores: 39 | Vistas de Shorts (90 días): 66.231\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-08",
@@ -36,8 +36,8 @@
    "fecha": "2026-12-08",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Los Simpson vuelven al cine 20 años después 🎬 #shorts",
+   "caption": "Los Simpson vuelven al cine 20 años después 🎬 La primera recaudó US$ 536 millones y la nueva llega el 3/9/2027 (con tráiler que se burla de Avengers). 38 temporadas y +800 capítulos. ¿La vas a ver? 👇 #lossimpson #cine #peliculas #niideache",
    "guion": "Los Simpson vuelven al cine veinte años después. La primera, de 2007, recaudó 536 millones de dólares. La nueva llega el 3 de septiembre de 2027. Y el tráiler se burla de Avengers. Van 38 temporadas y más de 800 capítulos.",
    "estilo": "estudio oscuro",
    "panel": {
@@ -56,11 +56,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-08-b.mp4"
   },
   {
    "fecha": "2026-12-08",
