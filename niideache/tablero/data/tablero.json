@@ -1,6 +1,6 @@
 {
- "actualizado": "09/12 11:45",
- "stats": "Suscriptores: 39 | Vistas de Shorts (90 días): 66.226\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "09/12 17:47",
+ "stats": "Suscriptores: 39 | Vistas de Shorts (90 días): 68.679\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-09",
@@ -26,7 +26,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/ci8Li6byIrA | Instagram: https://www.instagram.com/reel/Dgu-ZR-KOy0/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -36,8 +36,8 @@
    "fecha": "2026-12-09",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Los dedos arrugados NO son por el agua 🖐️ #shorts",
+   "caption": "Los dedos arrugados de la pile NO son por el agua 🖐️💧 Es tu sistema nervioso: si se corta el nervio, no se arrugan. ¿Cuánto aguantás en la pile? #cuerpohumano #ciencia #verano #pileta #niideache",
    "guion": "Los dedos arrugados de la pile no son por el agua. Es tu sistema nervioso. Si se corta el nervio, no se arrugan. Se achican los vasitos y la piel se pliega. Solo en manos y pies. Y en el mar tarda más.",
    "estilo": "isométrico",
    "panel": {
@@ -56,11 +56,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-09-b.mp4"
   },
   {
    "fecha": "2026-12-09",
