@@ -1,5 +1,5 @@
 {
- "actualizado": "08/12 19:49",
+ "actualizado": "09/12 02:57",
  "stats": "Suscriptores: 39 | Vistas de Shorts (90 días): 66.226\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -86,7 +86,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/iX8YReLH-jo | Instagram: https://www.instagram.com/reel/DgtQhBtNoHa/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -181,96 +181,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-07-d.mp4"
-  },
-  {
-   "fecha": "2026-12-06",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "Boca ganó la Anual por 1 punto y hoy va a Arroyito #shorts",
-   "caption": "Boca le ganó la Anual a Central por UN punto (63 a 62), en la última jugada 😮 Hoy a las 22 se cruzan en Arroyito por la semi: Boca no gana ahí desde 2021 y Central no le gana hace 7 partidos. ¿Quién pasa a la final? 👇 #rosariocentral #boca #torneoclausura #futbolargentino #niideache",
-   "guion": "Boca le ganó la Anual a Central por un punto, en la última jugada. Hoy se cruzan a las diez en Arroyito. Boca no gana ahí desde 2021. Central no le gana hace siete partidos. Boca va por su cuarto título del año.",
-   "estilo": "tipográfico (fútbol)",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Boca le ganó la Anual a Central por un punto.",
-      "puntaje": 4.5
-     },
-     {
-      "texto": "Central no le gana a Boca hace siete partidos.",
-      "puntaje": 4.2
-     },
-     {
-      "texto": "Boca no gana en Arroyito desde 2021.",
-      "puntaje": 4.0
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/DsVkg7JU6zg | Instagram: https://www.instagram.com/reel/DgnP8u3hJ3Q/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-06-a.mp4"
-  },
-  {
-   "fecha": "2026-12-06",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "Tu cucharadita de miel es la vida de 12 abejas #shorts",
-   "caption": "Esa cucharadita de miel es el trabajo de toda la vida de 12 abejas 🐝 Y para medio kilo visitan 2 millones de flores y vuelan más de 2 vueltas al mundo. ¿Miel o dulce de leche? 👇 #abejas #miel #naturaleza #niideache",
-   "guion": "Esta cucharadita de miel es la vida entera de doce abejas. Cada una hace un doceavo. Vive unas seis semanas. Medio kilo son dos millones de flores y más de dos vueltas al mundo volando. Untala con respeto.",
-   "estilo": "isométrico",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Esta cucharadita de miel es la vida entera de doce abejas.",
-      "puntaje": 4.4
-     },
-     {
-      "texto": "Una abeja trabaja toda su vida por un doceavo de cucharadita.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "Medio kilo de miel son dos millones de flores.",
-      "puntaje": 3.8
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/NcV8h67FVTo | Instagram: https://www.instagram.com/reel/Dgn5KSAM5mO/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-06-b.mp4"
-  },
-  {
-   "fecha": "2026-12-06",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "Una nube pesa como 100 elefantes ☁️🐘 #shorts",
-   "caption": "Esa nube que ves pesa unas 500 toneladas: como 100 elefantes ☁️🐘 Son gotitas mínimas que el aire sostiene; cuando se juntan, llueve. ¿Cuántos elefantes tenés arriba ahora? #nubes #ciencia #clima #niideache",
-   "guion": "Esa nube pesa quinientas toneladas. Como cien elefantes. Un cúmulo mide un kilómetro por lado con medio gramo de agua por metro cúbico. Son gotitas mínimas que el aire sostiene. Si se juntan, llueve.",
-   "estilo": "comic",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Esa nube pesa quinientas toneladas.",
-      "puntaje": 4.6
-     },
-     {
-      "texto": "Arriba tuyo flotan cien elefantes.",
-      "puntaje": 4.3
-     },
-     {
-      "texto": "Las nubes no son livianas: pesan como un barco.",
-      "puntaje": 3.7
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/k5rUm3UNk6U | Instagram: https://www.instagram.com/reel/DgoG5YMCYrU/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-06-d.mp4"
   }
  ]
 }
