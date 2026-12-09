@@ -1,7 +1,97 @@
 {
- "actualizado": "09/12 02:57",
+ "actualizado": "09/12 09:01",
  "stats": "Suscriptores: 39 | Vistas de Shorts (90 días): 66.226\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-09",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Ese olor a lluvia de hoy lo hacen bacterias. Se llama petricor: sangre de las piedras. Es la geosmina, que largan en la tierra. Tu nariz la nota en partes por billón. Las gotas la tiran al aire con burbujitas.",
+   "estilo": "flat vector",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Ese olor a lluvia de hoy lo hacen bacterias.",
+      "puntaje": 4.4
+     },
+     {
+      "texto": "Hoy va a oler a lluvia, y ese olor tiene nombre.",
+      "puntaje": 3.7
+     },
+     {
+      "texto": "Lo que olés antes de la tormenta es sangre de piedras.",
+      "puntaje": 4.0
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-09",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Los dedos arrugados de la pile no son por el agua. Es tu sistema nervioso. Si se corta el nervio, no se arrugan. Se achican los vasitos y la piel se pliega. Solo en manos y pies. Y en el mar tarda más.",
+   "estilo": "isométrico",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Los dedos arrugados de la pile no son por el agua.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "¿Por qué se te arrugan los dedos en la pileta?",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "Si te cortan un nervio, tus dedos no se arrugan más.",
+      "puntaje": 3.9
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-09",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Con el aire en dieciocho, pagás de más. Lo ideal: veinticuatro. Cada grado menos, hasta un ocho por ciento más. A dieciocho, casi la mitad más. El ventilador gasta ocho veces menos. Truco: usá los dos juntos.",
+   "estilo": "pizarrón",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Con el aire en dieciocho, pagás de más.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "Cada grado que bajás el aire te cuesta hasta un ocho por ciento.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "El ventilador gasta ocho veces menos que el aire.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-08",
    "slot": "a",
