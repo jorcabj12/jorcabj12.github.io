@@ -1,7 +1,97 @@
 {
- "actualizado": "09/12 19:47",
- "stats": "Suscriptores: 39 | Vistas de Shorts (90 días): 68.679\nNivel 1 (fans): 500 subs [7%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [3%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "10/12 08:59",
+ "stats": "Suscriptores: 42 | Vistas de Shorts (90 días): 68.679\nNivel 1 (fans): 500 subs [8%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [4%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-10",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "Messi recibió la carta de Hogwarts 🪄⚽ #shorts",
+   "caption": "Messi recibió la carta de Hogwarts 🪄⚽ Pero en quidditch un gol vale 10 puntos y la Snitch 150: ¡15 goles de una! ¿La atrapa? #messi #harrypotter #quidditch #niideache",
+   "guion": "Messi recibió la carta de Hogwarts. Y ya juega al quidditch para Gryffindor. Pero ahí un gol vale diez puntos. Y atrapar la Snitch, ciento cincuenta. O sea, quince goles de una. La serie se estrena en Navidad.",
+   "estilo": "tipográfico",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Messi recibió la carta de Hogwarts.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "En quidditch, Messi necesitaría quince goles para igualar una Snitch.",
+      "puntaje": 3.7
+     },
+     {
+      "texto": "Messi ya juega para Gryffindor.",
+      "puntaje": 3.9
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-10",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "¿Por qué los Nobel se entregan HOY? 🏅 #shorts",
+   "caption": "Los Nobel se entregan hoy por una razón 🏅 Argentina tiene 5 y ningún país latinoamericano tiene más en ciencia 🇦🇷 ¿Cuántos sabías? #premionobel #ciencia #efemerides #niideache",
+   "guion": "Hoy se entregan los Nobel, y no es casualidad. Un diez de diciembre murió Alfred Nobel. El inventor de la dinamita. Argentina tiene cinco. Dos de la Paz y tres de ciencia. Ningún país latinoamericano tiene más en ciencia.",
+   "estilo": "3D (three.js, datos físicos)",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Hoy se entregan los Nobel, y no es casualidad.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Argentina tiene cinco Nobel y casi nadie sabe los nombres.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "El premio más famoso del mundo lo creó el inventor de la dinamita.",
+      "puntaje": 3.9
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-10",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "Las gallinas comen piedras A PROPÓSITO 🐔 #shorts",
+   "caption": "Las gallinas comen piedras a propósito 🐔🪨 No tienen dientes y las piedritas muelen el grano en la molleja. (No, no es la del asado 😅) #gallinas #animales #ciencia #niideache",
+   "guion": "Las gallinas comen piedras a propósito. No tienen dientes: tragan todo entero. Van a la molleja, un músculo que aprieta. Ahí muelen el grano como un molinillo. En los criaderos se las dan. No es la molleja del asado.",
+   "estilo": "Lego",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Las gallinas comen piedras a propósito.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "Las gallinas no tienen dientes, así que usan piedras.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "Tu molleja del asado no es lo que pensás.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-09",
    "slot": "a",
@@ -86,7 +176,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/nsTMBAovqe8 | Instagram: https://www.instagram.com/reel/Dgv1V6ByvFO/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -181,96 +271,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-08-d.mp4"
-  },
-  {
-   "fecha": "2026-12-07",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "Póker de Correa: River 6-1 y final con Central #shorts",
-   "caption": "Cuatro goles de Correa, tres en el segundo tiempo ⚽⚽⚽⚽ River 6-1 Independiente y Central 2-0 Boca, que no le ganaba desde 2019. El sábado, final en La Plata. ¿Quién sale campeón? 👇 #river #rosariocentral #torneoclausura #futbolargentino #niideache",
-   "guion": "Correa le hizo cuatro goles a Independiente. Tres, en el segundo tiempo. River ganó seis a uno y es finalista. Central le ganó dos a cero a Boca. No le ganaba desde 2019. El sábado, final en La Plata.",
-   "estilo": "noticiero",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Correa le hizo cuatro goles a Independiente.",
-      "puntaje": 4.3
-     },
-     {
-      "texto": "Central le ganó a Boca por primera vez desde 2019.",
-      "puntaje": 3.9
-     },
-     {
-      "texto": "La final del Clausura es River contra Central.",
-      "puntaje": 3.6
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/N0h3OpM1eHc | Instagram: https://www.instagram.com/reel/Dgp0xEcBp7V/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-07-a.mp4"
-  },
-  {
-   "fecha": "2026-12-07",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "Hoy NO es feriado: ¿te pagan doble? #shorts",
-   "caption": "Hoy no es feriado, es no laborable 📅 Decide tu empleador y si trabajás cobrás normal. Mañana 8/12 sí es feriado: si trabajás, doble 💸 ¿Hoy trabajaste? 👇 #feriado #findesemanalargo #trabajo #niideache",
-   "guion": "Hoy no es feriado: es no laborable. Parece lo mismo, pero no. Decide tu empleador si se trabaja. Y si trabajás, cobrás normal. Mañana sí es feriado. Si trabajás, te pagan doble.",
-   "estilo": "juego/quiz",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Hoy no es feriado: es no laborable.",
-      "puntaje": 4.2
-     },
-     {
-      "texto": "Si hoy trabajaste, no te pagan doble.",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "Mañana sí cobrás doble si trabajás.",
-      "puntaje": 3.4
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/21L3_j5DsOg | Instagram: https://www.instagram.com/reel/DgqeCF9shgq/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-07-b.mp4"
-  },
-  {
-   "fecha": "2026-12-07",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "La araña que cruza ríos con hilos de 25 metros 🕷️ #shorts",
-   "caption": "Una araña que cruza ríos con hilos de 25 metros 🕷️ Es la araña de corteza de Darwin, de Madagascar: a igual peso, la seda supera 5 veces al acero, y la suya es más dura que el kevlar. Spider-Man quedó corto. ¿Te dan miedo las arañas? 👇 #arañas #naturaleza #spiderman #animales #niideache",
-   "guion": "Una araña cruza ríos con hilos de veinticinco metros. Es la araña de corteza de Darwin. En Madagascar. A igual peso, la seda supera cinco veces al acero. Y la suya es más dura que el kevlar. Spider-Man quedó corto.",
-   "estilo": "glow sketch",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Una araña cruza ríos con hilos de veinticinco metros.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "A igual peso, la seda de araña es cinco veces más fuerte que el acero.",
-      "puntaje": 3.8
-     },
-     {
-      "texto": "Spider-Man se quedó corto: hay una araña real que hace esto.",
-      "puntaje": 3.5
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/7oBSYQGpbSE | Instagram: https://www.instagram.com/reel/Dgqru8aoIXt/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-07-d.mp4"
   }
  ]
 }
