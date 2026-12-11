@@ -1,7 +1,97 @@
 {
- "actualizado": "11/12 04:42",
+ "actualizado": "11/12 08:56",
  "stats": "Suscriptores: 43 | Vistas de Shorts (90 días): 73.736\nNivel 1 (fans): 500 subs [8%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [4%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-11",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "River le ganó a Central las tres finales que jugaron. Cinco a cero en 1937. Cuatro a tres en 2016. Dos a cero en 2023. Pero Central viene de eliminar a Boca. Mañana a las 19, en La Plata, la cuarta.",
+   "estilo": "noticiero",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "River le ganó a Central las tres finales que jugaron.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "Mañana se juega la cuarta final entre River y Central.",
+      "puntaje": 3.7
+     },
+     {
+      "texto": "Central nunca le ganó una final a River.",
+      "puntaje": 3.4
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-11",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Hoy es Día del Tango por dos cumpleaños. Gardel nació un once de diciembre. De Caro, también: nueve años después. Ben Molar lo notó en 1965. Tardó doce años en ser oficial. Y en 2009 fue patrimonio de la humanidad.",
+   "estilo": "pixel noche",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Hoy es el Día del Tango por dos cumpleaños.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Gardel y Julio De Caro cumplen años el mismo día.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "El Día del Tango tardó doce años en ser oficial.",
+      "puntaje": 3.3
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-11",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Si bostezás, tu perro se puede contagiar. En un estudio, lo hicieron 21 de 29 perros. A la gente le pasa solo a la mitad. Si solo abrís la boca, ninguno. Distinguen el de verdad. Y se contagian más con alguien conocido.",
+   "estilo": "comic",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Si bostezás, tu perro se te puede contagiar.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "Tu perro se contagia el bostezo más que vos.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Los perros saben cuándo bostezás de mentira.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-10",
    "slot": "a",
