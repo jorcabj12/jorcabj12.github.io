@@ -1,7 +1,97 @@
 {
- "actualizado": "11/12 23:38",
+ "actualizado": "12/12 08:57",
  "stats": "Suscriptores: 45 | Vistas de Shorts (90 días): 77.155\nNivel 1 (fans): 500 subs [9%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [4%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-12",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "Hoy se define el Clausura: qué se lleva el campeón 🏆 #shorts",
+   "caption": "Hoy a las 19 se define el Clausura en La Plata 🏆 Si empatan: alargue y penales. El campeón va directo a la Libertadores y en una semana juega otra final contra Belgrano. ¿Quién la levanta? 👇\n\n#river #rosariocentral #torneoclausura #futbolargentino #niideache",
+   "guion": "Hoy a las 19 se define el Clausura. Si empatan: alargue y penales. El campeón va directo a la Libertadores. Y en una semana juega otra final, contra Belgrano, en Córdoba. River goleó; Central eliminó a Boca.",
+   "estilo": "estudio oscuro",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Hoy a las 19 se define el Clausura.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "River o Central: hoy uno juega dos finales en una semana.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "Lo que se lleva el campeón de hoy no es solo la copa.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-12",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "El primer mensaje que cruzó el océano por radio: pip, pip, pip #shorts",
+   "caption": "Pip, pip, pip 📻 El primer mensaje de radio que cruzó el Atlántico fue la letra S en Morse, un día como hoy de 1901, con una antena colgada de un barrilete 🪁 ¿Sabés decir algo en Morse?\n\n#marconi #radio #historia #efemerides #niideache",
+   "guion": "El primer mensaje por radio que cruzó el mar: pip, pip, pip. Una S en Morse. Un día como hoy de 1901. Más de tres mil kilómetros. Marconi lo oyó con una antena en un barrilete. Decían que la Tierra curva lo frenaba.",
+   "estilo": "glow sketch",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "El primer mensaje por radio que cruzó el mar: pip, pip, pip.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "El primer mensaje transatlántico por radio tenía una sola letra.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Una antena colgada de un barrilete cambió el mundo un día como hoy.",
+      "puntaje": 3.5
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-12",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "¿Qué gasta más luz en tu lavarropas? #shorts",
+   "caption": "¿Qué gasta más luz en tu lavarropas? 🔌 Ni el motor ni el centrifugado: 8 de cada 10 partes se van en calentar el agua 🔥 Agua fría y carga completa ❄️🧺 ¿Vos con fría o caliente?\n\n#ahorro #lavarropas #tipsdehogar #niideache",
+   "guion": "¿Qué gasta más luz en tu lavarropas? ¿El motor? ¿El centrifugado? Ninguno. Ocho de cada diez partes se van en calentar el agua. Con agua fría, ese gasto casi desaparece. Y lavá siempre con carga completa.",
+   "estilo": "juego/quiz",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "¿Qué gasta más luz en tu lavarropas?",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Tu lavarropas gasta casi toda la luz en algo que no es lavar.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Dejá de pagar de más en el lavarropas con un botón.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-11",
    "slot": "a",
@@ -181,96 +271,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-10-d.mp4"
-  },
-  {
-   "fecha": "2026-12-09",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "El olor a lluvia lo hacen bacterias 🌧️ #shorts",
-   "caption": "Ese olor a lluvia de hoy lo hacen bacterias 🦠🌧️ Se llama petricor y tu nariz lo detecta en partes por billón. ¿Te gusta ese olor? #petricor #lluvia #ciencia #tormenta #niideache",
-   "guion": "Ese olor a lluvia de hoy lo hacen bacterias. Se llama petricor: sangre de las piedras. Es la geosmina, que largan en la tierra. Tu nariz la nota en partes por billón. Las gotas la tiran al aire con burbujitas.",
-   "estilo": "flat vector",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Ese olor a lluvia de hoy lo hacen bacterias.",
-      "puntaje": 4.4
-     },
-     {
-      "texto": "Hoy va a oler a lluvia, y ese olor tiene nombre.",
-      "puntaje": 3.7
-     },
-     {
-      "texto": "Lo que olés antes de la tormenta es sangre de piedras.",
-      "puntaje": 4.0
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/ci8Li6byIrA | Instagram: https://www.instagram.com/reel/Dgu-ZR-KOy0/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-09-a.mp4"
-  },
-  {
-   "fecha": "2026-12-09",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "Los dedos arrugados NO son por el agua 🖐️ #shorts",
-   "caption": "Los dedos arrugados de la pile NO son por el agua 🖐️💧 Es tu sistema nervioso: si se corta el nervio, no se arrugan. ¿Cuánto aguantás en la pile? #cuerpohumano #ciencia #verano #pileta #niideache",
-   "guion": "Los dedos arrugados de la pile no son por el agua. Es tu sistema nervioso. Si se corta el nervio, no se arrugan. Se achican los vasitos y la piel se pliega. Solo en manos y pies. Y en el mar tarda más.",
-   "estilo": "isométrico",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Los dedos arrugados de la pile no son por el agua.",
-      "puntaje": 4.3
-     },
-     {
-      "texto": "¿Por qué se te arrugan los dedos en la pileta?",
-      "puntaje": 3.8
-     },
-     {
-      "texto": "Si te cortan un nervio, tus dedos no se arrugan más.",
-      "puntaje": 3.9
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/JdRmMS1rQGM | Instagram: https://www.instagram.com/reel/Dgvnl6Egnaq/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-09-b.mp4"
-  },
-  {
-   "fecha": "2026-12-09",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "¿El aire en 18°? Estás pagando de más ❄️ #shorts",
-   "caption": "¿El aire en 18°? Estás pagando de más ❄️💸 Lo ideal es 24°: cada grado menos suma hasta 8% de consumo. Truco: aire en 24° + ventilador. ¿En cuánto lo tenés? #aireacondicionado #ahorro #verano #tarifas #niideache",
-   "guion": "Con el aire en dieciocho, pagás de más. Lo ideal: veinticuatro. Cada grado menos, hasta un ocho por ciento más. A dieciocho, casi la mitad más. El ventilador gasta ocho veces menos. Truco: usá los dos juntos.",
-   "estilo": "pizarrón",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Con el aire en dieciocho, pagás de más.",
-      "puntaje": 4.2
-     },
-     {
-      "texto": "Cada grado que bajás el aire te cuesta hasta un ocho por ciento.",
-      "puntaje": 3.9
-     },
-     {
-      "texto": "El ventilador gasta ocho veces menos que el aire.",
-      "puntaje": 3.6
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/nsTMBAovqe8 | Instagram: https://www.instagram.com/reel/Dgv1V6ByvFO/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-09-d.mp4"
   }
  ]
 }
