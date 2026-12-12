@@ -1,5 +1,5 @@
 {
- "actualizado": "12/12 08:57",
+ "actualizado": "12/12 11:47",
  "stats": "Suscriptores: 45 | Vistas de Shorts (90 días): 77.155\nNivel 1 (fans): 500 subs [9%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [4%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -26,11 +26,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-12-a.mp4"
   },
   {
    "fecha": "2026-12-12",
