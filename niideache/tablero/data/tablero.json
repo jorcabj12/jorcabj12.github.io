@@ -1,6 +1,6 @@
 {
- "actualizado": "12/12 17:48",
- "stats": "Suscriptores: 47 | Vistas de Shorts (90 días): 80.234\nNivel 1 (fans): 500 subs [9%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [4%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "12/12 19:46",
+ "stats": "Suscriptores: 47 | Vistas de Shorts (90 días): 80.210\nNivel 1 (fans): 500 subs [9%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [4%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-12",
@@ -56,7 +56,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/eiXlQP5wTP8 | Instagram: https://www.instagram.com/reel/Dg3WBFEJRtv/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -69,7 +69,7 @@
    "titulo": "¿Qué gasta más luz en tu lavarropas? #shorts",
    "caption": "¿Qué gasta más luz en tu lavarropas? 🔌 Ni el motor ni el centrifugado: 8 de cada 10 partes se van en calentar el agua 🔥 Agua fría y carga completa ❄️🧺 ¿Vos con fría o caliente?\n\n#ahorro #lavarropas #tipsdehogar #niideache",
    "guion": "¿Qué gasta más luz en tu lavarropas? ¿El motor? ¿El centrifugado? Ninguno. Ocho de cada diez partes se van en calentar el agua. Con agua fría, ese gasto casi desaparece. Y lavá siempre con carga completa.",
-   "estilo": "juego/quiz",
+   "estilo": "pizarrón (rondas tipo quiz)",
    "panel": {
     "ganchos": [
      {
@@ -90,7 +90,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-12-d.mp4"
   },
   {
    "fecha": "2026-12-11",
