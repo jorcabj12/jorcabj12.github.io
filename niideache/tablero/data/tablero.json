@@ -1,7 +1,97 @@
 {
- "actualizado": "13/12 06:11",
+ "actualizado": "13/12 09:04",
  "stats": "Suscriptores: 48 | Vistas de Shorts (90 días): 80.210\nNivel 1 (fans): 500 subs [9%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [4%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-13",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "River salió campeón sin hacer un solo gol. Cero a cero en ciento veinte minutos. Y dos goles anulados, uno por lado. En los penales, Beltrán atajó dos. Cuatro a dos. Su título oficial número setenta y tres.",
+   "estilo": "noticiero",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "River salió campeón sin hacer un solo gol.",
+      "puntaje": 4.4
+     },
+     {
+      "texto": "Dos atajadas de un pibe de 22 y River campeón.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "La final del Clausura terminó como empezó: 0 a 0.",
+      "puntaje": 3.7
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-13",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Esta noche llueven estrellas. Son las Gemínidas: hasta 150 por hora en el pico. Las deja un asteroide, Faetón. Entran a más de 30 kilómetros por segundo. Mirá después de medianoche, lejos de las luces.",
+   "estilo": "pixel noche",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Esta noche llueven estrellas.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Hoy podés ver 150 estrellas fugaces en una hora.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Las estrellas fugaces de esta noche las deja un asteroide.",
+      "puntaje": 3.5
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-13",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "En 1582 el mundo se salteó 10 días. Del 4 de octubre, directo al 15. El calendario juliano andaba mal. Cada año sumaba unos minutos de más. El 13 de diciembre era la noche más larga: el día de Santa Lucía.",
+   "estilo": "flat vector",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "En 1582 el mundo se salteó diez días.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "Hoy, 13 de diciembre, era la noche más larga del año.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Un calendario mal hecho dejó la noche más larga en el 13 de diciembre.",
+      "puntaje": 3.2
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-12",
    "slot": "a",
