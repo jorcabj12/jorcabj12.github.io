@@ -1,6 +1,6 @@
 {
- "actualizado": "13/12 11:47",
- "stats": "Suscriptores: 48 | Vistas de Shorts (90 días): 80.210\nNivel 1 (fans): 500 subs [9%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [4%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "13/12 17:48",
+ "stats": "Suscriptores: 49 | Vistas de Shorts (90 días): 83.115\nNivel 1 (fans): 500 subs [9%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [4%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-13",
@@ -26,7 +26,7 @@
      }
     ]
    },
-   "estado": "listo",
+   "estado": "publicado YouTube: https://youtube.com/shorts/smg6recDOHE | Instagram: https://www.instagram.com/reel/Dg5RiA8zV3u/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -36,8 +36,8 @@
    "fecha": "2026-12-13",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Esta noche llueven estrellas ☄️ Gemínidas #shorts",
+   "caption": "Esta noche llueven estrellas ☄️ Las Gemínidas tienen su pico del domingo 13 al lunes 14: hasta 150 meteoros por hora en condiciones ideales, dejados por el asteroide Faetón y entrando a más de 30 km por segundo. Mirá después de medianoche, lejos de las luces. ¿Cuántas vas a contar? 👇\n\n#geminidas #lluviadeestrellas #astronomia #cielo #niideache",
    "guion": "Esta noche llueven estrellas. Son las Gemínidas: hasta 150 por hora en el pico. Las deja un asteroide, Faetón. Entran a más de 30 kilómetros por segundo. Mirá después de medianoche, lejos de las luces.",
    "estilo": "pixel noche",
    "panel": {
@@ -60,7 +60,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-13-b.mp4"
   },
   {
    "fecha": "2026-12-13",
