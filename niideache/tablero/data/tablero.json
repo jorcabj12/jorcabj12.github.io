@@ -1,7 +1,97 @@
 {
- "actualizado": "13/12 22:09",
- "stats": "Suscriptores: 52 | Vistas de Shorts (90 días): 83.115\nNivel 1 (fans): 500 subs [10%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "14/12 09:03",
+ "stats": "Suscriptores: 53 | Vistas de Shorts (90 días): 83.115\nNivel 1 (fans): 500 subs [10%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-14",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "Anoche se cayó WhatsApp: no fue la peor vez 📵 #shorts",
+   "caption": "Anoche se cayeron WhatsApp, Instagram y Facebook 📵 Pero la peor caída fue en 2021: más de seis horas sin WhatsApp, y no fue un hackeo. ¿Vos te enteraste? #whatsapp #caida #instagram #niideache",
+   "guion": "Anoche se cayeron WhatsApp, Instagram y Facebook. De madrugada, mientras dormías. Pero no fue la peor caída. La peor fue en 2021: más de seis horas sin WhatsApp. Y no fue un hackeo: fue un error de mantenimiento.",
+   "estilo": "tipográfico",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Anoche se cayeron WhatsApp, Instagram y Facebook.",
+      "puntaje": 4.5
+     },
+     {
+      "texto": "Mientras dormías, se apagó medio internet.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Se cayó WhatsApp y no fue la peor vez.",
+      "puntaje": 3.8
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-14",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "¿Entraste en octubre? Igual cobrás aguinaldo 💸 #shorts",
+   "caption": "¿Entraste en octubre? Igual cobrás aguinaldo 💸 Mejor sueldo del semestre ÷ 12 × meses trabajados. Vence el 18 de diciembre. ¿Cuántos meses te tocan? #aguinaldo #sueldo #plata #niideache",
+   "guion": "¿Entraste en octubre? Igual cobrás aguinaldo. La cuenta es fácil: tu mejor sueldo del semestre, dividido doce, por los meses que trabajaste. Seis meses: medio sueldo. Tres: un cuarto. Vence el 18 de diciembre.",
+   "estilo": "isométrico",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "¿Entraste en octubre? Igual cobrás aguinaldo.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Tu aguinaldo se calcula con una sola división.",
+      "puntaje": 3.6
+     },
+     {
+      "texto": "Si trabajaste 3 meses, ¿cobrás aguinaldo?",
+      "puntaje": 4.0
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-14",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "¿Estornudás cuando salís al sol? ☀️🤧 #shorts",
+   "caption": "¿Salís al sol y estornudás? ☀️🤧 Le pasa a 1 de cada 4 personas: es el síndrome ACHOO, y se hereda. ¿A vos te pasa? #estornudo #sol #cuerpohumano #niideache",
+   "guion": "¿Salís al sol y estornudás? No sos el único. Le pasa a uno de cada cuatro. Se llama síndrome ACHOO. Los nervios del ojo y la nariz se cruzan. Se hereda: si lo tiene un padre, mitad de chances. Aristóteles ya lo preguntaba.",
+   "estilo": "comic",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "¿Salís al sol y estornudás? No sos el único.",
+      "puntaje": 4.4
+     },
+     {
+      "texto": "Una de cada cuatro personas estornuda al mirar el sol.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Estornudar con el sol tiene nombre: síndrome ACHOO.",
+      "puntaje": 3.7
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-13",
    "slot": "a",
@@ -181,96 +271,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-12-d.mp4"
-  },
-  {
-   "fecha": "2026-12-11",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "River y Central ya jugaron 3 finales: ¿cuántas ganó cada uno? #shorts",
-   "caption": "River y Central ya jugaron 3 finales y las 3 fueron de River: 5-0 en 1937, 4-3 en 2016 y 2-0 en 2023. Pero Central viene de eliminar a Boca. Mañana, 19 h en La Plata, la cuarta. ¿4 de 4 o se corta? 👇\n\n#river #rosariocentral #torneoclausura #futbolargentino #niideache",
-   "guion": "River le ganó a Central las tres finales que jugaron. Cinco a cero en 1937. Cuatro a tres en 2016. Dos a cero en 2023. Pero Central viene de eliminar a Boca. Mañana a las 19, en La Plata, la cuarta.",
-   "estilo": "noticiero",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "River le ganó a Central las tres finales que jugaron.",
-      "puntaje": 4.2
-     },
-     {
-      "texto": "Mañana se juega la cuarta final entre River y Central.",
-      "puntaje": 3.7
-     },
-     {
-      "texto": "Central nunca le ganó una final a River.",
-      "puntaje": 3.4
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/JbdVWy6hohI | Instagram: https://www.instagram.com/reel/Dg0H8tJgtLX/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-11-a.mp4"
-  },
-  {
-   "fecha": "2026-12-11",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "¿Por qué el Día del Tango es el 11 de diciembre? #shorts",
-   "caption": "Hoy es el Día del Tango por dos cumpleaños: Gardel (11/12/1890) y Julio De Caro (11/12/1899). Ben Molar lo notó en 1965, se hizo oficial en 1977 y en 2009 la UNESCO lo declaró patrimonio de la humanidad. ¿Sabés bailar tango? 👇\n\n#tango #diadeltango #gardel #efemerides #niideache",
-   "guion": "Hoy es Día del Tango por dos cumpleaños. Gardel nació un once de diciembre. De Caro, también: nueve años después. Ben Molar lo notó en 1965. Tardó doce años en ser oficial. Y en 2009 fue patrimonio de la humanidad.",
-   "estilo": "pixel noche",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Hoy es el Día del Tango por dos cumpleaños.",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "Gardel y Julio De Caro cumplen años el mismo día.",
-      "puntaje": 3.8
-     },
-     {
-      "texto": "El Día del Tango tardó doce años en ser oficial.",
-      "puntaje": 3.3
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/dkHTsRkjJxY | Instagram: https://www.instagram.com/reel/Dg0xOn9uhI8/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-11-b.mp4"
-  },
-  {
-   "fecha": "2026-12-11",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "¿Tu perro se contagia tus bostezos? 🥱 #shorts",
-   "caption": "Si bostezás, tu perro se puede contagiar 🥱 En un estudio, 21 de 29 perros lo hicieron (72%), más que la gente (más o menos la mitad). Si solo abrís la boca, ninguno: distinguen el de verdad. Y se contagian más con alguien conocido ❤️ ¿Ya bostezaste? 👇\n\n#perros #bostezo #ciencia #mascotas #niideache",
-   "guion": "Si bostezás, tu perro se puede contagiar. En un estudio, lo hicieron 21 de 29 perros. A la gente le pasa solo a la mitad. Si solo abrís la boca, ninguno. Distinguen el de verdad. Y se contagian más con alguien conocido.",
-   "estilo": "comic",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Si bostezás, tu perro se te puede contagiar.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "Tu perro se contagia el bostezo más que vos.",
-      "puntaje": 3.9
-     },
-     {
-      "texto": "Los perros saben cuándo bostezás de mentira.",
-      "puntaje": 3.6
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/5N8rmVbg_HE | Instagram: https://www.instagram.com/reel/Dg0-7JJNvjR/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-11-d.mp4"
   }
  ]
 }
