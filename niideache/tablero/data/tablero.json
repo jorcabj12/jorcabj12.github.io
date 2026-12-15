@@ -1,5 +1,5 @@
 {
- "actualizado": "15/12 17:47",
+ "actualizado": "15/12 19:47",
  "stats": "Suscriptores: 57 | Vistas de Shorts (90 días): 91.341\nNivel 1 (fans): 500 subs [11%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -71,7 +71,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/FcR0oEvylqU | Instagram: https://www.instagram.com/reel/Dg_EaWHi5RN/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -81,9 +81,9 @@
    "fecha": "2026-12-15",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Un perro chiquito puede soñar cada diez minutos. Los perros sueñan como nosotros, en la fase REM. Arranca más o menos a los veinte minutos de dormirse. Ahí mueven los ojos y las patas, como si corrieran. Los chicos tienen sueños cortos y seguidos. Los grandes sueñan menos seguido, pero más largo.",
+   "titulo": "¿Tu perro sueña? Los chicos, cada 10 minutos 🐶💤 #shorts",
+   "caption": "Un perro chico puede soñar cada 10 minutos 🐶💤 Sueñan en fase REM, como nosotros, y por eso mueven las patas como si corrieran. ¿Con qué sueña el tuyo? Contalo en los comentarios 👇 #perros #mascotas #sueños #niideache",
+   "guion": "Un perro chico puede soñar cada diez minutos. Sueñan como vos, en fase REM. Arranca a unos veinte minutos de dormir. Mueven ojos y patas como si corrieran. Los chicos, sueños cortos y seguidos. Los grandes, más largos.",
    "estilo": "pixel noche",
    "panel": {
     "ganchos": [
@@ -105,7 +105,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-15-d.mp4"
   },
   {
    "fecha": "2026-12-14",
