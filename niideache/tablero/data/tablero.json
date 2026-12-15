@@ -1,6 +1,6 @@
 {
- "actualizado": "15/12 12:30",
- "stats": "Suscriptores: 55 | Vistas de Shorts (90 días): 86.818\nNivel 1 (fans): 500 subs [11%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "15/12 15:12",
+ "stats": "Suscriptores: 57 | Vistas de Shorts (90 días): 86.818\nNivel 1 (fans): 500 subs [11%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-15",
@@ -26,11 +26,26 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/3q5MxhU7d7Y | Instagram: https://www.instagram.com/reel/Dg-bJ3CT647/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-15-a.mp4"
+  },
+  {
+   "fecha": "2026-12-15",
+   "slot": "c",
+   "hora": "16:00",
+   "titulo": "Elegí una canica antes de que se abra la compuerta 🏁 #shorts",
+   "caption": "Elegí tu canica ANTES de que se abra la compuerta 🏁 La física decide quién cae en los pozos y quién gana. Comentá tu color y hasta dónde llegó 👇 #carreradecanicas #marblerace #elegiuncolor #satisfying #niideache",
+   "guion": "",
+   "estilo": "",
+   "panel": {},
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": "videos/2026-12-15-c.mp4"
   },
   {
    "fecha": "2026-12-15",
