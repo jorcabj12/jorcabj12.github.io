@@ -1,7 +1,97 @@
 {
- "actualizado": "14/12 19:46",
- "stats": "Suscriptores: 53 | Vistas de Shorts (90 días): 86.818\nNivel 1 (fans): 500 subs [10%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "15/12 08:56",
+ "stats": "Suscriptores: 55 | Vistas de Shorts (90 días): 86.818\nNivel 1 (fans): 500 subs [11%] + 3M vistas [2%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-15",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "La voz de Gollum salió de un gato vomitando una bola de pelos. Ayer salió el tráiler de La cacería de Gollum. Andy Serkis vuelve a hacerlo, y esta vez también la dirige. Cuando buscaba la voz, miró a su gato. El gato tuvo arcadas para largar una bola de pelos. Ese ruido de garganta es el “gollum, gollum” de las películas.",
+   "estilo": "historias (caricatura animada)",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "La voz de Gollum salió de un gato vomitando una bola de pelos.",
+      "puntaje": 4.4
+     },
+     {
+      "texto": "Ayer salió el tráiler de Gollum, y su voz es un gato.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "Tu gato podría haber hecho a Gollum.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-15",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Ahora mismo respirás más por un lado de la nariz. Tapate uno y después el otro, y compará. Se llama ciclo nasal. Un lado se hincha y descansa, mientras el otro trabaja. Y cada pocas horas, cambian de turno. Por eso, acostado de costado, se te tapa el de abajo.",
+   "estilo": "rayos X",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Ahora mismo respirás más por un lado de la nariz.",
+      "puntaje": 4.5
+     },
+     {
+      "texto": "Tu nariz trabaja por turnos y no te avisa.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Tapate un lado de la nariz: uno está de franco.",
+      "puntaje": 3.7
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-15",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Un perro chiquito puede soñar cada diez minutos. Los perros sueñan como nosotros, en la fase REM. Arranca más o menos a los veinte minutos de dormirse. Ahí mueven los ojos y las patas, como si corrieran. Los chicos tienen sueños cortos y seguidos. Los grandes sueñan menos seguido, pero más largo.",
+   "estilo": "pixel noche",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Un perro chiquito puede soñar cada diez minutos.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Tu perro está soñando ahora mismo, y se nota en las patas.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Los perros sueñan, y los chicos sueñan más.",
+      "puntaje": 3.5
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-14",
    "slot": "a",
@@ -86,7 +176,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/5_0SrR1ES4I | Instagram: https://www.instagram.com/reel/Dg8taaevVTf/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -181,96 +271,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-13-d.mp4"
-  },
-  {
-   "fecha": "2026-12-12",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "Hoy se define el Clausura: qué se lleva el campeón 🏆 #shorts",
-   "caption": "Hoy a las 19 se define el Clausura en La Plata 🏆 Si empatan: alargue y penales. El campeón va directo a la Libertadores y en una semana juega otra final contra Belgrano. ¿Quién la levanta? 👇\n\n#river #rosariocentral #torneoclausura #futbolargentino #niideache",
-   "guion": "Hoy a las 19 se define el Clausura. Si empatan: alargue y penales. El campeón va directo a la Libertadores. Y en una semana juega otra final, contra Belgrano, en Córdoba. River goleó; Central eliminó a Boca.",
-   "estilo": "estudio oscuro",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Hoy a las 19 se define el Clausura.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "River o Central: hoy uno juega dos finales en una semana.",
-      "puntaje": 3.8
-     },
-     {
-      "texto": "Lo que se lleva el campeón de hoy no es solo la copa.",
-      "puntaje": 3.6
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/wPf44jyNwnY | Instagram: https://www.instagram.com/reel/Dg2suu7RFxM/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-12-a.mp4"
-  },
-  {
-   "fecha": "2026-12-12",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "El primer mensaje que cruzó el océano por radio: pip, pip, pip #shorts",
-   "caption": "Pip, pip, pip 📻 El primer mensaje de radio que cruzó el Atlántico fue la letra S en Morse, un día como hoy de 1901, con una antena colgada de un barrilete 🪁 ¿Sabés decir algo en Morse?\n\n#marconi #radio #historia #efemerides #niideache",
-   "guion": "El primer mensaje por radio que cruzó el mar: pip, pip, pip. Una S en Morse. Un día como hoy de 1901. Más de tres mil kilómetros. Marconi lo oyó con una antena en un barrilete. Decían que la Tierra curva lo frenaba.",
-   "estilo": "glow sketch",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "El primer mensaje por radio que cruzó el mar: pip, pip, pip.",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "El primer mensaje transatlántico por radio tenía una sola letra.",
-      "puntaje": 3.9
-     },
-     {
-      "texto": "Una antena colgada de un barrilete cambió el mundo un día como hoy.",
-      "puntaje": 3.5
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/eiXlQP5wTP8 | Instagram: https://www.instagram.com/reel/Dg3WBFEJRtv/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-12-b.mp4"
-  },
-  {
-   "fecha": "2026-12-12",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "¿Qué gasta más luz en tu lavarropas? #shorts",
-   "caption": "¿Qué gasta más luz en tu lavarropas? 🔌 Ni el motor ni el centrifugado: 8 de cada 10 partes se van en calentar el agua 🔥 Agua fría y carga completa ❄️🧺 ¿Vos con fría o caliente?\n\n#ahorro #lavarropas #tipsdehogar #niideache",
-   "guion": "¿Qué gasta más luz en tu lavarropas? ¿El motor? ¿El centrifugado? Ninguno. Ocho de cada diez partes se van en calentar el agua. Con agua fría, ese gasto casi desaparece. Y lavá siempre con carga completa.",
-   "estilo": "pizarrón (rondas tipo quiz)",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "¿Qué gasta más luz en tu lavarropas?",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "Tu lavarropas gasta casi toda la luz en algo que no es lavar.",
-      "puntaje": 3.9
-     },
-     {
-      "texto": "Dejá de pagar de más en el lavarropas con un botón.",
-      "puntaje": 3.6
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/GaJufc3IhBs | Instagram: https://www.instagram.com/reel/Dg3jxnLP05g/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-12-d.mp4"
   }
  ]
 }
