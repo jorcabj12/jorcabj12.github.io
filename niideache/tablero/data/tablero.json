@@ -1,6 +1,6 @@
 {
- "actualizado": "15/12 19:47",
- "stats": "Suscriptores: 57 | Vistas de Shorts (90 días): 91.341\nNivel 1 (fans): 500 subs [11%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "16/12 05:44",
+ "stats": "Suscriptores: 58 | Vistas de Shorts (90 días): 91.341\nNivel 1 (fans): 500 subs [11%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-15",
@@ -101,7 +101,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/zLuSTZJTTK8 | Instagram: https://www.instagram.com/reel/Dg_RooBNqj9/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -196,96 +196,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-14-d.mp4"
-  },
-  {
-   "fecha": "2026-12-13",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "River campeón sin hacer un solo gol 🏆 #shorts",
-   "caption": "River campeón del Clausura sin meter un gol 🏆 0-0 en 120 minutos, dos goles anulados (uno por lado) y Beltrán atajando dos penales. 4-2 y título oficial número 73. ¿Vale igual ganar por penales? 👇\n\n#river #torneoclausura #futbolargentino #penales #niideache",
-   "guion": "River salió campeón sin hacer un solo gol. Cero a cero en ciento veinte minutos. Y dos goles anulados, uno por lado. En los penales, Beltrán atajó dos. Cuatro a dos. Su título oficial número setenta y tres.",
-   "estilo": "noticiero",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "River salió campeón sin hacer un solo gol.",
-      "puntaje": 4.4
-     },
-     {
-      "texto": "Dos atajadas de un pibe de 22 y River campeón.",
-      "puntaje": 3.9
-     },
-     {
-      "texto": "La final del Clausura terminó como empezó: 0 a 0.",
-      "puntaje": 3.7
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/smg6recDOHE | Instagram: https://www.instagram.com/reel/Dg5RiA8zV3u/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-13-a.mp4"
-  },
-  {
-   "fecha": "2026-12-13",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "Esta noche llueven estrellas ☄️ Gemínidas #shorts",
-   "caption": "Esta noche llueven estrellas ☄️ Las Gemínidas tienen su pico del domingo 13 al lunes 14: hasta 150 meteoros por hora en condiciones ideales, dejados por el asteroide Faetón y entrando a más de 30 km por segundo. Mirá después de medianoche, lejos de las luces. ¿Cuántas vas a contar? 👇\n\n#geminidas #lluviadeestrellas #astronomia #cielo #niideache",
-   "guion": "Esta noche llueven estrellas. Son las Gemínidas: hasta 150 por hora en el pico. Las deja un asteroide, Faetón. Entran a más de 30 kilómetros por segundo. Mirá después de medianoche, lejos de las luces.",
-   "estilo": "pixel noche",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Esta noche llueven estrellas.",
-      "puntaje": 4.3
-     },
-     {
-      "texto": "Hoy podés ver 150 estrellas fugaces en una hora.",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "Las estrellas fugaces de esta noche las deja un asteroide.",
-      "puntaje": 3.5
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/VJ-UJj4afdY | Instagram: https://www.instagram.com/reel/Dg564XnsVIE/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-13-b.mp4"
-  },
-  {
-   "fecha": "2026-12-13",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "El año que el mundo se salteó 10 días 📅 #shorts",
-   "caption": "En 1582 el mundo se salteó 10 días 📅 Se pasó del 4 de octubre directo al 15 para arreglar el calendario juliano, que sumaba unos minutos de más por año. Por eso el 13 de diciembre, Santa Lucía, era \"la noche más larga\". ¿Te imaginás perder 10 días? 👇\n\n#santalucia #calendario #historia #1582 #niideache",
-   "guion": "En 1582 el mundo se salteó 10 días. Del 4 de octubre, directo al 15. El calendario juliano andaba mal. Cada año sumaba unos minutos de más. El 13 de diciembre era la noche más larga: el día de Santa Lucía.",
-   "estilo": "flat vector",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "En 1582 el mundo se salteó diez días.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "Hoy, 13 de diciembre, era la noche más larga del año.",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "Un calendario mal hecho dejó la noche más larga en el 13 de diciembre.",
-      "puntaje": 3.2
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/hXRNIl0SEi0 | Instagram: https://www.instagram.com/reel/Dg6IlY9sdMs/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-13-d.mp4"
   }
  ]
 }
