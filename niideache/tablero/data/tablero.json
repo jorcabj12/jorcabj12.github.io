@@ -1,13 +1,13 @@
 {
- "actualizado": "17/12 09:02",
+ "actualizado": "17/12 11:45",
  "stats": "Suscriptores: 59 | Vistas de Shorts (90 días): 94.796\nNivel 1 (fans): 500 subs [11%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-17",
    "slot": "a",
    "hora": "13:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "El primer vuelo en avión duró 12 segundos ✈️ #shorts",
+   "caption": "El primer vuelo en avión duró 12 segundos ✈️ Fue un día como hoy, en 1903: Orville Wright voló 37 metros, ni media cuadra. Ese día hicieron 4 vuelos y el mejor llegó a 59 segundos. ¿Te subías? 🤔 #hermanoswright #aviones #historia #efemerides #niideache",
    "guion": "El primer vuelo en avión duró doce segundos. Menos que este video. Un día como hoy, en mil novecientos tres. Orville Wright voló treinta y siete metros. Ni media cuadra. El mejor del día duró cincuenta y nueve.",
    "estilo": "Lego",
    "panel": {
@@ -26,11 +26,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-17-a.mp4"
   },
   {
    "fecha": "2026-12-17",
