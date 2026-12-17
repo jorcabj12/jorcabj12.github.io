@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alias rápido</title>
+<meta name="claude:search" content="Herramienta para el celular que lee con una foto el alias o CVU de un cartel de comercio y lo copia en un toque para pegarlo en la billetera virtual. Reconoce el texto dentro del navegador, sugiere el alias detectado y guarda comercios frecuentes. Tipo escáner de alias, lector OCR de CBU, atajo para transferir.">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#4fb3e8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#eef4fa);--sky:#4fb3e8;--deep:light-dark(#10223a,#08111d);--card:light-dark(#f2f7fb,#132438);--line:light-dark(#d6e4ef,#24384f);--mut:light-dark(#506179,#9fb2c6);--acc:#ff7a1a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Outfit,system-ui,sans-serif;line-height:1.05;margin:0}
+button,input,textarea{font:inherit;font-size:16px}
+button,.btn{min-height:48px;border-radius:14px;border:0;cursor:pointer;font-weight:600;padding:0 18px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:560px;margin:0 auto;padding:0 16px 40px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--sky);color:#10223a;padding:22px 16px 26px;padding-top:max(22px,env(safe-area-inset-top))}
+.top div{max-width:560px;margin:0 auto}
+.top h1{font-size:clamp(32px,9vw,44px)}
+.top p{margin:6px 0 18px;font-weight:500}
+.scan{width:100%;min-height:120px;background:#10223a;color:#fff;font-family:Outfit,sans-serif;font-size:24px;border-radius:22px;flex-direction:column;gap:6px;box-shadow:0 8px 0 #0a1626}
+.scan small{font:500 14px Inter,sans-serif;color:#bfe3f7}
+.scan svg{width:40px;height:40px}
+#file{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+#stat{margin:14px 0 0;font-size:14px;font-weight:500;min-height:21px}
+.bar{height:6px;background:rgba(16,34,58,.2);border-radius:3px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:#10223a;transition:width .2s}
+</style>
+<header class="top"><div>
+<h1>Alias rápido</h1>
+<p>Sacale una foto al cartel y copiá el alias en un toque.</p>
+<label class="btn scan" for="file">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M8 12h8"/></svg>
+Escanear alias
+<small>Cámara o foto de la galería</small>
+</label>
+<input id="file" type="file" accept="image/*" capture="environment">
+<p id="stat" role="status">Preparando el lector…</p>
+<div class="bar"><i id="prog"></i></div>
+</div></header>
+
+<style>
+.res{margin-top:22px}
+.res h2{font-size:22px;margin-bottom:10px}
+#prev{display:none;width:100%;max-height:200px;object-fit:contain;border-radius:14px;background:var(--card);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{min-height:44px;background:var(--card);color:var(--ink);border:2px solid var(--line);font-weight:500;padding:0 14px;overflow-wrap:anywhere}
+.chip[aria-pressed=true]{border-color:var(--acc);background:light-dark(#fff1e6,#3a2412)}
+.chip b{color:var(--mut);font-weight:500;font-size:13px}
+#alias{width:100%;min-height:60px;border:2px solid var(--line);border-radius:14px;padding:0 14px;background:var(--bg);color:var(--ink);font-size:20px;font-weight:600;letter-spacing:.01em}
+.row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px;margin-top:10px}
+#copy{background:var(--acc);color:#1d0d00;font-size:18px;min-height:56px}
+#saveBtn{background:var(--card);color:var(--ink);border:2px solid var(--line);min-height:56px}
+#ok{display:none;margin-top:12px;background:var(--card);border-radius:14px;padding:12px 14px;font-size:15px}
+#ok a{color:var(--ink);font-weight:600}
+#saveBox{display:none;margin-top:10px;gap:8px;grid-template-columns:minmax(0,1fr) auto}
+#name{min-height:48px;border:2px solid var(--line);border-radius:14px;padding:0 12px;background:var(--bg);color:var(--ink)}
+#saveOk{background:#10223a;color:#fff}
+details{margin-top:14px;font-size:15px}
+summary{cursor:pointer;color:var(--mut);font-weight:500;min-height:44px;display:flex;align-items:center}
+#paste{width:100%;min-height:80px;border:2px solid var(--line);border-radius:14px;padding:10px;background:var(--bg);color:var(--ink)}
+</style>
+<main>
+<section class="res" id="res">
+<h2>Alias</h2>
+<img id="prev" alt="Foto escaneada">
+<div class="chips" id="chips"></div>
+<input id="alias" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="alias.o.cvu" aria-label="Alias o CVU">
+<div class="row">
+<button id="copy">Copiar</button>
+<button id="saveBtn">Guardar</button>
+</div>
+<div id="saveBox"><input id="name" placeholder="Nombre del comercio" aria-label="Nombre del comercio"><button id="saveOk">OK</button></div>
+<div id="ok">✓ Copiado. Abrí tu billetera y pegalo. <a href="mercadopago://">Abrir Mercado Pago</a></div>
+<details><summary>¿Letra a mano? Copiala con Texto en vivo o Google Lens y pegala acá</summary>
+<textarea id="paste" placeholder="Pegá el texto y busco el alias"></textarea></details>
+</section>
+
+<style>
+.fav{margin-top:28px}
+.fav h2{font-size:22px;margin-bottom:4px}
+.fav p{margin:0 0 12px;color:var(--mut);font-size:14px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;border-top:1px solid var(--line);padding:10px 0}
+.item b{display:block;font-weight:600}
+.item span{display:block;color:var(--mut);font-size:14px;overflow-wrap:anywhere}
+.item .c{background:var(--sky);color:#10223a;min-height:44px;padding:0 14px}
+.item .d{background:none;color:var(--mut);min-height:44px;min-width:44px;padding:0;font-size:20px}
+.empty{color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding:12px 0}
+</style>
+<section class="fav">
+<h2>Frecuentes</h2>
+<p>Se guardan solo en este celular.</p>
+<div id="favs"></div>
+<h2 style="margin-top:22px">Últimos copiados</h2>
+<div id="hist"></div>
+</section>
+</main>
+
+<script src="t/tesseract.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const base=new URL('t/',location.href).href;
+let worker=null,ready=null;
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))||[]}catch(e){return[]}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+function status(t,p){$('stat').textContent=t;if(p!=null)$('prog').style.width=Math.round(p*100)+'%'}
+
+function init(){
+  if(ready)return ready;
+  ready=(async()=>{
+    worker=await Tesseract.createWorker('eng',1,{
+      workerPath:base+'w.js',workerBlobURL:false,corePath:base+'core',langPath:base+'lang',gzip:false,
+      logger:m=>{if(m.status==='recognizing text')status('Leyendo el cartel…',m.progress);else if(m.progress!=null&&!worker)status('Preparando el lector (la primera vez tarda un poco)…',m.progress)}
+    });
+    await worker.setParameters({tessedit_pageseg_mode:'11'});
+    status('Listo. Tocá Escanear alias.',1);
+    return worker;
+  })().catch(e=>{ready=null;status('No pude cargar el lector. Probá de nuevo.',0);throw e});
+  return ready;
+}
+
+function prep(img){
+  const max=1800,s=Math.min(1,max/Math.max(img.naturalWidth,img.naturalHeight));
+  const c=document.createElement('canvas');c.width=Math.round(img.naturalWidth*s);c.height=Math.round(img.naturalHeight*s);
+  const x=c.getContext('2d');x.filter='grayscale(1) contrast(1.4)';x.drawImage(img,0,0,c.width,c.height);return c;
+}
+
+const bad=/(www|http|@|\.com$|\.com\.ar$|\.gob|\.net$|\.org$)/i;
+function find(text){
+  const out=new Map(),add=(v,score,kind)=>{v=v.toLowerCase().replace(/^[.\-]+|[.\-]+$/g,'');if(!v)return;const p=out.get(v);if(!p||p.score<score)out.set(v,{v,score,kind})};
+  const flat=text.replace(/[|]/g,'l');
+  for(const m of flat.replace(/(\d)[ \-](?=\d)/g,'$1').matchAll(/\b\d{22}\b/g))add(m[0],90,'CVU/CBU');
+  const lines=flat.split(/\n/);
+  lines.forEach((ln,i)=>{
+    const k=ln.match(/alias\s*[:\-]?\s*([A-Za-z0-9.\-]{6,20})/i);
+    if(k&&!/^alias$/i.test(k[1])&&!bad.test(k[1]))add(k[1],100,'alias');
+    else if(/alias\s*[:\-]?\s*$/i.test(ln)&&lines[i+1]){const n=lines[i+1].trim().match(/^[A-Za-z0-9.\-]{6,20}/);if(n&&!bad.test(n[0]))add(n[0],95,'alias')}
+  });
+  for(const m of flat.matchAll(/(?:^|[\s:])([A-Za-z0-9\-]+(?:\.[A-Za-z0-9\-]+)+)(?=$|[\s,;])/gm)){const v=m[1];if(v.length>=6&&v.length<=20&&!bad.test(v)&&/[a-z]/i.test(v))add(v,60+(v.split('.').length>2?10:0),'alias')}
+  return [...out.values()].sort((a,b)=>b.score-a.score).slice(0,5);
+}
+
+function show(c){
+  $('chips').innerHTML=c.length?c.map((x,i)=>`<button class="chip" data-v="${esc(x.v)}" aria-pressed="${i===0}">${esc(x.v)} <b>${esc(x.kind)}</b></button>`).join(''):'<p style="margin:0;color:var(--mut);font-size:14px">No encontré un alias claro. Si está escrito a mano, usá Texto en vivo (iPhone) o Google Lens (Android): copiá el texto y pegalo abajo.</p>';
+  if(c[0])$('alias').value=c[0].v;else document.querySelector('details').open=true;
+  $('ok').style.display='none';
+}
+
+$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;$('chips').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));$('alias').value=b.dataset.v;$('ok').style.display='none'});
+
+let ai=null;
+(async()=>{try{const sm=await window.claude?.use?.('sample');if(sm&&(await sm.limits()).images)ai=sm}catch(e){}})();
+
+function cbuOk(c){if(!/^\d{22}$/.test(c))return false;const d=[...c].map(Number),w1=[7,1,3,9,7,1,3],w2=[3,9,7,1,3,9,7,1,3,9,7,1,3];
+  const s1=w1.reduce((a,w,i)=>a+w*d[i],0),s2=w2.reduce((a,w,i)=>a+w*d[8+i],0);return (10-s1%10)%10===d[7]&&(10-s2%10)%10===d[21]}
+
+function blob(img){const max=1400,s=Math.min(1,max/Math.max(img.naturalWidth,img.naturalHeight)),c=document.createElement('canvas');
+  c.width=Math.round(img.naturalWidth*s);c.height=Math.round(img.naturalHeight*s);c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+  return new Promise(r=>c.toBlob(r,'image/jpeg',.85))}
+
+async function readAI(img){
+  const b=await blob(img);
+  const r=await ai.json(`La imagen es un cartel o papel (impreso o escrito a mano) de un comercio en Argentina para cobrar por transferencia. Leé con cuidado y extraé los datos para transferir.
+Un alias tiene 6 a 20 caracteres: letras, números, puntos o guiones (ej: jor.boca.mp). Escribilo en minúsculas, sin espacios.
+Un CVU o CBU tiene exactamente 22 dígitos; juntalos sin espacios.
+No inventes: si un carácter es dudoso, elegí el más probable.
+Respondé solo JSON: {"items":[{"value":"...","type":"alias"|"cvu"}]} con lo más claro primero. Si no hay nada, {"items":[]}.`,{images:[b],modelTier:'default'});
+  return (r?.items||[]).map(x=>({v:String(x.value||'').toLowerCase().replace(/\s+/g,''),kind:x.type==='cvu'?'CVU/CBU':'alias'}))
+    .filter(x=>x.kind==='alias'?/^[a-z0-9.\-]{6,20}$/.test(x.v):/^\d{22}$/.test(x.v))
+    .map(x=>x.kind==='alias'?x:{...x,kind:cbuOk(x.v)?'CVU ✓ válido':'CVU ⚠ revisar'});
+}
+
+$('file').addEventListener('change',async e=>{
+  const f=e.target.files[0];if(!f)return;
+  const url=URL.createObjectURL(f),img=$('prev');img.src=url;img.style.display='block';
+  $('res').scrollIntoView({behavior:'smooth',block:'start'});
+  try{
+    await img.decode();
+    let c=[];
+    if(ai){
+      status('Leyendo con Claude (sirve para letra a mano)…',.5);
+      try{c=await readAI(img)}catch(err){if(err?.code==='not_granted')ai=null}
+    }
+    if(!c.length){
+      const w=await init();status('Leyendo el cartel…',0);
+      const {data}=await w.recognize(prep(img));
+      c=find(data.text).map(x=>x.kind==='CVU/CBU'?{...x,kind:cbuOk(x.v)?'CVU ✓ válido':'CVU ⚠ revisar'}:x);
+    }
+    show(c);
+    status(c.length?'Listo. Revisá y tocá Copiar.':'No encontré un alias.',1);
+  }catch(err){status('Algo falló al leer la foto. Probá de nuevo.',0)}
+  e.target.value='';
+});
+
+$('paste').addEventListener('input',e=>{const c=find(e.target.value);if(c.length)show(c)});
+
+async function copy(v,btn){
+  v=(v||'').trim();if(!v)return;
+  try{await navigator.clipboard.writeText(v)}catch(e){const a=$('alias');a.value=v;a.select();try{document.execCommand('copy')}catch(_){}}
+  const h=store.get('ar_hist').filter(x=>x!==v);h.unshift(v);store.set('ar_hist',h.slice(0,5));render();
+  if(btn){const t=btn.textContent;btn.textContent='✓ Copiado';setTimeout(()=>btn.textContent=t,1500)}
+}
+$('copy').addEventListener('click',async e=>{await copy($('alias').value,e.currentTarget);if($('alias').value.trim())$('ok').style.display='block'});
+$('saveBtn').addEventListener('click',()=>{if(!$('alias').value.trim())return;$('saveBox').style.display='grid';$('name').focus()});
+function save(){const v=$('alias').value.trim(),n=$('name').value.trim()||v;if(!v)return;const f=store.get('ar_favs').filter(x=>x.v!==v);f.unshift({n,v});store.set('ar_favs',f);$('name').value='';$('saveBox').style.display='none';render()}
+$('saveOk').addEventListener('click',save);
+$('name').addEventListener('keydown',e=>{if(e.key==='Enter')save()});
+
+function render(){
+  const f=store.get('ar_favs'),h=store.get('ar_hist');
+  $('favs').innerHTML=f.length?f.map((x,i)=>`<div class="item"><div><b>${esc(x.n)}</b><span>${esc(x.v)}</span></div><button class="c" data-v="${esc(x.v)}">Copiar</button><button class="d" data-i="${i}" aria-label="Borrar ${esc(x.n)}">×</button></div>`).join(''):'<p class="empty">Guardá los comercios a los que pagás seguido.</p>';
+  $('hist').innerHTML=h.length?h.map(v=>`<div class="item" style="grid-template-columns:minmax(0,1fr) auto"><div><span style="color:var(--ink)">${esc(v)}</span></div><button class="c" data-v="${esc(v)}">Copiar</button></div>`).join(''):'<p class="empty">Todavía no copiaste nada.</p>';
+}
+document.querySelector('.fav').addEventListener('click',e=>{
+  const c=e.target.closest('.c'),d=e.target.closest('.d');
+  if(c)copy(c.dataset.v,c);
+  if(d){const f=store.get('ar_favs');f.splice(+d.dataset.i,1);store.set('ar_favs',f);render()}
+});
+
+render();
+setTimeout(()=>{if(!ai)init().catch(()=>{});else status('Listo. Tocá Escanear alias.',1)},2500);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#alias,#name,#paste').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
