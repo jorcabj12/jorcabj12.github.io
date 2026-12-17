@@ -180,6 +180,15 @@ function show(c){
   $('ok').style.display='none';
 }
 
+async function autoCopy(c){
+  if(!c.length)return;
+  try{await navigator.clipboard.writeText(c[0].v);
+    const h=store.get('ar_hist').filter(x=>x!==c[0].v);h.unshift(c[0].v);store.set('ar_hist',h.slice(0,5));render();
+    $('ok').style.display='block';$('ok').firstChild.textContent='✓ Ya está copiado, pegalo en tu billetera. ¿Cuál abro?';
+    status('¡Listo! Ya está copiado.',1);
+  }catch(e){$('copy').focus();status('Listo. Tocá Copiar.',1)}
+}
+
 $('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;$('chips').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));$('alias').value=b.dataset.v;$('ok').style.display='none'});
 
 let ai=null;
@@ -222,6 +231,7 @@ $('file').addEventListener('change',async e=>{
     }
     show(c);
     status(c.length?'Listo. Revisá y tocá Copiar.':'No encontré un alias.',1);
+    autoCopy(c);
   }catch(err){status('Algo falló al leer la foto. Probá de nuevo.',0)}
   e.target.value='';
 });
@@ -234,7 +244,7 @@ async function copy(v,btn){
   const h=store.get('ar_hist').filter(x=>x!==v);h.unshift(v);store.set('ar_hist',h.slice(0,5));render();
   if(btn){const t=btn.textContent;btn.textContent='✓ Copiado';setTimeout(()=>btn.textContent=t,1500)}
 }
-$('copy').addEventListener('click',async e=>{await copy($('alias').value,e.currentTarget);if(!$('alias').value.trim())return;$('ok').style.display='block';const c=chosen();if(c.length===1&&$('auto').checked)setTimeout(()=>{location.href=c[0].l},400)});
+$('copy').addEventListener('click',async e=>{await copy($('alias').value,e.currentTarget);if(!$('alias').value.trim())return;$('ok').style.display='block';$('ok').firstChild.textContent='✓ Copiado. ¿A qué app vas a pegarlo?';const c=chosen();if(c.length===1&&$('auto').checked)setTimeout(()=>{location.href=c[0].l},400)});
 $('saveBtn').addEventListener('click',()=>{if(!$('alias').value.trim())return;$('saveBox').style.display='grid';$('name').focus()});
 function save(){const v=$('alias').value.trim(),n=$('name').value.trim()||v;if(!v)return;const f=store.get('ar_favs').filter(x=>x.v!==v);f.unshift({n,v});store.set('ar_favs',f);$('name').value='';$('saveBox').style.display='none';render()}
 $('saveOk').addEventListener('click',save);
@@ -269,7 +279,7 @@ $('liveBtn').addEventListener('click',async()=>{
       const c=find(data.text).map(x=>x.kind==='CVU/CBU'?{...x,kind:cbuOk(x.v)?'CVU ✓ válido':'CVU ⚠ revisar'}:x).filter(x=>x.kind!=='CVU ⚠ revisar');
       if(c.length&&(c[0].score>=70||c[0].kind.startsWith('CVU'))){
         const f=roi(v);const im=$('prev');im.src=f.toDataURL('image/jpeg',.8);im.style.display='block';
-        stopLive();show(c);status('¡Lo encontré! Revisá y tocá Copiar.',1);navigator.vibrate?.(80);$('res').scrollIntoView({behavior:'smooth'})}
+        stopLive();show(c);status('¡Lo encontré! Revisá y tocá Copiar.',1);autoCopy(c);navigator.vibrate?.(80);$('res').scrollIntoView({behavior:'smooth'})}
     }catch(e){}finally{busy=false}
   },700);
 });
