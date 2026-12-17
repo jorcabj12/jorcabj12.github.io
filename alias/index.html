@@ -244,7 +244,7 @@ $('file').addEventListener('change',async e=>{
 
 $('paste').addEventListener('input',e=>{const c=find(e.target.value).map(x=>x.kind==='CVU/CBU'?{...x,kind:cbuOk(x.v)?'CVU ✓ válido':'CVU ⚠ revisar'}:x);if(c.length){show(c);autoCopy(c)}});
 {const ios=/iphone|ipad/i.test(navigator.userAgent);
- $('kbHint').textContent=ios?'iPhone: tocá el cuadro, tocá de nuevo y elegí "Escanear texto" (ícono de texto en el teclado). Apuntá al alias: lee hasta letra a mano.':'Android: abrí Google Lens, apuntá al alias, copiá el texto y pegalo acá.';
+ $('kbHint').textContent=ios?'iPhone: con el cursor en el cuadro, tocalo una vez más → "Autorrellenar" → "Escanear texto". Se abre la cámara: apuntá al alias y tocá Insertar. Lee hasta letra a mano.':'Android: abrí Google Lens, apuntá al alias, copiá el texto y pegalo acá.';
  if(ios){$('det').open=true;$('kbBtn').hidden=false}
  $('kbBtn').addEventListener('click',()=>{$('det').open=true;const t=$('paste');t.value='';t.focus();t.scrollIntoView({block:'center'})})}
 
