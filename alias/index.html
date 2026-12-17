@@ -38,7 +38,7 @@ main{max-width:560px;margin:0 auto;padding:0 16px 40px}
 .vw{position:relative;margin-top:12px;border-radius:18px;overflow:hidden;background:#000;aspect-ratio:4/3}
 #vid{width:100%;height:100%;object-fit:cover;display:block}
 .frame{position:absolute;left:8%;right:8%;top:30%;bottom:30%;border:3px solid #ff7a1a;border-radius:12px;box-shadow:0 0 0 999px rgba(0,0,0,.35)}
-#liveStop{width:100%;margin-top:10px;background:#10223a;color:#fff}
+.lrow{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px;margin-top:10px}#snap{background:#ff7a1a;color:#1d0d00;font-size:18px;min-height:56px}#liveStop{background:#10223a;color:#fff;min-height:56px}
 #file{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
 #stat{margin:14px 0 0;font-size:14px;font-weight:500;min-height:21px}
 .bar{height:6px;background:rgba(16,34,58,.2);border-radius:3px;overflow:hidden;margin-top:6px}
@@ -55,7 +55,7 @@ Escanear alias
 <input id="file" type="file" accept="image/*" capture="environment">
 <button id="liveBtn" class="btn live" hidden>Cámara en vivo</button>
 <div id="livePanel" hidden><div class="vw"><video id="vid" playsinline muted></video><i class="frame"></i></div>
-<button id="liveStop" class="btn">Cerrar cámara</button></div>
+<div class="lrow"><button id="snap" class="btn">📸 Capturar</button><button id="liveStop" class="btn">Cerrar</button></div></div>
 <p id="stat" role="status">Preparando el lector…</p>
 <div class="bar"><i id="prog"></i></div>
 </div></header>
@@ -144,7 +144,7 @@ function init(){
   ready=(async()=>{
     worker=await Tesseract.createWorker('eng',1,{
       workerPath:base+'w.js',workerBlobURL:false,corePath:base+'core',langPath:base+'lang',gzip:false,
-      logger:m=>{if(m.status==='recognizing text')status('Leyendo el cartel…',m.progress);else if(m.progress!=null&&!worker)status('Preparando el lector (la primera vez tarda un poco)…',m.progress)}
+      logger:m=>{if(stream)return;if(m.status==='recognizing text')status('Leyendo el cartel…',m.progress);else if(m.progress!=null&&!worker)status('Preparando el lector (la primera vez tarda un poco)…',m.progress)}
     });
     await worker.setParameters({tessedit_pageseg_mode:'11'});
     status('Listo. Tocá Escanear alias.',1);
@@ -267,21 +267,30 @@ if(canLive)$('liveBtn').hidden=false;
 function roi(v){const w=v.videoWidth,h=v.videoHeight,c=document.createElement('canvas'),x=w*.08,y=h*.3,cw=w*.84,ch=h*.4,s=Math.min(1,1400/cw);
   c.width=cw*s;c.height=ch*s;const g=c.getContext('2d');g.filter='grayscale(1) contrast(1.5)';g.drawImage(v,x,y,cw,ch,0,0,c.width,c.height);return c}
 function stopLive(){clearInterval(timer);timer=null;if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;$('livePanel').hidden=true;$('liveBtn').hidden=!canLive}
+function grab(v){const c=document.createElement('canvas'),s=Math.min(1,1600/Math.max(v.videoWidth,v.videoHeight));c.width=v.videoWidth*s;c.height=v.videoHeight*s;c.getContext('2d').drawImage(v,0,0,c.width,c.height);return c}
+let tries=0;
 $('liveBtn').addEventListener('click',async()=>{
   try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment',width:{ideal:1920},height:{ideal:1080}},audio:false})}
   catch(e){status('No pude abrir la cámara. Usá Escanear alias.',0);$('liveBtn').hidden=true;return}
-  const v=$('vid');v.srcObject=stream;await v.play();$('livePanel').hidden=false;$('liveBtn').hidden=true;
-  status('Encuadrá el alias dentro del recuadro…',0);
-  const w=await init();
+  const v=$('vid');v.srcObject=stream;$('livePanel').hidden=false;$('liveBtn').hidden=true;
+  try{await v.play()}catch(e){}
+  status('Encuadrá el alias en el recuadro, o tocá Capturar.',0);tries=0;
+  const w=await init();if(!stream)return;
   timer=setInterval(async()=>{
-    if(busy||!v.videoWidth)return;busy=true;
+    if(busy||!v.videoWidth)return;busy=true;tries++;
+    if(tries===8)status('No lo encuentro solo. Tocá Capturar (sirve si es letra a mano).',0);
     try{const {data}=await w.recognize(roi(v));
       const c=find(data.text).map(x=>x.kind==='CVU/CBU'?{...x,kind:cbuOk(x.v)?'CVU ✓ válido':'CVU ⚠ revisar'}:x).filter(x=>x.kind!=='CVU ⚠ revisar');
-      if(c.length&&(c[0].score>=70||c[0].kind.startsWith('CVU'))){
-        const f=roi(v);const im=$('prev');im.src=f.toDataURL('image/jpeg',.8);im.style.display='block';
+      if(c.length&&stream){
+        $('prev').src=grab(v).toDataURL('image/jpeg',.85);$('prev').style.display='block';
         stopLive();show(c);status('¡Lo encontré! Revisá y tocá Copiar.',1);autoCopy(c);navigator.vibrate?.(80);$('res').scrollIntoView({behavior:'smooth'})}
     }catch(e){}finally{busy=false}
   },700);
+});
+$('snap').addEventListener('click',()=>{
+  const v=$('vid');if(!v.videoWidth)return;
+  const c=grab(v);stopLive();
+  c.toBlob(b=>{const dt=new DataTransfer();dt.items.add(new File([b],'captura.jpg',{type:'image/jpeg'}));$('file').files=dt.files;$('file').dispatchEvent(new Event('change'))},'image/jpeg',.9);
 });
 $('liveStop').addEventListener('click',()=>{stopLive();status('Listo. Tocá Escanear alias.',1)});
 
