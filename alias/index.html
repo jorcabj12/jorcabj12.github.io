@@ -73,7 +73,7 @@ Escanear alias
 #copy{background:var(--acc);color:#1d0d00;font-size:18px;min-height:56px}
 #saveBtn{background:var(--card);color:var(--ink);border:2px solid var(--line);min-height:56px}
 #ok{display:none;margin-top:12px;background:var(--card);border-radius:14px;padding:12px 14px;font-size:15px}
-#ok a{color:var(--ink);font-weight:600}
+#openApps{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:10px}#openApps a{background:#10223a;color:#fff}
 #saveBox{display:none;margin-top:10px;gap:8px;grid-template-columns:minmax(0,1fr) auto}
 #name{min-height:48px;border:2px solid var(--line);border-radius:14px;padding:0 12px;background:var(--bg);color:var(--ink)}
 #saveOk{background:#10223a;color:#fff}
@@ -92,7 +92,7 @@ summary{cursor:pointer;color:var(--mut);font-weight:500;min-height:44px;display:
 <button id="saveBtn">Guardar</button>
 </div>
 <div id="saveBox"><input id="name" placeholder="Nombre del comercio" aria-label="Nombre del comercio"><button id="saveOk">OK</button></div>
-<div id="ok">✓ Copiado. Abrí tu billetera y pegalo. <a href="mercadopago://">Abrir Mercado Pago</a></div>
+<div id="ok">✓ Copiado. ¿A qué app vas a pegarlo?<div id="openApps"></div></div>
 <details><summary>¿Letra a mano? Copiala con Texto en vivo o Google Lens y pegala acá</summary>
 <textarea id="paste" placeholder="Pegá el texto y busco el alias"></textarea></details>
 </section>
@@ -106,12 +106,23 @@ summary{cursor:pointer;color:var(--mut);font-weight:500;min-height:44px;display:
 .item span{display:block;color:var(--mut);font-size:14px;overflow-wrap:anywhere}
 .item .c{background:var(--sky);color:#10223a;min-height:44px;padding:0 14px}
 .item .d{background:none;color:var(--mut);min-height:44px;min-width:44px;padding:0;font-size:20px}
+.cfg{display:grid;gap:10px}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:4px 12px}
+#customUrl{min-height:48px;border:2px solid var(--line);border-radius:14px;padding:0 12px;background:var(--bg);color:var(--ink);width:100%}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}.chk input{width:22px;height:22px;accent-color:#ff7a1a}
+.hint{margin:0;color:var(--mut);font-size:14px}
 .empty{color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding:12px 0}
 </style>
 <section class="fav">
 <h2>Frecuentes</h2>
 <p>Se guardan solo en este celular.</p>
 <div id="favs"></div>
+<h2 style="margin-top:22px">Mi billetera</h2>
+<p>Marcá las que usás: al copiar te ofrezco abrir esas.</p>
+<div class="cfg"><div id="apps" class="apps"></div>
+<label class="chk"><input type="checkbox" id="auto"> Si marqué una sola, abrirla sola al copiar</label>
+<input id="customUrl" placeholder="Link de la app (ej: miapp://)" aria-label="Link de la app" hidden>
+<p id="appHint" class="hint"></p></div>
 <h2 style="margin-top:22px">Últimos copiados</h2>
 <div id="hist"></div>
 </section>
@@ -223,7 +234,7 @@ async function copy(v,btn){
   const h=store.get('ar_hist').filter(x=>x!==v);h.unshift(v);store.set('ar_hist',h.slice(0,5));render();
   if(btn){const t=btn.textContent;btn.textContent='✓ Copiado';setTimeout(()=>btn.textContent=t,1500)}
 }
-$('copy').addEventListener('click',async e=>{await copy($('alias').value,e.currentTarget);if($('alias').value.trim())$('ok').style.display='block'});
+$('copy').addEventListener('click',async e=>{await copy($('alias').value,e.currentTarget);if(!$('alias').value.trim())return;$('ok').style.display='block';const c=chosen();if(c.length===1&&$('auto').checked)setTimeout(()=>{location.href=c[0].l},400)});
 $('saveBtn').addEventListener('click',()=>{if(!$('alias').value.trim())return;$('saveBox').style.display='grid';$('name').focus()});
 function save(){const v=$('alias').value.trim(),n=$('name').value.trim()||v;if(!v)return;const f=store.get('ar_favs').filter(x=>x.v!==v);f.unshift({n,v});store.set('ar_favs',f);$('name').value='';$('saveBox').style.display='none';render()}
 $('saveOk').addEventListener('click',save);
@@ -263,6 +274,46 @@ $('liveBtn').addEventListener('click',async()=>{
   },700);
 });
 $('liveStop').addEventListener('click',()=>{stopLive();status('Listo. Tocá Escanear alias.',1)});
+
+const APPS=[
+ {id:'mp',n:'Mercado Pago',a:'com.mercadopago.wallet',i:'mercadopago://'},
+ {id:'uala',n:'Ualá',a:'ar.com.bancar.uala'},
+ {id:'bbva',n:'BBVA',a:'com.bbva.nxt_argentina',s:'748231035'},
+ {id:'galicia',n:'Galicia',a:'com.mosync.app_Banco_Galicia',s:'774860115'},
+ {id:'super',n:'Supervielle',a:'com.supervielle',s:'1547826699'},
+ {id:'nx',n:'Naranja X',a:'com.tarjetanaranja.ncuenta'},
+ {id:'brubank',n:'Brubank',a:'com.brubank'},
+ {id:'atajo',n:'Atajo de iPhone "Abrir billetera"',i:'shortcuts://run-shortcut?name=Abrir%20billetera'},
+ {id:'custom',n:'Otra (pego el link)'},
+];
+const isAndroid=/android/i.test(navigator.userAgent);
+const prefs=(()=>{try{const p=JSON.parse(localStorage.getItem('ar_app'))||{};if(p.id&&!p.ids)p.ids=[p.id];return p}catch(e){return{}}})();
+if(!prefs.ids)prefs.ids=['mp'];
+const savePrefs=()=>{try{localStorage.setItem('ar_app',JSON.stringify(prefs))}catch(e){}};
+const LIST=APPS.filter(x=>x.id!=='none');
+$('apps').innerHTML=LIST.map(x=>`<label class="chk"><input type="checkbox" value="${x.id}"${prefs.ids.includes(x.id)?' checked':''}> ${esc(x.n)}</label>`).join('');
+$('auto').checked=!!prefs.auto;$('customUrl').value=prefs.url||'';
+function linkOf(x){
+  if(x.id==='custom')return $('customUrl').value.trim()||null;
+  if(isAndroid&&x.a)return `intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=${x.a};end`;
+  if(x.i)return x.i;
+  if(x.s)return 'itms-apps://apps.apple.com/app/id'+x.s;
+  return null;
+}
+function chosen(){return LIST.filter(x=>prefs.ids.includes(x.id)).map(x=>({x,l:linkOf(x)})).filter(o=>o.l)}
+function syncApp(){
+  prefs.ids=[...$('apps').querySelectorAll('input:checked')].map(i=>i.value);prefs.auto=$('auto').checked;prefs.url=$('customUrl').value.trim();savePrefs();
+  $('customUrl').hidden=!prefs.ids.includes('custom');
+  $('openApps').innerHTML=chosen().map(({x,l})=>`<a class="btn" href="${esc(l)}">${esc(x.id==='custom'?'Mi app':x.id==='atajo'?'Atajo':x.n)}</a>`).join('');
+  const ios=!isAndroid,h=[];
+  if(prefs.ids.includes('atajo'))h.push('Atajo: en la app Atajos creá uno llamado "Abrir billetera" con la acción Abrir app. Sirve para cualquier app.');
+  if(ios){const st=LIST.filter(x=>prefs.ids.includes(x.id)&&!x.i&&x.s).map(x=>x.n),no=LIST.filter(x=>prefs.ids.includes(x.id)&&!x.i&&!x.s&&x.a).map(x=>x.n);
+    if(st.length)h.push(`En iPhone, ${st.join(' y ')} se abre${st.length>1?'n':''} desde la App Store: tocá "Abrir".`);
+    if(no.length)h.push(`En iPhone, ${no.join(' y ')} no se puede${no.length>1?'n':''} abrir desde la web: usá la opción Atajo.`)}
+  $('appHint').textContent=h.join(' ');
+}
+$('apps').addEventListener('change',syncApp);$('auto').addEventListener('change',syncApp);$('customUrl').addEventListener('input',syncApp);
+syncApp();
 
 render();
 setTimeout(()=>{if(!ai)init().catch(()=>{});else status('Listo. Tocá Escanear alias.',1)},2500);
