@@ -93,8 +93,9 @@ summary{cursor:pointer;color:var(--mut);font-weight:500;min-height:44px;display:
 </div>
 <div id="saveBox"><input id="name" placeholder="Nombre del comercio" aria-label="Nombre del comercio"><button id="saveOk">OK</button></div>
 <div id="ok">✓ Copiado. ¿A qué app vas a pegarlo?<div id="openApps"></div></div>
-<details><summary>¿Letra a mano? Copiala con Texto en vivo o Google Lens y pegala acá</summary>
-<textarea id="paste" placeholder="Pegá el texto y busco el alias"></textarea></details>
+<details id="det"><summary>¿Letra a mano? Escaneá el texto con el teclado o pegalo acá</summary>
+<p id="kbHint" class="hint" style="margin:0 0 8px"></p>
+<textarea id="paste" placeholder="Pegá o escaneá el texto y busco el alias"></textarea></details>
 </section>
 
 <style>
@@ -144,7 +145,7 @@ function init(){
   ready=(async()=>{
     worker=await Tesseract.createWorker('eng',1,{
       workerPath:base+'w.js',workerBlobURL:false,corePath:base+'core',langPath:base+'lang',gzip:false,
-      logger:m=>{if(stream)return;if(m.status==='recognizing text')status('Leyendo el cartel…',m.progress);else if(m.progress!=null&&!worker)status('Preparando el lector (la primera vez tarda un poco)…',m.progress)}
+      logger:m=>{if(stream)return;if(m.status==='recognizing text')status('Leyendo el cartel… '+Math.round(m.progress*100)+'%',m.progress);else if(m.progress!=null&&!worker)status('Preparando el lector (la primera vez tarda un poco)…',m.progress)}
     });
     await worker.setParameters({tessedit_pageseg_mode:'11'});
     status('Listo. Tocá Escanear alias.',1);
@@ -154,7 +155,7 @@ function init(){
 }
 
 function prep(img){
-  const max=1800,s=Math.min(1,max/Math.max(img.naturalWidth,img.naturalHeight));
+  const max=1280,s=Math.min(1,max/Math.max(img.naturalWidth,img.naturalHeight));
   const c=document.createElement('canvas');c.width=Math.round(img.naturalWidth*s);c.height=Math.round(img.naturalHeight*s);
   const x=c.getContext('2d');x.filter='grayscale(1) contrast(1.4)';x.drawImage(img,0,0,c.width,c.height);return c;
 }
@@ -226,17 +227,23 @@ $('file').addEventListener('change',async e=>{
     }
     if(!c.length){
       const w=await init();status('Leyendo el cartel…',0);
-      const {data}=await w.recognize(prep(img));
+      const job=w.recognize(prep(img));
+      const {data}=await Promise.race([job,new Promise((_,rej)=>setTimeout(()=>rej(new Error('timeout')),25000))]).catch(async err=>{
+        if(err.message==='timeout'){try{await worker.terminate()}catch(_){}worker=null;ready=null;setTimeout(()=>init().catch(()=>{}),500)}
+        throw err});
       c=find(data.text).map(x=>x.kind==='CVU/CBU'?{...x,kind:cbuOk(x.v)?'CVU ✓ válido':'CVU ⚠ revisar'}:x);
     }
     show(c);
     status(c.length?'Listo. Revisá y tocá Copiar.':'No encontré un alias.',1);
     autoCopy(c);
-  }catch(err){status('Algo falló al leer la foto. Probá de nuevo.',0)}
+  }catch(err){show([]);status(err?.message==='timeout'?'Tardó demasiado. Copiá el texto de la foto y pegalo abajo.':'Algo falló al leer la foto. Probá de nuevo.',0)}
   e.target.value='';
 });
 
-$('paste').addEventListener('input',e=>{const c=find(e.target.value);if(c.length)show(c)});
+$('paste').addEventListener('input',e=>{const c=find(e.target.value).map(x=>x.kind==='CVU/CBU'?{...x,kind:cbuOk(x.v)?'CVU ✓ válido':'CVU ⚠ revisar'}:x);if(c.length){show(c);autoCopy(c)}});
+{const ios=/iphone|ipad/i.test(navigator.userAgent);
+ $('kbHint').textContent=ios?'iPhone: tocá el cuadro, tocá de nuevo y elegí "Escanear texto" (ícono de texto en el teclado). Apuntá al alias: lee hasta letra a mano.':'Android: abrí Google Lens, apuntá al alias, copiá el texto y pegalo acá.';
+ if(ios)$('det').open=true}
 
 async function copy(v,btn){
   v=(v||'').trim();if(!v)return;
