@@ -114,19 +114,21 @@ summary{cursor:pointer;color:var(--mut);font-weight:500;min-height:44px;display:
 #customUrl{min-height:48px;border:2px solid var(--line);border-radius:14px;padding:0 12px;background:var(--bg);color:var(--ink);width:100%}
 .chk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}.chk input{width:22px;height:22px;accent-color:#ff7a1a}
 .hint{margin:0;color:var(--mut);font-size:14px}
+.wal{margin-top:22px;border-top:1px solid var(--line)}.wal summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;cursor:pointer;list-style:none}.wal summary::-webkit-details-marker{display:none}.wal summary h2{margin:0}.wal summary span{color:var(--mut);font-size:14px;text-align:right}.wal summary span::after{content:" ▾"}.wal[open] summary span::after{content:" ▴"}
+.hh{display:flex;align-items:center;justify-content:space-between;margin-top:22px;margin-bottom:4px}.hh h2{margin:0}.clr{background:none;color:var(--mut);min-height:44px;padding:0 4px;font-size:14px;text-decoration:underline}
 .empty{color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding:12px 0}
 </style>
 <section class="fav">
 <h2>Frecuentes</h2>
 <p>Se guardan solo en este celular.</p>
 <div id="favs"></div>
-<h2 style="margin-top:22px">Mi billetera</h2>
+<details class="wal" id="wal"><summary><h2>Mi billetera</h2><span id="walSum"></span></summary>
 <p>Marcá las que usás: al copiar te ofrezco abrir esas.</p>
 <div class="cfg"><div id="apps" class="apps"></div>
 <label class="chk"><input type="checkbox" id="auto"> Si marqué una sola, abrirla sola al copiar</label>
 <input id="customUrl" placeholder="Link de la app (ej: miapp://)" aria-label="Link de la app" hidden>
-<p id="appHint" class="hint"></p></div>
-<h2 style="margin-top:22px">Últimos copiados</h2>
+<p id="appHint" class="hint"></p></div></details>
+<div class="hh"><h2>Últimos copiados</h2><button id="clearH" class="clr" hidden>Borrar todo</button></div>
 <div id="hist"></div>
 </section>
 </main>
@@ -269,13 +271,16 @@ $('name').addEventListener('keydown',e=>{if(e.key==='Enter')save()});
 function render(){
   const f=store.get('ar_favs'),h=store.get('ar_hist');
   $('favs').innerHTML=f.length?f.map((x,i)=>`<div class="item"><div><b>${esc(x.n)}</b><span>${esc(x.v)}</span></div><button class="c" data-v="${esc(x.v)}">Copiar</button><button class="d" data-i="${i}" aria-label="Borrar ${esc(x.n)}">×</button></div>`).join(''):'<p class="empty">Guardá los comercios a los que pagás seguido.</p>';
-  $('hist').innerHTML=h.length?h.map(v=>`<div class="item" style="grid-template-columns:minmax(0,1fr) auto"><div><span style="color:var(--ink)">${esc(v)}</span></div><button class="c" data-v="${esc(v)}">Copiar</button></div>`).join(''):'<p class="empty">Todavía no copiaste nada.</p>';
+  $('hist').innerHTML=h.length?h.map((v,i)=>`<div class="item"><div><span style="color:var(--ink)">${esc(v)}</span></div><button class="c" data-v="${esc(v)}">Copiar</button><button class="d" data-h="${i}" aria-label="Borrar ${esc(v)}">×</button></div>`).join(''):'<p class="empty">Todavía no copiaste nada.</p>';
+  $('clearH').hidden=!h.length;
 }
 document.querySelector('.fav').addEventListener('click',e=>{
   const c=e.target.closest('.c'),d=e.target.closest('.d');
   if(c)copy(c.dataset.v,c);
-  if(d){const f=store.get('ar_favs');f.splice(+d.dataset.i,1);store.set('ar_favs',f);render()}
+  if(d&&d.dataset.h!=null){const h=store.get('ar_hist');h.splice(+d.dataset.h,1);store.set('ar_hist',h);render()}
+  else if(d){const f=store.get('ar_favs');f.splice(+d.dataset.i,1);store.set('ar_favs',f);render()}
 });
+$('clearH').addEventListener('click',()=>{store.set('ar_hist',[]);render()});
 
 let stream=null,busy=false,timer=null;
 const canLive=!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia)&&window.isSecureContext;
@@ -352,7 +357,9 @@ function syncApp(){
     if(st.length)h.push(`En iPhone, ${st.join(' y ')} se abre${st.length>1?'n':''} desde la App Store: tocá "Abrir".`);
     if(no.length)h.push(`En iPhone, ${no.join(' y ')} no se puede${no.length>1?'n':''} abrir desde la web: usá la opción Atajo.`)}
   $('appHint').textContent=h.join(' ');
+  $('walSum').textContent=LIST.filter(x=>prefs.ids.includes(x.id)).map(x=>x.id==='atajo'?'Atajo':x.id==='custom'?'Otra':x.n).join(', ')||'Ninguna';
 }
+try{if(!localStorage.getItem('ar_app'))$('wal').open=true}catch(e){}
 $('apps').addEventListener('change',syncApp);$('auto').addEventListener('change',syncApp);$('customUrl').addEventListener('input',syncApp);
 syncApp();
 
