@@ -1,7 +1,97 @@
 {
- "actualizado": "17/12 07:10",
+ "actualizado": "17/12 09:02",
  "stats": "Suscriptores: 59 | Vistas de Shorts (90 días): 94.796\nNivel 1 (fans): 500 subs [11%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-17",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "El primer vuelo en avión duró doce segundos. Menos que este video. Un día como hoy, en mil novecientos tres. Orville Wright voló treinta y siete metros. Ni media cuadra. El mejor del día duró cincuenta y nueve.",
+   "estilo": "Lego",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "El primer vuelo en avión duró doce segundos. Menos que este video.",
+      "puntaje": 4.4
+     },
+     {
+      "texto": "Un día como hoy, un avión voló menos que media cuadra.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "El primer avión de la historia no le ganaba a un colectivo.",
+      "puntaje": 3.5
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-17",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "El ventilador no enfría el aire, ni un grado. Hasta lo calienta un poco. ¿Por qué refresca? Saca el aire caliente de tu piel y seca la transpiración, que te enfría. Con más de treinta y cinco, casi no sirve.",
+   "estilo": "isométrico",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "El ventilador no enfría el aire, ni un grado.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "Con treinta y cuatro grados, tu ventilador te está mintiendo.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Dejá el ventilador prendido en la pieza vacía y la calentás.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-17",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Las vacas tienen mejor amiga. Y no es chamuyo: lo midieron. Les midieron el corazón. Lejos de su amiga, el pulso se les dispara. Con ella al lado, baja y se calman. Arman grupitos y eligen a una en especial.",
+   "estilo": "juego/quiz",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Las vacas tienen mejor amiga.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "Si separás a dos vacas amigas, el corazón se les acelera.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "Ronda uno: ¿las vacas tienen mejor amiga?",
+      "puntaje": 3.4
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-16",
    "slot": "a",
