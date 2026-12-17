@@ -1,6 +1,6 @@
 {
- "actualizado": "17/12 14:59",
- "stats": "Suscriptores: 59 | Vistas de Shorts (90 días): 94.796\nNivel 1 (fans): 500 subs [11%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "17/12 17:46",
+ "stats": "Suscriptores: 59 | Vistas de Shorts (90 días): 98.247\nNivel 1 (fans): 500 subs [11%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-17",
@@ -36,8 +36,8 @@
    "fecha": "2026-12-17",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "El ventilador no enfría el aire (ni un grado) 🌀 #shorts",
+   "caption": "El ventilador no enfría el aire, ni un grado 🌀 Refresca porque saca el aire caliente pegado a tu piel y evapora el sudor. Arriba de 35 °C casi no sirve 🥵 ¿Lo dejás prendido cuando no hay nadie? 🤔 #ventilador #calor #ciencia #niideache",
    "guion": "El ventilador no enfría el aire, ni un grado. Hasta lo calienta un poco. ¿Por qué refresca? Saca el aire caliente de tu piel y seca la transpiración, que te enfría. Con más de treinta y cinco, casi no sirve.",
    "estilo": "isométrico",
    "panel": {
@@ -56,11 +56,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-17-b.mp4"
   },
   {
    "fecha": "2026-12-17",
