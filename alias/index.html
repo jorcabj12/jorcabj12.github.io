@@ -166,7 +166,11 @@ const bad=/(www|http|@|\.com$|\.com\.ar$|\.gob|\.net$|\.org$)/i;
 function find(text){
   const out=new Map(),add=(v,score,kind)=>{v=v.toLowerCase().replace(/^[.\-]+|[.\-]+$/g,'');if(!v)return;const p=out.get(v);if(!p||p.score<score)out.set(v,{v,score,kind})};
   const flat=text.replace(/[|]/g,'l');
-  for(const m of flat.replace(/(\d)[ \-](?=\d)/g,'$1').matchAll(/\b\d{22}\b/g))add(m[0],90,'CVU/CBU');
+  for(const m of flat.matchAll(/(c[vuy][uvy]|cbu|cvo)?\s*[:.\-]?\s*((?:\d[\s.\-]*){18,26})/gi)){
+    const d=m[2].replace(/\D/g,'');
+    if(d.length===22)add(d,90,'CVU/CBU');
+    else if(m[1])add(d,50,`CVU ⚠ ${d.length} dígitos`);
+  }
   const lines=flat.split(/\n/);
   lines.forEach((ln,i)=>{
     const k=ln.match(/alias\s*[:\-]?\s*([A-Za-z0-9.\-]{6,20})/i);
@@ -185,6 +189,7 @@ function show(c){
 
 async function autoCopy(c){
   if(!c.length)return;
+  if(c[0].kind.includes('⚠')){status('Ojo: el CVU no cierra ('+c[0].kind.replace(/.*⚠ ?/,'')+'). Revisalo antes de copiar.',1);return}
   try{await navigator.clipboard.writeText(c[0].v);
     const h=store.get('ar_hist').filter(x=>x!==c[0].v);h.unshift(c[0].v);store.set('ar_hist',h.slice(0,5));render();
     $('ok').style.display='block';$('ok').firstChild.textContent='✓ Ya está copiado, pegalo en tu billetera. ¿Cuál abro?';
@@ -242,7 +247,8 @@ $('file').addEventListener('change',async e=>{
   e.target.value='';
 });
 
-$('paste').addEventListener('input',e=>{const c=find(e.target.value).map(x=>x.kind==='CVU/CBU'?{...x,kind:cbuOk(x.v)?'CVU ✓ válido':'CVU ⚠ revisar'}:x);if(c.length){show(c);autoCopy(c)}});
+let pt;$('paste').addEventListener('input',e=>{clearTimeout(pt);pt=setTimeout(()=>pasted(e.target.value),900)});
+function pasted(v){const c=find(v).map(x=>x.kind==='CVU/CBU'?{...x,kind:cbuOk(x.v)?'CVU ✓ válido':'CVU ⚠ revisar'}:x);if(c.length){show(c);autoCopy(c)}}
 {const ios=/iphone|ipad/i.test(navigator.userAgent);
  $('kbHint').textContent=ios?'iPhone: con el cursor en el cuadro, tocalo una vez más → "Autorrellenar" → "Escanear texto". Se abre la cámara: apuntá al alias y tocá Insertar. Lee hasta letra a mano.':'Android: abrí Google Lens, apuntá al alias, copiá el texto y pegalo acá.';
  if(ios){$('det').open=true;$('kbBtn').hidden=false}
