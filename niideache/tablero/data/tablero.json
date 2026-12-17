@@ -1,5 +1,5 @@
 {
- "actualizado": "17/12 19:17",
+ "actualizado": "17/12 19:50",
  "stats": "Suscriptores: 59 | Vistas de Shorts (90 días): 98.199\nNivel 1 (fans): 500 subs [11%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [5%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -66,8 +66,8 @@
    "fecha": "2026-12-17",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Las vacas tienen mejor amiga 🐄❤️ #shorts",
+   "caption": "Las vacas tienen mejor amiga 🐄❤️ Les midieron el corazón: lejos de su compañera preferida el pulso se dispara, y con ella al lado se calman. Etiquetá a tu vaca amiga 👇 #vacas #animales #mejoramiga #niideache",
    "guion": "Las vacas tienen mejor amiga. Y no es chamuyo: lo midieron. Les midieron el corazón. Lejos de su amiga, el pulso se les dispara. Con ella al lado, baja y se calman. Arman grupitos y eligen a una en especial.",
    "estilo": "juego/quiz",
    "panel": {
@@ -86,11 +86,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-17-d.mp4"
   },
   {
    "fecha": "2026-12-16",
