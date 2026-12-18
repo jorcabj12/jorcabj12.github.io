@@ -1,6 +1,6 @@
 {
- "actualizado": "18/12 16:52",
- "stats": "Suscriptores: 61 | Vistas de Shorts (90 días): 98.194\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [0%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "18/12 17:50",
+ "stats": "Suscriptores: 61 | Vistas de Shorts (90 días): 100.597\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-18",
@@ -36,8 +36,8 @@
    "fecha": "2026-12-18",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Multiplicá por 11 en 1 segundo ⚡ #shorts",
+   "caption": "Multiplicar por 11 en 1 segundo ⚡ Separás las cifras y en el medio ponés la suma: 43 × 11 → 4 (4+3) 3 = 473 ✅ 62 × 11 = 682. Mandáselo al que saca la calculadora para todo 🧮 #matematicas #trucosdecalculo #calculomental #niideache",
    "guion": "Multiplicar por once, en un segundo. Cuarenta y tres por once. Separás el cuatro y el tres. En el medio, la suma: siete. Cuatrocientos setenta y tres. ¿Y sesenta y dos? Seiscientos ochenta y dos.",
    "estilo": "números brillantes",
    "panel": {
@@ -56,11 +56,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-18-b.mp4"
   },
   {
    "fecha": "2026-12-18",
