@@ -1,6 +1,6 @@
 {
- "actualizado": "19/12 14:14",
- "stats": "Suscriptores: 62 | Vistas de Shorts (90 días): 100.597\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "19/12 17:47",
+ "stats": "Suscriptores: 62 | Vistas de Shorts (90 días): 103.910\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-19",
@@ -36,8 +36,8 @@
    "fecha": "2026-12-19",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Sudás hasta un litro por hora… y eso solo no te enfría #shorts",
+   "caption": "Con calor y haciendo ejercicio podés sudar hasta 1 litro por hora 💦 Pero el sudor no te enfría: te enfría cuando se evapora. Si chorrea, no hace nada. Por eso los días húmedos agobian más. ¿Cuánto sudaste hoy? 👇 #sudor #calor #cuerpohumano #verano #niideache",
    "guion": "Haciendo ejercicio con calor, sudás hasta un litro por hora. Lo largan millones de glándulas. Pero el sudor no te enfría. Te enfría cuando se evapora. Si chorrea, no hace nada. Por eso los días húmedos agobian más.",
    "estilo": "rayos X",
    "panel": {
@@ -56,11 +56,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-19-b.mp4"
   },
   {
    "fecha": "2026-12-19",
