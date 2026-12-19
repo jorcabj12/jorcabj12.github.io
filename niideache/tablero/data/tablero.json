@@ -1,13 +1,13 @@
 {
- "actualizado": "19/12 09:02",
+ "actualizado": "19/12 11:47",
  "stats": "Suscriptores: 61 | Vistas de Shorts (90 días): 100.597\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-19",
    "slot": "a",
    "hora": "13:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "River jugó 2 veces el Trofeo de Campeones y ganó las 2 ¿Se corta hoy? #shorts",
+   "caption": "River jugó 2 veces el Trofeo de Campeones y ganó las 2: 4-0 a Colón y 2-0 a Central. Hoy, 19.30 en el Kempes, enfrente está Belgrano, que debuta… pero en mayo le ganó una final a River 3-2. ¿Se corta el 2 de 2? 👇 #trofeodecampeones #river #belgrano #futbolargentino #niideache",
    "guion": "River jugó dos veces el Trofeo de Campeones. Y las dos veces lo ganó. Cuatro a cero a Colón, dos a cero a Central. Belgrano, por primera vez. Pero en mayo le ganó una final a River. Hoy, siete y media, en el Kempes.",
    "estilo": "noticiero",
    "panel": {
@@ -26,11 +26,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-19-a.mp4"
   },
   {
    "fecha": "2026-12-19",
