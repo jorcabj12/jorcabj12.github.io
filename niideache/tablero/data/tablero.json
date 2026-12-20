@@ -1,5 +1,5 @@
 {
- "actualizado": "20/12 17:46",
+ "actualizado": "20/12 19:46",
  "stats": "Suscriptores: 63 | Vistas de Shorts (90 días): 105.555\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -56,7 +56,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/l7Z544_L8W4 | Instagram: https://www.instagram.com/reel/DhL7y7ahtFq/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -66,8 +66,8 @@
    "fecha": "2026-12-20",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Mañana es el día más largo del año ☀️ (y desde el martes se achican) #shorts",
+   "caption": "Mañana es el día más largo del año ☀️ El verano arranca el lunes 21 a las 17:50. En Ushuaia: 17 h 20 de luz… y en junio apenas 7 h 12 🌙 Desde el martes los días se achican, de a segundos. ¿Sos de verano o de invierno? 👇 #solsticio #verano #ushuaia #niideache",
    "guion": "Mañana es el día más largo del año. El verano arranca a las diecisiete y cincuenta. En Ushuaia, diecisiete horas y veinte de luz. En junio, apenas siete y doce. Y desde el martes, los días se achican. De a segundos.",
    "estilo": "tipográfico",
    "panel": {
@@ -90,7 +90,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-20-d.mp4"
   },
   {
    "fecha": "2026-12-19",
