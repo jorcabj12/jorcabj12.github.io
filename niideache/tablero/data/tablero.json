@@ -1,6 +1,6 @@
 {
- "actualizado": "20/12 16:26",
- "stats": "Suscriptores: 63 | Vistas de Shorts (90 días): 103.899\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "20/12 17:46",
+ "stats": "Suscriptores: 63 | Vistas de Shorts (90 días): 105.555\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-20",
@@ -36,8 +36,8 @@
    "fecha": "2026-12-20",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Tembló en Córdoba: ¿por qué un 2,8 no es 'poquito'? #shorts",
+   "caption": "Anoche tembló en Sampacho, Córdoba: magnitud 2,8 a 9 km de profundidad. Parece poco, pero la escala engaña: cada punto es ×10 de sacudida y ×32 de energía. Un 4,8 liberaría unas mil veces más 🌎 ¿Vos lo sentiste? 👇 #sismo #cordoba #sampacho #ciencia #niideache",
    "guion": "Anoche tembló en Córdoba y casi nadie lo sintió. Sampacho: magnitud 2,8. Parece poco, pero la escala engaña: cada punto suma diez veces más sacudida y treinta y dos veces más energía. Un 4,8 liberaría unas mil veces más.",
    "estilo": "pizarrón",
    "panel": {
@@ -60,7 +60,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-20-b.mp4"
   },
   {
    "fecha": "2026-12-20",
