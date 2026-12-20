@@ -1,6 +1,6 @@
 {
- "actualizado": "19/12 19:53",
- "stats": "Suscriptores: 62 | Vistas de Shorts (90 días): 103.900\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "20/12 02:22",
+ "stats": "Suscriptores: 63 | Vistas de Shorts (90 días): 103.900\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-19",
@@ -86,7 +86,7 @@
      }
     ]
    },
-   "estado": "listo",
+   "estado": "publicado YouTube: https://youtube.com/shorts/Uhb0VhaHlD0 | Instagram: https://www.instagram.com/reel/DhJk63dArcH/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -181,96 +181,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-18-d.mp4"
-  },
-  {
-   "fecha": "2026-12-17",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "El primer vuelo en avión duró 12 segundos ✈️ #shorts",
-   "caption": "El primer vuelo en avión duró 12 segundos ✈️ Fue un día como hoy, en 1903: Orville Wright voló 37 metros, ni media cuadra. Ese día hicieron 4 vuelos y el mejor llegó a 59 segundos. ¿Te subías? 🤔 #hermanoswright #aviones #historia #efemerides #niideache",
-   "guion": "El primer vuelo en avión duró doce segundos. Menos que este video. Un día como hoy, en mil novecientos tres. Orville Wright voló treinta y siete metros. Ni media cuadra. El mejor del día duró cincuenta y nueve.",
-   "estilo": "Lego",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "El primer vuelo en avión duró doce segundos. Menos que este video.",
-      "puntaje": 4.4
-     },
-     {
-      "texto": "Un día como hoy, un avión voló menos que media cuadra.",
-      "puntaje": 3.8
-     },
-     {
-      "texto": "El primer avión de la historia no le ganaba a un colectivo.",
-      "puntaje": 3.5
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/-8_CEmch3jg | Instagram: https://www.instagram.com/reel/DhDkMgxBbU_/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-17-a.mp4"
-  },
-  {
-   "fecha": "2026-12-17",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "El ventilador no enfría el aire (ni un grado) 🌀 #shorts",
-   "caption": "El ventilador no enfría el aire, ni un grado 🌀 Refresca porque saca el aire caliente pegado a tu piel y evapora el sudor. Arriba de 35 °C casi no sirve 🥵 ¿Lo dejás prendido cuando no hay nadie? 🤔 #ventilador #calor #ciencia #niideache",
-   "guion": "El ventilador no enfría el aire, ni un grado. Hasta lo calienta un poco. ¿Por qué refresca? Saca el aire caliente de tu piel y seca la transpiración, que te enfría. Con más de treinta y cinco, casi no sirve.",
-   "estilo": "isométrico",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "El ventilador no enfría el aire, ni un grado.",
-      "puntaje": 4.2
-     },
-     {
-      "texto": "Con treinta y cuatro grados, tu ventilador te está mintiendo.",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "Dejá el ventilador prendido en la pieza vacía y la calentás.",
-      "puntaje": 3.6
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/7CZLdeQAN5k | Instagram: https://www.instagram.com/reel/DhENhuIMJhT/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-17-b.mp4"
-  },
-  {
-   "fecha": "2026-12-17",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "Las vacas tienen mejor amiga 🐄❤️ #shorts",
-   "caption": "Las vacas tienen mejor amiga 🐄❤️ Les midieron el corazón: lejos de su compañera preferida el pulso se dispara, y con ella al lado se calman. Etiquetá a tu vaca amiga 👇 #vacas #animales #mejoramiga #niideache",
-   "guion": "Las vacas tienen mejor amiga. Y no es chamuyo: lo midieron. Les midieron el corazón. Lejos de su amiga, el pulso se les dispara. Con ella al lado, baja y se calman. Arman grupitos y eligen a una en especial.",
-   "estilo": "juego/quiz",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Las vacas tienen mejor amiga.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "Si separás a dos vacas amigas, el corazón se les acelera.",
-      "puntaje": 3.8
-     },
-     {
-      "texto": "Ronda uno: ¿las vacas tienen mejor amiga?",
-      "puntaje": 3.4
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/ueViA82YE7Y | Instagram: https://www.instagram.com/reel/DhEbNRCIVEc/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-17-d.mp4"
   }
  ]
 }
