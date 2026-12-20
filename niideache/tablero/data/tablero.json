@@ -1,7 +1,97 @@
 {
- "actualizado": "20/12 02:22",
+ "actualizado": "20/12 08:58",
  "stats": "Suscriptores: 63 | Vistas de Shorts (90 días): 103.900\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-20",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Belgrano le ganó a River la final del Apertura. Anoche River se la cobró: 4 a 0. Cuatro goleadores distintos: Driussi, Almada, Montiel y Correa. Dos títulos en una semana. Y ahora, dos finales contra Boca.",
+   "estilo": "estudio oscuro",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Belgrano le ganó a River la final del Apertura.",
+      "puntaje": 4.4
+     },
+     {
+      "texto": "River ganó dos títulos en siete días. El segundo fue anoche, 4 a 0.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Cuatro goles, cuatro goleadores distintos: lo de River anoche no pasa seguido.",
+      "puntaje": 3.7
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-20",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Anoche tembló en Córdoba y casi nadie lo sintió. Sampacho: magnitud 2,8. Parece poco, pero la escala engaña: cada punto suma diez veces más sacudida y treinta y dos veces más energía. Un 4,8 liberaría unas mil veces más.",
+   "estilo": "pizarrón",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Anoche tembló en Córdoba y casi nadie lo sintió.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "Un temblor de 2,8 y uno de 4,8 no se diferencian en 2: se diferencian en mil.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "¿Sabías que en Argentina tiembla y no te enterás?",
+      "puntaje": 3.5
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-20",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Mañana es el día más largo del año. El verano arranca a las diecisiete y cincuenta. En Ushuaia, diecisiete horas y veinte de luz. En junio, apenas siete y doce. Y desde el martes, los días se achican. De a segundos.",
+   "estilo": "tipográfico",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Mañana es el día más largo del año.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "En Ushuaia, mañana el sol se va a poner pasadas las diez de la noche.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Desde el martes, cada día va a tener menos luz que el anterior.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-19",
    "slot": "a",
