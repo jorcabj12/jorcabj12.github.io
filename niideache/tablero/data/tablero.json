@@ -1,6 +1,6 @@
 {
- "actualizado": "21/12 11:47",
- "stats": "Suscriptores: 63 | Vistas de Shorts (90 días): 105.555\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "21/12 17:49",
+ "stats": "Suscriptores: 64 | Vistas de Shorts (90 días): 108.589\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-21",
@@ -26,7 +26,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/wVUlUjVJwvQ | Instagram: https://www.instagram.com/reel/DhN3bMSAwcu/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -36,8 +36,8 @@
    "fecha": "2026-12-21",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "¿18% de 50 sin calculadora? Dalo vuelta 🔄 #shorts",
+   "caption": "18% de 50 parece difícil… hasta que lo das vuelta: 50% de 18 = 9 🤯 Funciona siempre: 4% de 75 = 75% de 4 = 3. ¿Le ganaste a Coco? Mandáselo al que saca la calculadora para todo 🧮👇 #porcentajes #matematica #trucos #niideache",
    "guion": "Dieciocho por ciento de cincuenta. ¡Ganale a Coco! Tres, dos, uno… Dalo vuelta: cincuenta por ciento de dieciocho. Nueve. ¿Y cuatro por ciento de setenta y cinco? Al revés: tres. ¡Siempre da igual!",
    "estilo": "números brillantes",
    "panel": {
@@ -56,11 +56,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-21-b.mp4"
   },
   {
    "fecha": "2026-12-21",
