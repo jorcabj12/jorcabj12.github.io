@@ -1,6 +1,6 @@
 {
- "actualizado": "21/12 18:11",
- "stats": "Suscriptores: 64 | Vistas de Shorts (90 días): 108.589\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "21/12 19:56",
+ "stats": "Suscriptores: 64 | Vistas de Shorts (90 días): 108.575\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-21",
@@ -56,7 +56,7 @@
      }
     ]
    },
-   "estado": "listo",
+   "estado": "publicado YouTube: https://youtube.com/shorts/VxDj7IX68Mk | Instagram: https://www.instagram.com/reel/DhOgqZag9fV/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -66,8 +66,8 @@
    "fecha": "2026-12-21",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Mirtha le ganó a Messi en Google y esta noche se despide de la tele #shorts",
+   "caption": "Mirtha le ganó a Messi en las búsquedas de Google Argentina 2026 🔎 Esta noche a las 22:30 se despide de la tele. Arrancó en 1968, cuando la Luna estaba libre 🌙 y en febrero cumple 100 🎂 ¿Con quién cenás: Mirtha o Messi? 👇 #mirthalegrand #lanochedemirtha #television #niideache",
    "guion": "Mirtha le ganó a Messi. En Google, este año: ella primera, él segundo. Pero hoy, diez y media, se despide de la tele. Sus almuerzos son de 1968. ¡Nadie había pisado la Luna! En febrero cumple cien.",
    "estilo": "pixel noche",
    "panel": {
@@ -86,11 +86,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-21-d.mp4"
   },
   {
    "fecha": "2026-12-20",
