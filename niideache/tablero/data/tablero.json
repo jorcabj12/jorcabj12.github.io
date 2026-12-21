@@ -1,5 +1,5 @@
 {
- "actualizado": "20/12 21:33",
+ "actualizado": "21/12 07:56",
  "stats": "Suscriptores: 63 | Vistas de Shorts (90 días): 105.555\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -181,96 +181,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-19-d.mp4"
-  },
-  {
-   "fecha": "2026-12-18",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "River le ganó dos veces a Belgrano… pero perdió la que importaba #shorts",
-   "caption": "River le ganó dos veces a Belgrano este año… pero Belgrano se quedó con la final del Apertura (3-2) y su primer título en Primera ⭐ Mañana, 4° cruce del año: Trofeo de Campeones, sábado 19.30 en el Kempes. ¿Quién se la lleva? 🏆 #trofeodecampeones #river #belgrano #futbolargentino #niideache",
-   "guion": "River le ganó dos veces a Belgrano este año. Pero perdió la que importaba. La final del Apertura, tres a dos. El primer título de Belgrano en primera. Mañana, cuarto cruce del año. Trofeo de Campeones, en el Kempes.",
-   "estilo": "comic",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "River le ganó dos veces a Belgrano este año. Pero perdió la que importaba.",
-      "puntaje": 4.3
-     },
-     {
-      "texto": "Mañana se juega el último título del año, y uno de los dos ya le arruinó el año al otro.",
-      "puntaje": 3.7
-     },
-     {
-      "texto": "Belgrano ganó el primer título de su historia, y se lo ganó a River.",
-      "puntaje": 3.6
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/min0JIPPwKk | Instagram: https://www.instagram.com/reel/DhGJAY4JTj0/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-18-a.mp4"
-  },
-  {
-   "fecha": "2026-12-18",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "Multiplicá por 11 en 1 segundo ⚡ #shorts",
-   "caption": "Multiplicar por 11 en 1 segundo ⚡ Separás las cifras y en el medio ponés la suma: 43 × 11 → 4 (4+3) 3 = 473 ✅ 62 × 11 = 682. Mandáselo al que saca la calculadora para todo 🧮 #matematicas #trucosdecalculo #calculomental #niideache",
-   "guion": "Multiplicar por once, en un segundo. Cuarenta y tres por once. Separás el cuatro y el tres. En el medio, la suma: siete. Cuatrocientos setenta y tres. ¿Y sesenta y dos? Seiscientos ochenta y dos.",
-   "estilo": "números brillantes",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Multiplicar por once, en un segundo.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "Cuarenta y tres por once. ¿Cuánto da? Tenés un segundo.",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "Hay un número que se multiplica solo: el once.",
-      "puntaje": 3.4
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/BU8cdnAhZn8 | Instagram: https://www.instagram.com/reel/DhGyflKBMuT/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-18-b.mp4"
-  },
-  {
-   "fecha": "2026-12-18",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "Tu celu sufre al 100% 🔋 Activá esto #shorts",
-   "caption": "Tu celu sufre cuando pasa horas al 100% 🔋 iPhone (15 en adelante) te deja poner un tope desde 80% y Samsung tiene 'Proteger batería'. De noche frenan en 80 y llenan antes de que te despiertes. Y ojo con el calor 🔥 ¿Lo dejás cargando toda la noche? #celular #bateria #trucos #niideache",
-   "guion": "Tu celu sufre si pasa horas al cien. Por eso frenan en ochenta. iPhone 15 o más: elegís el tope. En Samsung: Proteger batería. De noche paran en ochenta hasta que te despertás. El calor también la gasta.",
-   "estilo": "flat vector",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Tu celu sufre si pasa horas al cien.",
-      "puntaje": 4.2
-     },
-     {
-      "texto": "Cargar el celu al cien es lo que más rápido le gasta la batería.",
-      "puntaje": 3.9
-     },
-     {
-      "texto": "Tu celular tiene un botón para que la batería dure años más, y no lo usás.",
-      "puntaje": 3.8
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/Z2be-gk_dxk | Instagram: https://www.instagram.com/reel/DhG_89DKaZS/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-18-d.mp4"
   }
  ]
 }
