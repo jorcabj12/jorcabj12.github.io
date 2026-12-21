@@ -1,7 +1,97 @@
 {
- "actualizado": "21/12 07:56",
+ "actualizado": "21/12 09:01",
  "stats": "Suscriptores: 63 | Vistas de Shorts (90 días): 105.555\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-21",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Anoche Tevez hizo goles para los dos equipos. Y hubo un penal insólito. Metió dos para Boca, ¡y cambió de bando! Dos más para sus amigos. Con tres de Messi, siete a cinco. ¿El penal? Palermo lo pateó tres veces.",
+   "estilo": "Lego",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Anoche Tevez hizo goles para los dos equipos.",
+      "puntaje": 4.5
+     },
+     {
+      "texto": "Anoche Messi metió tres en la Bombonera y no fue el goleador.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Palermo pateó el mismo penal tres veces.",
+      "puntaje": 4.0
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-21",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Dieciocho por ciento de cincuenta. ¡Ganale a Coco! Tres, dos, uno… Dalo vuelta: cincuenta por ciento de dieciocho. Nueve. ¿Y cuatro por ciento de setenta y cinco? Al revés: tres. ¡Siempre da igual!",
+   "estilo": "números brillantes",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Dieciocho por ciento de cincuenta. ¡Ganale a Coco!",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Todos los porcentajes se pueden dar vuelta.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Este porcentaje parece difícil, pero lo resuelve un nene.",
+      "puntaje": 3.7
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-21",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Mirtha le ganó a Messi. En Google, este año: ella primera, él segundo. Pero hoy, diez y media, se despide de la tele. Sus almuerzos son de 1968. ¡Nadie había pisado la Luna! En febrero cumple cien.",
+   "estilo": "pixel noche",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Mirtha le ganó a Messi.",
+      "puntaje": 4.6
+     },
+     {
+      "texto": "Cuando Mirtha arrancó en la tele, nadie había pisado la Luna.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Esta noche se despide Mirtha, después de 58 años.",
+      "puntaje": 3.9
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-20",
    "slot": "a",
