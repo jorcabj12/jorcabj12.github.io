@@ -1,14 +1,14 @@
 {
- "actualizado": "22/12 09:04",
+ "actualizado": "22/12 11:50",
  "stats": "Suscriptores: 63 | Vistas de Shorts (90 días): 108.575\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-22",
    "slot": "a",
    "hora": "13:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Esta mesa navideña cuesta ciento quince mil pesos… y algo bajó. Se arma cosa por cosa. ¡Pero el espumante saltó cincuenta y cinco por ciento! La sidra, treinta y nueve. Toda la mesa: veintiuno por ciento más que el año pasado. ¿Lo que bajó? El pan dulce con chips: menos dieciocho.",
+   "titulo": "La mesa navideña 2026 cuesta $115.853 (y algo bajó) #shorts",
+   "caption": "La mesa navideña 2026 se arma sola: 12 productos, $115.853 🎄 El espumante subió 55%, la sidra 39%... y el pan dulce con chips BAJÓ 18%. ¿Qué le falta a tu mesa? 👇 Fuente: Focus Market / Naranja X. #navidad #mesanavideña #pandulce #precios #niideache",
+   "guion": "Esta mesa navideña cuesta ciento quince mil… y algo bajó. Se arma sola. ¡Pero el espumante subió cincuenta y cinco! Sidra: treinta y nueve. Toda la mesa: veintiuno por ciento más. ¿Lo que bajó? El pan dulce con chips.",
    "estilo": "isométrico (se arma solo)",
    "panel": {
     "ganchos": [
@@ -30,7 +30,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-22-a.mp4"
   },
   {
    "fecha": "2026-12-22",
