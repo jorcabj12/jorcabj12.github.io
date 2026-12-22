@@ -1,6 +1,6 @@
 {
- "actualizado": "21/12 23:46",
- "stats": "Suscriptores: 64 | Vistas de Shorts (90 días): 108.575\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "22/12 07:32",
+ "stats": "Suscriptores: 63 | Vistas de Shorts (90 días): 108.575\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-21",
@@ -181,96 +181,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-20-d.mp4"
-  },
-  {
-   "fecha": "2026-12-19",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "River jugó 2 veces el Trofeo de Campeones y ganó las 2 ¿Se corta hoy? #shorts",
-   "caption": "River jugó 2 veces el Trofeo de Campeones y ganó las 2: 4-0 a Colón y 2-0 a Central. Hoy, 19.30 en el Kempes, enfrente está Belgrano, que debuta… pero en mayo le ganó una final a River 3-2. ¿Se corta el 2 de 2? 👇 #trofeodecampeones #river #belgrano #futbolargentino #niideache",
-   "guion": "River jugó dos veces el Trofeo de Campeones. Y las dos veces lo ganó. Cuatro a cero a Colón, dos a cero a Central. Belgrano, por primera vez. Pero en mayo le ganó una final a River. Hoy, siete y media, en el Kempes.",
-   "estilo": "noticiero",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "River jugó dos veces el Trofeo de Campeones. Y las dos veces lo ganó.",
-      "puntaje": 4.4
-     },
-     {
-      "texto": "Hoy se juega el último título del año, y River nunca perdió esta copa.",
-      "puntaje": 3.9
-     },
-     {
-      "texto": "Belgrano juega hoy una copa que nunca jugó, contra el único que la ganó dos veces.",
-      "puntaje": 3.5
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/QgDuqbLVITY | Instagram: https://www.instagram.com/reel/DhIt6YUBkXC/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-19-a.mp4"
-  },
-  {
-   "fecha": "2026-12-19",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "Sudás hasta un litro por hora… y eso solo no te enfría #shorts",
-   "caption": "Con calor y haciendo ejercicio podés sudar hasta 1 litro por hora 💦 Pero el sudor no te enfría: te enfría cuando se evapora. Si chorrea, no hace nada. Por eso los días húmedos agobian más. ¿Cuánto sudaste hoy? 👇 #sudor #calor #cuerpohumano #verano #niideache",
-   "guion": "Haciendo ejercicio con calor, sudás hasta un litro por hora. Lo largan millones de glándulas. Pero el sudor no te enfría. Te enfría cuando se evapora. Si chorrea, no hace nada. Por eso los días húmedos agobian más.",
-   "estilo": "rayos X",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Haciendo ejercicio con calor, sudás hasta un litro por hora.",
-      "puntaje": 4.2
-     },
-     {
-      "texto": "El sudor no te enfría. Lo que te enfría es otra cosa.",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "Secarte la transpiración todo el tiempo te da más calor.",
-      "puntaje": 3.3
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/8Fk67I1RHoM | Instagram: https://www.instagram.com/reel/DhJXA4zTnVu/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-19-b.mp4"
-  },
-  {
-   "fecha": "2026-12-19",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "Elegí un color antes de que arranque la carrera 🏁 #shorts",
-   "caption": "Elegí un color antes de que se ponga en verde 🏁 Martillo, barredora, pozo y puente: solo uno llega a la meta. Comentá dónde quedó el tuyo 👇 #elegiuncolor #carreradecolores #juego #niideache",
-   "guion": "Elegí un color antes de que se ponga en verde. ¡Largaron! Arranca el martillo gigante. La barredora se lleva a dos de una. Ojo con el pozo, que no avisa. Quedan pocos… ¡y el puente se cae! ¿Llegó el tuyo a la meta?",
-   "estilo": "carrera de colores 3D",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Elegí un color antes de que arranque.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "Solo uno de estos diez llega al final.",
-      "puntaje": 3.8
-     },
-     {
-      "texto": "Si tu color pasa el puente, ganaste.",
-      "puntaje": 3.4
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/Uhb0VhaHlD0 | Instagram: https://www.instagram.com/reel/DhJk63dArcH/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-19-d.mp4"
   }
  ]
 }
