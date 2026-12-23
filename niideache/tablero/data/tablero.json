@@ -1,6 +1,6 @@
 {
- "actualizado": "23/12 16:11",
- "stats": "Suscriptores: 64 | Vistas de Shorts (90 días): 111.787\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "23/12 17:49",
+ "stats": "Suscriptores: 64 | Vistas de Shorts (90 días): 113.804\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-23",
@@ -36,8 +36,8 @@
    "fecha": "2026-12-23",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "¿48 × 5 en 2 segundos? El truco para multiplicar por 5 🧮 #shorts",
+   "caption": "¿48 × 5 sin calculadora? 🧮 Hacés la mitad y le ponés un cero: 240. Probalo con 86 y con 3.640 👀 Mandáselo al que saca la calculadora para todo 👇 #calculomental #matematicas #trucos #niideache",
    "guion": "¿48 por 5? Sin calculadora, en 2 segundos. Truco: por cinco es la mitad, por diez. Pero mirá: la mitad de 48 es 24. Le ponés un cero: 240. Otro: 86 por 5. Mitad, 43. Cero: 430. ¿Y 3.640 por 5? 1.820… 18.200.",
    "estilo": "números brillantes",
    "panel": {
@@ -56,11 +56,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-23-b.mp4"
   },
   {
    "fecha": "2026-12-23",
