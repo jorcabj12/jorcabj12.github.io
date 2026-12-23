@@ -1,6 +1,6 @@
 {
- "actualizado": "23/12 17:49",
- "stats": "Suscriptores: 64 | Vistas de Shorts (90 días): 113.804\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "23/12 19:49",
+ "stats": "Suscriptores: 67 | Vistas de Shorts (90 días): 113.804\nNivel 1 (fans): 500 subs [13%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-23",
@@ -56,7 +56,7 @@
      }
     ]
    },
-   "estado": "listo",
+   "estado": "publicado YouTube: https://youtube.com/shorts/k6U6pld49vo | Instagram: https://www.instagram.com/reel/DhTqQMqqDez/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -66,8 +66,8 @@
    "fecha": "2026-12-23",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Por qué los petardos le duelen a tu perro 🎆🐶 #shorts",
+   "caption": "Este petardo a vos te molesta. A tu perro le duele 🎆🐶 Vos oís hasta 20.000 Hz y él hasta 60.000; a él le duele desde 95 dB y un petardo puede pasar 150. Mañana: pieza cerrada, persianas bajas y música. ¿Tu perro también se esconde? 👇 #perros #pirotecnia #nochebuena #mascotas #niideache",
    "guion": "Este petardo te molesta. A Coco le duele. Vos oís hasta 20 mil hercios; él, hasta 60 mil. Pero a él le duele desde 95 decibeles. A vos, recién desde 120. Y un petardo puede pasar 150. Mañana: pieza cerrada y música.",
    "estilo": "comic",
    "panel": {
@@ -90,7 +90,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-23-d.mp4"
   },
   {
    "fecha": "2026-12-22",
