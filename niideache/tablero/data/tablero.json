@@ -1,7 +1,97 @@
 {
- "actualizado": "23/12 07:30",
+ "actualizado": "23/12 08:57",
  "stats": "Suscriptores: 63 | Vistas de Shorts (90 días): 111.804\nNivel 1 (fans): 500 subs [12%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-23",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "El fixture 2027 tiene una trampa. Debut: Boca-Estudiantes, River-Gimnasia. Pero fecha diez: Superclásico en la Bombonera. Once: San Lorenzo-Huracán. Doce: Racing-Independiente. Tres clásicos al hilo. Coco pidió licencia.",
+   "estilo": "noticiero",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "El fixture 2027 tiene una trampa.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "Boca y River ya saben cuándo se cruzan: fecha 10.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Tres clásicos en tres fechas seguidas: mirá el fixture.",
+      "puntaje": 3.8
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-23",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "¿48 por 5? Sin calculadora, en 2 segundos. Truco: por cinco es la mitad, por diez. Pero mirá: la mitad de 48 es 24. Le ponés un cero: 240. Otro: 86 por 5. Mitad, 43. Cero: 430. ¿Y 3.640 por 5? 1.820… 18.200.",
+   "estilo": "números brillantes",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "¿48 por 5? Sin calculadora, en 2 segundos.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "Multiplicar por 5 es más fácil que sumar.",
+      "puntaje": 3.7
+     },
+     {
+      "texto": "Tu calculadora no quiere que veas esto.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-23",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Este petardo te molesta. A Coco le duele. Vos oís hasta 20 mil hercios; él, hasta 60 mil. Pero a él le duele desde 95 decibeles. A vos, recién desde 120. Y un petardo puede pasar 150. Mañana: pieza cerrada y música.",
+   "estilo": "comic",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Este petardo te molesta. A Coco le duele.",
+      "puntaje": 4.4
+     },
+     {
+      "texto": "Tu perro escucha el triple de agudo que vos.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "¿Por qué tu perro se esconde en Navidad?",
+      "puntaje": 3.9
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-22",
    "slot": "a",
