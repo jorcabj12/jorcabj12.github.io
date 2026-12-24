@@ -1,5 +1,5 @@
 {
- "actualizado": "23/12 21:16",
+ "actualizado": "23/12 21:28",
  "stats": "Suscriptores: 68 | Vistas de Shorts (90 días): 113.804\nNivel 1 (fans): 500 subs [13%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -41,7 +41,7 @@
    "guion": "Milei con Rosemblat: ¿cuántas veces dijo digamos? Los contamos uno por uno. Adiviná. Tres, dos, uno. ¡Más de trescientos! En dos horas veinte de charla, es uno cada veinticinco segundos. Y vienen en racimo: la mitad salió a menos de quince segundos del anterior. El minuto récord tuvo once. Hablaban de Malvinas y Thatcher. ¿Y lo máximo que pasó sin que se escuche uno? Casi tres minutos. Si los pegás todos juntos, es casi un minuto y medio de puro digamos. Para comparar: Argentina se dijo unas cuarenta veces. Inflación, unas veinte. Y ojo con el resto: unos ochenta o sea, y setenta de vuelta. ¿Y Rosemblat? A él le contamos tres. En el debate de dos mil veintitrés, a Milei le habían contado cincuenta y cinco. Pero la marca de velocidad es vieja: veinticinco en dos minutos y dieciocho segundos, en una nota de tele. ¿Por qué pasa? La muletilla le da tiempo al cerebro para armar la frase. Todos tenemos una. ¿Cuál es la tuya? Dejala en los comentarios.",
    "estilo": "Juego/Quiz",
    "panel": {},
-   "estado": "propuesto",
+   "estado": "error (Instagram pendiente; ya salió YouTube: https://youtube.com/shorts/KxYC66zvkFM): ype\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}\nreintento 3 en 180 s...\nIG falló (400) en https://rupload.facebook.com/ig-api-upload/v25.0/18139347613834829: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}\nIG HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}\n",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
