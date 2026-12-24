@@ -1,22 +1,7 @@
 {
- "actualizado": "23/12 21:01",
+ "actualizado": "23/12 21:13",
  "stats": "Suscriptores: 68 | Vistas de Shorts (90 días): 113.804\nNivel 1 (fans): 500 subs [13%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
-  {
-   "fecha": "2026-12-24",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "¿Cuántos \"digamos\" dijo Milei con Rosemblat? 🤯 #shorts",
-   "caption": "¿Cuántos \"digamos\" dijo Milei con Rosemblat? 🤔 Más de 300 en casi dos horas y media 🤯 En el debate de 2023 le contaron 55. (Conteo propio aproximado, con transcripción automática.) ¿Y vos, qué muletilla tenés? 👇 #digamos #entrevista #argentina #niideache",
-   "guion": "¿Cuántas veces dijo digamos Milei con Rosemblat? Adiviná. Tres, dos, uno. En el debate de dos mil veintitrés le contaron cincuenta y cinco. Ayer, ¡más de trescientos! Más de uno cada medio minuto. Digamos… bastante. ¿Y vos, qué muletilla tenés?",
-   "estilo": "Juego/Quiz",
-   "panel": {},
-   "estado": "propuesto",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": ""
-  },
   {
    "fecha": "2026-12-23",
    "slot": "a",
@@ -46,6 +31,21 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-23-a.mp4"
+  },
+  {
+   "fecha": "2026-12-23",
+   "slot": "c",
+   "hora": "16:00",
+   "titulo": "¿Cuántos \"digamos\" dijo Milei con Rosemblat? 🤯 #shorts",
+   "caption": "¿Cuántos \"digamos\" dijo Milei con Rosemblat? 🤔 Más de 300 en 2 horas 20 🤯 Uno cada 25 segundos, y 11 en el minuto récord. (Conteo propio aproximado, con transcripción automática.) ¿Cuál es tu muletilla? 👇 #digamos #entrevista #argentina #niideache",
+   "guion": "Milei con Rosemblat: ¿cuántas veces dijo digamos? Los contamos uno por uno. Adiviná. Tres, dos, uno. ¡Más de trescientos! En dos horas veinte de charla, es uno cada veinticinco segundos. Y vienen en racimo: la mitad salió a menos de quince segundos del anterior. El minuto récord tuvo once. Hablaban de Malvinas y Thatcher. ¿Y lo máximo que pasó sin que se escuche uno? Casi tres minutos. Si los pegás todos juntos, es casi un minuto y medio de puro digamos. Para comparar: Argentina se dijo unas cuarenta veces. Inflación, unas veinte. Y ojo con el resto: unos ochenta o sea, y setenta de vuelta. ¿Y Rosemblat? A él le contamos tres. En el debate de dos mil veintitrés, a Milei le habían contado cincuenta y cinco. Pero la marca de velocidad es vieja: veinticinco en dos minutos y dieciocho segundos, en una nota de tele. ¿Por qué pasa? La muletilla le da tiempo al cerebro para armar la frase. Todos tenemos una. ¿Cuál es la tuya? Dejala en los comentarios.",
+   "estilo": "Juego/Quiz",
+   "panel": {},
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
   },
   {
    "fecha": "2026-12-23",
@@ -101,7 +101,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/YQaM7pi3HAw | Instagram: https://www.instagram.com/reel/DhT4IJlJcKi/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
