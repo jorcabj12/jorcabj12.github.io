@@ -1,7 +1,37 @@
 {
- "actualizado": "24/12 07:44",
+ "actualizado": "24/12 08:57",
  "stats": "Suscriptores: 68 | Vistas de Shorts (90 días): 113.804\nNivel 1 (fans): 500 subs [13%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [6%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-24",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "El ejército sigue a Papá Noel por radar… por un error de 1955 🎅📡 #shorts",
+   "caption": "Esta noche un comando militar sigue a Papá Noel por radar 📡🎅 Todo por un número mal impreso en 1955. ¿Lo vas a seguir? 👇 #navidad #papanoel #nochebuena #niideache",
+   "guion": "Esta noche, un comando militar sigue a Papá Noel por radar. Y todo por un error de 1955. Pero ojo: un aviso para llamar a Papá Noel tenía el número de una base militar. Atendió un coronel. Y en vez de cortar, dijo: jo, jo, jo. Hoy lo siguen más de mil voluntarios, en nueve idiomas.",
+   "estilo": "historias (caricatura animada)",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Esta noche, un comando militar sigue a Papá Noel por radar.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Un error de imprenta de 1955 hizo que el ejército buscara a Papá Noel.",
+      "puntaje": 3.7
+     },
+     {
+      "texto": "¿Sabés dónde está Papá Noel ahora mismo?",
+      "puntaje": 3.5
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-24",
    "slot": "b",
@@ -11,11 +41,41 @@
    "guion": "Tenés un terreno de diez por treinta y pensás hacer una sola casa. Mirá: entran un local, tu casa y seis departamentos. Adelante, un local con vidriera a la calle. Al lado, una escalera privada que sube a tu casa. Al costado, un pasillo para los inquilinos. Sin patio, los cuartos quedan oscuros y húmedos. La obra arranca en unos setecientos millones. Los seis departamentos y el local dejan unos tres millones ochocientos mil por mes. En unos quince años recuperás la obra. ¿Vos qué harías: una casa o todo esto?",
    "estilo": "maqueta 3D (terreno)",
    "panel": {},
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-24-b.mp4"
+  },
+  {
+   "fecha": "2026-12-24",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "Los 5 argentinos que más subieron de precio en 2026 ⚽💶 #shorts",
+   "caption": "El primero multiplicó su precio por 5 en un año 🤯⚽ ¿Quién falta en la lista? 👇 #futbolargentino #transfermarkt #ranking #niideache",
+   "guion": "Los 5 argentinos que más subieron de precio en 2026. El primero lo multiplicó por 5. Quinto, Nico Paz: 15 millones de euros más. Cuarto, Leonel Flores: 17. Pero el tercero en enero ni tenía precio: Tomás Aranda, 20 millones. Segundo, Enzo Fernández: 25. Y el primero: Prestianni, de 12 a 60 millones. 48 millones más en un año.",
+   "estilo": "estudio oscuro (ranking)",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Los 5 argentinos que más subieron de precio en 2026. El primero lo multiplicó por 5.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "En enero no valía nada. Hoy vale 20 millones de euros.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "¿Cuánto vale hoy el jugador argentino más caro?",
+      "puntaje": 3.2
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
   },
   {
    "fecha": "2026-12-23",
