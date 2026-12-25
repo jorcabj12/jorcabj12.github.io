@@ -1,7 +1,97 @@
 {
- "actualizado": "25/12 07:52",
+ "actualizado": "25/12 09:04",
  "stats": "Suscriptores: 71 | Vistas de Shorts (90 días): 116.708\nNivel 1 (fans): 500 subs [14%] + 3M vistas [3%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-25",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "¿Papá Noel es rojo por Coca-Cola? Lo desmiente Coca-Cola 🎅 #shorts",
+   "caption": "¿Papá Noel es rojo por Coca-Cola? 🎅🥤 La propia marca dice que no: ya lo dibujaban de rojo (¡y de verde!) antes de 1931. ¿Vos lo creías? 👇 #navidad #papanoel #mitos #niideache",
+   "guion": "¿Papá Noel es rojo por Coca-Cola? Mentira. Lo desmiente la propia Coca-Cola. Pero ojo: antes, hasta de verde. Y de rojo, ya en el 1800. Coca llegó recién en 1931. Y lo fijó: gordito, sonriente y con botella.",
+   "estilo": "tipográfico",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "¿Papá Noel es rojo por Coca-Cola? Mentira.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "Coca-Cola admite que no vistió de rojo a Papá Noel.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Te mintieron toda la vida con Papá Noel.",
+      "puntaje": 3.5
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-25",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "¿35² en 2 segundos? El truco de los números que terminan en 5 🧮 #shorts",
+   "caption": "¿35 al cuadrado sin calculadora? 🧮 Si termina en 5: lo de adelante por el siguiente y le pegás 25. Mandáselo al que dice que odia matemática 👇 #matematica #trucos #calculomental #niideache",
+   "guion": "¿35 al cuadrado? En 2 segundos. Si termina en 5, es facilísimo. Pero mirá: 3 por el siguiente, 4. Da 12. Le pegás 25 atrás: 1.225. 65: 6 por 7, 42. Pegás 25: 4.225. ¿Y 105? 10 por 11, 110… 11.025.",
+   "estilo": "números brillantes",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "¿35 al cuadrado? En 2 segundos.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "Si termina en 5, sabés el cuadrado al instante.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "Ni tu profe de mate te enseñó esto.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-25",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "Dos astronautas vieron un 'objeto raro'… y era Papá Noel 🎅🚀 #shorts",
+   "caption": "1965: dos astronautas avisan que ven un objeto raro… y era una broma navideña 🎅🚀 La primera música en el espacio fue Jingle Bells. ¿Papá Noel u ovni? Mandáselo al que ve ovnis 👇 #espacio #navidad #astronautas #niideache",
+   "guion": "1965. Dos astronautas: vemos un objeto raro. Como un satélite, de norte a sur. Pero no era un satélite. Sacan una armónica y cascabeles escondidos. Tocan Jingle Bells: primera música en el espacio. Hoy, en un museo.",
+   "estilo": "pizarrón",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "1965. Dos astronautas: vemos un objeto raro.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "La primera música en el espacio fue un villancico.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "Dos astronautas le hicieron una broma a la NASA en Navidad.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-24",
    "slot": "a",
