@@ -1,5 +1,5 @@
 {
- "actualizado": "26/12 19:08",
+ "actualizado": "26/12 19:49",
  "stats": "Suscriptores: 77 | Vistas de Shorts (90 días): 124.002\nNivel 1 (fans): 500 subs [15%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -56,7 +56,7 @@
      }
     ]
    },
-   "estado": "listo",
+   "estado": "publicado YouTube: https://youtube.com/shorts/fvWrsWLCbSU | Instagram: https://www.instagram.com/reel/DhbYsK7RNBn/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -66,9 +66,9 @@
    "fecha": "2026-12-26",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "¿Qué enfría más rápido una lata: freezer o balde? Adiviná antes que Coco: tres, dos, uno. Gana el balde, pero con un truco: sal. Hielo, agua y un puñado de sal. La sal hace que el agua baje de cero sin congelarse. Una lata: unos cinco minutos. En el freezer, una hora.",
+   "titulo": "¿Freezer o balde? El truco para enfriar una lata en 5 minutos 🧊 #shorts",
+   "caption": "¿Freezer o balde? 🧊🪣 Con hielo, agua y un puñado de sal, la lata se enfría en unos 5 minutos; en el freezer, cerca de una hora ⏱️ Mandáselo al que siempre manda todo al freezer 👇 #añonuevo #trucos #verano #niideache",
+   "guion": "¿Qué enfría más rápido una lata: freezer o balde? Adiviná antes que Coco: tres, dos, uno. Gana el balde, pero con truco. Hielo, agua y un puñado de sal. El agua baja de cero sin congelarse. Cinco minutos contra una hora.",
    "estilo": "juego/quiz",
    "panel": {
     "ganchos": [
@@ -90,7 +90,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-26-d.mp4"
   },
   {
    "fecha": "2026-12-25",
