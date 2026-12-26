@@ -1,6 +1,6 @@
 {
- "actualizado": "26/12 14:46",
- "stats": "Suscriptores: 76 | Vistas de Shorts (90 días): 120.554\nNivel 1 (fans): 500 subs [15%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "26/12 17:48",
+ "stats": "Suscriptores: 77 | Vistas de Shorts (90 días): 124.002\nNivel 1 (fans): 500 subs [15%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-26",
@@ -36,9 +36,9 @@
    "fecha": "2026-12-26",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Alerta roja por tormentas en el norte. ¿Cuánta agua son 100 milímetros? Parece nada: 10 centímetros. Pero ojo. Un milímetro es un litro por metro cuadrado. En un patio de 10 por 10, 100 milímetros son… ¡10.000 litros! Diez tanques de agua llenos.",
+   "titulo": "Alerta roja: ¿cuánta agua son 100 mm de lluvia? 🌧️ #shorts",
+   "caption": "Alerta roja en el norte 🌧️ ¿Cuánta agua son 100 mm de lluvia? En un patio de 10×10: 10.000 litros, diez tanques llenos 💧 ¿Cuántos cayeron en tu casa? 👇 #lluvia #alertaroja #clima #niideache",
+   "guion": "Alerta roja por tormentas en el norte. ¿Cuánta agua son 100 milímetros? Son 10 centímetros. Pero ojo. Un milímetro: un litro por metro cuadrado. En un patio de 10 por 10, son… ¡10.000 litros! Diez tanques.",
    "estilo": "noticiero",
    "panel": {
     "ganchos": [
@@ -56,11 +56,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-26-b.mp4"
   },
   {
    "fecha": "2026-12-26",
