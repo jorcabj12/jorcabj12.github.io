@@ -1,7 +1,97 @@
 {
- "actualizado": "26/12 07:23",
+ "actualizado": "26/12 09:03",
  "stats": "Suscriptores: 76 | Vistas de Shorts (90 días): 120.554\nNivel 1 (fans): 500 subs [15%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-26",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Hoy es Boxing Day y no hay ni una piña. Feriado en Inglaterra desde 1871. Pero box no es boxeo: es caja. La teoría: cajas de limosna de las iglesias, o regalos para los que laburaban el 25. Y el origen exacto ni ellos lo saben.",
+   "estilo": "comic",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Hoy es Boxing Day y no hay ni una piña.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "El Boxing Day no tiene nada de boxeo.",
+      "puntaje": 3.7
+     },
+     {
+      "texto": "¿Por qué los ingleses tienen un día del boxeo?",
+      "puntaje": 3.4
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-26",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Alerta roja por tormentas en el norte. ¿Cuánta agua son 100 milímetros? Parece nada: 10 centímetros. Pero ojo. Un milímetro es un litro por metro cuadrado. En un patio de 10 por 10, 100 milímetros son… ¡10.000 litros! Diez tanques de agua llenos.",
+   "estilo": "noticiero",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Alerta roja por tormentas en el norte.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "100 milímetros de lluvia parece poco. No lo es.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "¿Cuántos tanques de agua te caen en el patio?",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-26",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "¿Qué enfría más rápido una lata: freezer o balde? Adiviná antes que Coco: tres, dos, uno. Gana el balde, pero con un truco: sal. Hielo, agua y un puñado de sal. La sal hace que el agua baje de cero sin congelarse. Una lata: unos cinco minutos. En el freezer, una hora.",
+   "estilo": "juego/quiz",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "¿Qué enfría más rápido una lata: freezer o balde?",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "Dejá de meter la sidra en el freezer.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Una lata fría en 5 minutos sin freezer.",
+      "puntaje": 3.7
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-25",
    "slot": "a",
