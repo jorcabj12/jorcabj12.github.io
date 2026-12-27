@@ -1,7 +1,97 @@
 {
- "actualizado": "27/12 03:06",
+ "actualizado": "27/12 09:03",
  "stats": "Suscriptores: 77 | Vistas de Shorts (90 días): 124.002\nNivel 1 (fans): 500 subs [15%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-27",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "El vitel toné original NO llevaba mayonesa 🥚 #shorts",
+   "caption": "Tu vitel toné tiene un colado 🕵️ La salsa original era yema y aceite, la mayonesa llegó después. ¿En tu casa lleva? 👇 #viteltone #navidad #comida #niideache",
+   "guion": "Tu vitel toné tiene un colado, y no es el tío. Suena francés, pero es del Piamonte, en Italia. Pero ojo: la salsa original no llevaba mayonesa. Era yema de huevo y aceite, batidos a mano. La mayonesa de frasco llegó después, como atajo. Y lo trajeron los inmigrantes italianos en barco.",
+   "estilo": "rayos X",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Tu vitel toné tiene un colado, y no es el tío.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "El vitel toné original no tenía mayonesa.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Tu abuela te mintió con el vitel toné.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-27",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "El almanaque de 2021 te sirve para 2027 📅 #shorts",
+   "caption": "No tires el almanaque de 2021 📅 2027 es igualito (y el de 2010 también). Un solo viernes 13, en agosto 😱 ¿Vos guardás almanaques viejos? 👇 #2027 #calendario #añonuevo #niideache",
+   "guion": "No tires el almanaque de 2021: sirve para 2027. Los dos arrancan un viernes y ninguno es bisiesto. Pero se pone mejor: también te sirve el de 2010. Mismos días de la semana: Navidad cae sábado. Y hay un solo viernes 13 en todo el año: en agosto. El próximo año igualito recién llega en 2038.",
+   "estilo": "pixel noche",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "No tires el almanaque de 2021: sirve para 2027.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "Tenés un almanaque de 2027 y no lo sabés.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "2027 ya pasó: fue en 2021.",
+      "puntaje": 3.7
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-27",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "Elegí un color: carrera en la playa 🏖️🏁 #shorts",
+   "caption": "Elegí un color antes de que se ponga en verde 🏁🏖️ Martillo, barredora, pozo y puente: solo uno llega. Comentá dónde quedó el tuyo 👇 #elegiuncolor #carreradecolores #juego #niideache",
+   "guion": "Elegí un color antes de que se ponga en verde. ¡Largaron! Y el martillo ya pide cancha. Pero la barredora no perdona a nadie. Ojo con el pozo, que en la arena no se ve. Quedan pocos… ¡y el puente se viene abajo! ¿Tu color llegó a la meta?",
+   "estilo": "carrera de colores 3D",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Elegí un color antes de que se ponga en verde.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "Solo uno de estos 10 llega a la meta.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "Si tu color gana, te toca un buen 2027.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-26",
    "slot": "a",
