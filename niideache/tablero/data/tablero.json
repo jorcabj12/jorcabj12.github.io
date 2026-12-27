@@ -1,5 +1,5 @@
 {
- "actualizado": "27/12 17:50",
+ "actualizado": "27/12 19:52",
  "stats": "Suscriptores: 77 | Vistas de Shorts (90 días): 126.870\nNivel 1 (fans): 500 subs [15%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -56,7 +56,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/hV46J8jFOoQ | Instagram: https://www.instagram.com/reel/Dhd9dEZM194/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -68,7 +68,7 @@
    "hora": "21:00",
    "titulo": "Elegí un color: carrera en la playa 🏖️🏁 #shorts",
    "caption": "Elegí un color antes de que se ponga en verde 🏁🏖️ Martillo, barredora, pozo y puente: solo uno llega. Comentá dónde quedó el tuyo 👇 #elegiuncolor #carreradecolores #juego #niideache",
-   "guion": "Elegí un color antes de que se ponga en verde. ¡Largaron! Y el martillo ya pide cancha. Pero la barredora no perdona a nadie. Ojo con el pozo, que en la arena no se ve. Quedan pocos… ¡y el puente se viene abajo! ¿Tu color llegó a la meta?",
+   "guion": "Elegí un color antes de que se ponga en verde. ¡Largaron! El martillo ya pide cancha. Pero la barredora no perdona. Ojo, el pozo está tapado con arena. Quedan pocos… ¡y el puente se cae! ¿Llegó el tuyo a la meta?",
    "estilo": "carrera de colores 3D",
    "panel": {
     "ganchos": [
@@ -86,11 +86,11 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "producido",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-27-d.mp4"
   },
   {
    "fecha": "2026-12-26",
