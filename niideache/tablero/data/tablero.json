@@ -1,6 +1,6 @@
 {
- "actualizado": "28/12 11:50",
- "stats": "Suscriptores: 77 | Vistas de Shorts (90 días): 126.870\nNivel 1 (fans): 500 subs [15%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "28/12 17:48",
+ "stats": "Suscriptores: 78 | Vistas de Shorts (90 días): 129.398\nNivel 1 (fans): 500 subs [15%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-28",
@@ -26,7 +26,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/uI9taE7yZzQ | Instagram: https://www.instagram.com/reel/Dhf492DOuDn/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -36,9 +36,9 @@
    "fecha": "2026-12-28",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "¿Mil menos 368? En 2 segundos. Con mil no comprás nada, pero sirve. No restes: cada cifra sacala del 9, y la última del 10. 9 menos 3, 6. 9 menos 6, 3. 10 menos 8, 2. 632. Listo. ¿Diez mil menos 4.857? 5.143.",
+   "titulo": "¿1000 − 368 en 2 segundos? El truco del vuelto 🧮 #shorts",
+   "caption": "¿Restar de 1000 en 2 segundos? 🧮 Todo del 9 y la última del 10. Probá con 1000 − 457 y comentá 👇 #matematica #trucos #calculomental #niideache",
+   "guion": "¿Mil menos 368? En 2 segundos. Con mil no comprás nada, pero sirve. No restes: cada cifra sacala del 9, y la última del 10. 9 menos 3, 6. 9 menos 6, 3. 10 menos 8, 2. 632. ¿Diez mil menos 4.857? 5.143.",
    "estilo": "números brillantes",
    "panel": {
     "ganchos": [
@@ -60,7 +60,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-28-b.mp4"
   },
   {
    "fecha": "2026-12-28",
