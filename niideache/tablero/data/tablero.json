@@ -1,7 +1,97 @@
 {
- "actualizado": "28/12 08:57",
+ "actualizado": "28/12 09:00",
  "stats": "Suscriptores: 77 | Vistas de Shorts (90 días): 126.870\nNivel 1 (fans): 500 subs [15%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-28",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "1957: la BBC mostró fideos que crecen en árboles. Cosecha de spaghetti en Suiza. Pero lo mejor vino después. Cientos llamaron: ¿cómo los planto? Era su Día de los Inocentes. La BBC respondía: poné una ramita en salsa y esperá.",
+   "estilo": "noticiero (blanco y negro 1957)",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "1957: la BBC mostró fideos que crecen en árboles.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Hoy es el Día de los Inocentes y esta es la mejor broma de la historia.",
+      "puntaje": 3.7
+     },
+     {
+      "texto": "¿Los fideos crecen en árboles? Medio Reino Unido dijo que sí.",
+      "puntaje": 3.9
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-28",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "¿Mil menos 368? En 2 segundos. Con mil no comprás nada, pero sirve. No restes: cada cifra sacala del 9, y la última del 10. 9 menos 3, 6. 9 menos 6, 3. 10 menos 8, 2. 632. Listo. ¿Diez mil menos 4.857? 5.143.",
+   "estilo": "números brillantes",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "¿Mil menos 368? En 2 segundos.",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "Dejá de restar así: hay un truco para el vuelto.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "Si te dan el vuelto mal, con esto lo sabés al toque.",
+      "puntaje": 3.6
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-28",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Por primera vez, Brasil nos pasó en Libertadores. 26 a 25. Pero ojo: ocho campeones brasileños seguidos. El último nuestro: River, 2018. Este año Estudiantes perdió la final. Coco ya busca pasaporte brasileño.",
+   "estilo": "estudio oscuro",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Por primera vez, Brasil nos pasó en Libertadores.",
+      "puntaje": 4.4
+     },
+     {
+      "texto": "Ocho años seguidos gana un brasileño la Libertadores.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Estudiantes perdió la final y Argentina perdió algo más.",
+      "puntaje": 3.7
+     }
+    ]
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-27",
    "slot": "a",
