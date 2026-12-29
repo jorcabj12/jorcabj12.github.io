@@ -1,6 +1,6 @@
 {
- "actualizado": "29/12 17:49",
- "stats": "Suscriptores: 79 | Vistas de Shorts (90 días): 131.701\nNivel 1 (fans): 500 subs [15%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "29/12 19:54",
+ "stats": "Suscriptores: 80 | Vistas de Shorts (90 días): 131.701\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-29",
@@ -56,7 +56,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/nuT37TX8cf4 | Instagram: https://www.instagram.com/reel/DhjHFMUCU6Z/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -66,9 +66,9 @@
    "fecha": "2026-12-29",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Este corcho puede salir a 55 kilómetros por hora. La botella tiene hasta tres veces la presión de la rueda del auto. ¿Sale más rápido frío o tibio? Tibio: a 18 grados, sale a 55. Bien frío, a 4 grados, baja a 40. Y el pum se lleva casi toda la energía: al corcho, el 5%.",
+   "titulo": "El corcho del brindis sale a 55 km/h 🍾 ¿Frío o tibio? #shorts",
+   "caption": "El corcho del brindis puede salir a 55 km/h 🍾💨 Y más rápido si la botella está tibia. Mandáselo al que destapa apuntando a la gente 👀 ¿Quién la destapa en tu casa? 👇 #añonuevo #ciencia #brindis #niideache",
+   "guion": "Este corcho puede salir a 55 kilómetros por hora. Adentro: hasta el triple que una rueda de auto. ¿Más rápido frío o tibio? Tibio, a 18 grados: 55. Frío, a 4 grados: 40. El pum se lleva casi todo: al corcho, el 5%.",
    "estilo": "3D (three.js, datos físicos)",
    "panel": {
     "ganchos": [
@@ -90,7 +90,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-29-d.mp4"
   },
   {
    "fecha": "2026-12-28",
