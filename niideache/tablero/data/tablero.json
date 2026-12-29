@@ -1,5 +1,5 @@
 {
- "actualizado": "28/12 19:47",
+ "actualizado": "29/12 04:27",
  "stats": "Suscriptores: 78 | Vistas de Shorts (90 días): 129.398\nNivel 1 (fans): 500 subs [15%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [7%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -86,7 +86,7 @@
      }
     ]
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/5EEz4NZRDdY | Instagram: https://www.instagram.com/reel/Dhgv-fuzPKt/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -181,96 +181,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-27-d.mp4"
-  },
-  {
-   "fecha": "2026-12-26",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "Boxing Day NO tiene nada que ver con el boxeo 🥊📦 #shorts",
-   "caption": "Boxing Day no tiene nada que ver con el boxeo 🥊📦 Box es caja… y ni los ingleses saben bien por qué. ¿Vos también pensabas en guantes? 👇 #boxingday #navidad #ingles #niideache",
-   "guion": "Hoy es Boxing Day y no hay ni una piña. Feriado en Inglaterra desde 1871. Pero box no es boxeo: es caja. Una teoría: cajas de limosna, otra: regalos para los que laburaban el 25. Ni ellos saben el origen exacto.",
-   "estilo": "comic",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Hoy es Boxing Day y no hay ni una piña.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "El Boxing Day no tiene nada de boxeo.",
-      "puntaje": 3.7
-     },
-     {
-      "texto": "¿Por qué los ingleses tienen un día del boxeo?",
-      "puntaje": 3.4
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/NO6DApesOyo | Instagram: https://www.instagram.com/reel/DhavtBMTdOo/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-26-a.mp4"
-  },
-  {
-   "fecha": "2026-12-26",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "Alerta roja: ¿cuánta agua son 100 mm de lluvia? 🌧️ #shorts",
-   "caption": "Alerta roja en el norte 🌧️ ¿Cuánta agua son 100 mm de lluvia? En un patio de 10×10: 10.000 litros, diez tanques llenos 💧 ¿Cuántos cayeron en tu casa? 👇 #lluvia #alertaroja #clima #niideache",
-   "guion": "Alerta roja por tormentas en el norte. ¿Cuánta agua son 100 milímetros? Son 10 centímetros. Pero ojo. Un milímetro: un litro por metro cuadrado. En un patio de 10 por 10, son… ¡10.000 litros! Diez tanques.",
-   "estilo": "noticiero",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Alerta roja por tormentas en el norte.",
-      "puntaje": 3.9
-     },
-     {
-      "texto": "100 milímetros de lluvia parece poco. No lo es.",
-      "puntaje": 3.8
-     },
-     {
-      "texto": "¿Cuántos tanques de agua te caen en el patio?",
-      "puntaje": 3.6
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/fvWrsWLCbSU | Instagram: https://www.instagram.com/reel/DhbYsK7RNBn/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-26-b.mp4"
-  },
-  {
-   "fecha": "2026-12-26",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "¿Freezer o balde? El truco para enfriar una lata en 5 minutos 🧊 #shorts",
-   "caption": "¿Freezer o balde? 🧊🪣 Con hielo, agua y un puñado de sal, la lata se enfría en unos 5 minutos; en el freezer, cerca de una hora ⏱️ Mandáselo al que siempre manda todo al freezer 👇 #añonuevo #trucos #verano #niideache",
-   "guion": "¿Qué enfría más rápido una lata: freezer o balde? Adiviná antes que Coco: tres, dos, uno. Gana el balde, pero con truco. Hielo, agua y un puñado de sal. El agua baja de cero sin congelarse. Cinco minutos contra una hora.",
-   "estilo": "juego/quiz",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "¿Qué enfría más rápido una lata: freezer o balde?",
-      "puntaje": 4.2
-     },
-     {
-      "texto": "Dejá de meter la sidra en el freezer.",
-      "puntaje": 3.9
-     },
-     {
-      "texto": "Una lata fría en 5 minutos sin freezer.",
-      "puntaje": 3.7
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/2cqg2uvZUnE | Instagram: https://www.instagram.com/reel/DhbmZPWBoNK/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-26-d.mp4"
   }
  ]
 }
