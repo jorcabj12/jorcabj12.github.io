@@ -1,14 +1,14 @@
 {
- "actualizado": "30/12 09:03",
+ "actualizado": "30/12 11:50",
  "stats": "Suscriptores: 80 | Vistas de Shorts (90 días): 131.701\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-30",
    "slot": "a",
    "hora": "13:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Si querés plata en 2027, los italianos dicen: comé esto el 31. No es pan dulce. No es turrón. Pero… son lentejas. En Italia van con cotechino, un embutido de cerdo. ¿Por qué? Tienen forma de monedita. Cada cucharada es plata para el año que viene.",
+   "titulo": "¿Querés plata en 2027? Comé esto el 31 🫘 #shorts",
+   "caption": "¿Querés plata en 2027? 💰 Los italianos dicen: comé lentejas el 31 🫘🇮🇹 Van con cotechino y, por su forma de monedita, cada cucharada es plata para el año que viene. ¿Cuántas te vas a comer vos? 👇 #lentejas #añonuevo #italia #cabala #niideache",
+   "guion": "¿Querés plata en 2027? Los italianos dicen: comé esto el 31. Ni pan dulce, ni turrón. Pero… son lentejas. Con cotechino, un embutido de cerdo. ¿Por qué? Tienen forma de monedita. Cada cucharada es plata para el año.",
    "estilo": "pixel noche",
    "panel": {
     "ganchos": [
@@ -31,7 +31,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-30-a.mp4"
   },
   {
    "fecha": "2026-12-30",
