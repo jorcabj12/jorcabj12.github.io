@@ -1,6 +1,6 @@
 {
- "actualizado": "30/12 14:11",
- "stats": "Suscriptores: 80 | Vistas de Shorts (90 días): 131.701\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "30/12 17:49",
+ "stats": "Suscriptores: 80 | Vistas de Shorts (90 días): 134.655\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-30",
@@ -37,9 +37,9 @@
    "fecha": "2026-12-30",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Las ráfagas de hoy, casi 70 por hora, son un 8 en una escala de 12. La inventó un marino en 1805, sin aparatos: miraba las velas. Pero vos la usás desde la ventana. Cero: el humo sube derecho. Ocho, como hoy: se rompen ramitas. Diez: arranca árboles. Doce: huracán.",
+   "titulo": "¿El viento de hoy es un 8 de 12? 🌬️ La escala que se mide mirando #shorts",
+   "caption": "¿El viento de hoy es un 8 de 12? 🌬️ La escala de Beaufort se inventó en 1805 mirando las velas y la podés usar desde tu ventana. ¿Qué número tiene hoy tu cuadra? 👇 #viento #clima #escaladebeaufort #niideache",
+   "guion": "Hoy hay ráfagas de casi 70 por hora: un 8 de 12. Un marino la inventó en 1805 mirando velas. Pero vos la usás por la ventana. Cero: el humo sube derecho. Ocho: se rompen ramitas. Diez: arranca árboles. Doce: huracán.",
    "estilo": "noticiero",
    "panel": {
     "ganchos": [
@@ -62,7 +62,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-30-b.mp4"
   },
   {
    "fecha": "2026-12-30",
