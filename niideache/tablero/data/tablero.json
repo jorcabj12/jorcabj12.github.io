@@ -1,5 +1,5 @@
 {
- "actualizado": "30/12 17:49",
+ "actualizado": "30/12 19:48",
  "stats": "Suscriptores: 80 | Vistas de Shorts (90 días): 134.655\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -58,7 +58,7 @@
     ],
     "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/7l-jgTJfKws | Instagram: https://www.instagram.com/reel/DhlrsENoUkZ/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -68,9 +68,9 @@
    "fecha": "2026-12-30",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Mañana son 36 en la cena y cada uno pone 25 mil. ¿Cuánto juntan? No saques el celu. Por 25 es dividir por 4… y poner dos ceros. 36 dividido 4: 9. Dos ceros: 900 mil. 48 por 25: 12. Mil doscientos. ¿144 por 25? 36… 3.600.",
+   "titulo": "¿36 × 25 de cabeza? El truco para la vaquita del 31 🧮 #shorts",
+   "caption": "¿36 × 25 de cabeza? 🧮 Por 25 es dividir por 4 y poner dos ceros: 900. Para la vaquita del 31 🥂 Probá con 64 × 25 y comentá 👇 #matematica #trucos #añonuevo #niideache",
+   "guion": "36 en la cena, 25 mil cada uno. ¿Cuánto juntan? No saques el celu. Por 25: dividí por 4 y poné dos ceros. 36 dividido 4: 9. Dos ceros: 900 mil. 48 por 25: 12. Mil doscientos. ¿144 por 25? 36… 3.600.",
    "estilo": "números brillantes",
    "panel": {
     "ganchos": [
@@ -93,7 +93,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-30-d.mp4"
   },
   {
    "fecha": "2026-12-29",
