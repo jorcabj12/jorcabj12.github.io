@@ -1,7 +1,100 @@
 {
- "actualizado": "30/12 03:53",
+ "actualizado": "30/12 09:03",
  "stats": "Suscriptores: 80 | Vistas de Shorts (90 días): 131.701\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-30",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Si querés plata en 2027, los italianos dicen: comé esto el 31. No es pan dulce. No es turrón. Pero… son lentejas. En Italia van con cotechino, un embutido de cerdo. ¿Por qué? Tienen forma de monedita. Cada cucharada es plata para el año que viene.",
+   "estilo": "pixel noche",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Si querés plata en 2027, los italianos dicen: comé esto el 31.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "En Italia reciben el año comiendo monedas.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "El plato del 31 en Italia no es lo que pensás.",
+      "puntaje": 3.3
+     }
+    ],
+    "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-30",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Las ráfagas de hoy, casi 70 por hora, son un 8 en una escala de 12. La inventó un marino en 1805, sin aparatos: miraba las velas. Pero vos la usás desde la ventana. Cero: el humo sube derecho. Ocho, como hoy: se rompen ramitas. Diez: arranca árboles. Doce: huracán.",
+   "estilo": "noticiero",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Las ráfagas de hoy, casi 70 por hora, son un 8 en una escala de 12.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "El viento se mide con los ojos: lo inventó un marino en 1805.",
+      "puntaje": 3.6
+     },
+     {
+      "texto": "¿Cuánto viento hace falta para arrancar un árbol?",
+      "puntaje": 3.7
+     }
+    ],
+    "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-30",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Mañana son 36 en la cena y cada uno pone 25 mil. ¿Cuánto juntan? No saques el celu. Por 25 es dividir por 4… y poner dos ceros. 36 dividido 4: 9. Dos ceros: 900 mil. 48 por 25: 12. Mil doscientos. ¿144 por 25? 36… 3.600.",
+   "estilo": "números brillantes",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Mañana son 36 en la cena y cada uno pone 25 mil. ¿Cuánto juntan?",
+      "puntaje": 4.0
+     },
+     {
+      "texto": "¿36 por 25? En 2 segundos.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "La vaquita del 31 se calcula sin calculadora.",
+      "puntaje": 3.4
+     }
+    ],
+    "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-29",
    "slot": "a",
