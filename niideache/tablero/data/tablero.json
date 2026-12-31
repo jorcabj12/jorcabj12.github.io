@@ -1,5 +1,5 @@
 {
- "actualizado": "31/12 17:56",
+ "actualizado": "31/12 19:45",
  "stats": "Suscriptores: 81 | Vistas de Shorts (90 días): 136.544\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -58,7 +58,7 @@
     ],
     "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/E1av1VH1yQU | Instagram: https://www.instagram.com/reel/DhoQxNFT_NN/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -68,9 +68,9 @@
    "fecha": "2026-12-31",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Esta noche en Nueva York baja una bola. Su origen no es una fiesta. En 1833, en Greenwich, caía una bola todos los días a la una. Pero era para los barcos. Los marinos la veían y ponían el reloj en hora. En 1907, Nueva York copió la idea. Y la de Greenwich sigue cayendo, todos los días.",
+   "titulo": "La bola de Año Nuevo nació para los barcos 🪩⛵ #shorts",
+   "caption": "La bola que baja esta noche en Nueva York nació para los barcos ⛵ Desde 1833, en Greenwich, una bola cae todos los días a la una para poner los relojes en hora. Y sigue cayendo 🤯 ¿A las 12 mirás la tele o el cielo? 👇 #añonuevo #timessquare #historia #niideache",
+   "guion": "La bola que baja hoy en Nueva York no nació para una fiesta. En 1833, en Greenwich, caía una todos los días. Pero era para barcos. Así ponían el reloj en hora. En 1907, Nueva York la copió. La de Greenwich sigue cayendo.",
    "estilo": "Lego",
    "panel": {
     "ganchos": [
@@ -89,11 +89,11 @@
     ],
     "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
    },
-   "estado": "propuesto",
+   "estado": "producido",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-31-d.mp4"
   },
   {
    "fecha": "2026-12-30",
