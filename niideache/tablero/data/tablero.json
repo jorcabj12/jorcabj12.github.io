@@ -1,7 +1,100 @@
 {
- "actualizado": "31/12 03:55",
+ "actualizado": "31/12 08:57",
  "stats": "Suscriptores: 80 | Vistas de Shorts (90 días): 134.655\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2026-12-31",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Diciembre no debería ser el mes 12. Su nombre dice 10. Viene de decem: diez. Pero ojo: el año romano empezaba en marzo. Septiembre, siete. Octubre, ocho. Noviembre, nueve. Y el invierno ni tenía meses con nombre. Después sumaron enero y febrero.",
+   "estilo": "tipográfico",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Diciembre no debería ser el mes 12. Su nombre dice 10.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Hoy termina el mes 10, aunque el almanaque diga 12.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "Septiembre significa siete. Y no es el séptimo mes.",
+      "puntaje": 3.5
+     }
+    ],
+    "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-31",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Anoche el Río de la Plata subió 2 metros en 5 horas. En Palermo llegó a 3,39. Pero el empujón fue el viento. La sudestada sopla del sudeste, desde el mar. Empuja el agua contra la costa y no la deja salir. Pronosticaban 1,40 más que la tabla de mareas.",
+   "estilo": "isométrico",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Anoche el Río de la Plata subió 2 metros en 5 horas.",
+      "puntaje": 4.4
+     },
+     {
+      "texto": "El Río de la Plata no creció por la lluvia: lo empujó el viento.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "3,39 metros: lo que marcó anoche el río en Palermo.",
+      "puntaje": 3.4
+     }
+    ],
+    "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2026-12-31",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Esta noche en Nueva York baja una bola. Su origen no es una fiesta. En 1833, en Greenwich, caía una bola todos los días a la una. Pero era para los barcos. Los marinos la veían y ponían el reloj en hora. En 1907, Nueva York copió la idea. Y la de Greenwich sigue cayendo, todos los días.",
+   "estilo": "Lego",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Esta noche en Nueva York baja una bola. Su origen no es una fiesta.",
+      "puntaje": 4.2
+     },
+     {
+      "texto": "La bola de Año Nuevo nació para los barcos.",
+      "puntaje": 3.7
+     },
+     {
+      "texto": "Hay una bola que cae todos los días a la una desde 1833.",
+      "puntaje": 3.6
+     }
+    ],
+    "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2026-12-30",
    "slot": "a",
