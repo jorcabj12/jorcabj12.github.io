@@ -1,13 +1,13 @@
 {
- "actualizado": "31/12 08:57",
+ "actualizado": "31/12 11:46",
  "stats": "Suscriptores: 80 | Vistas de Shorts (90 días): 134.655\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-31",
    "slot": "a",
    "hora": "13:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Diciembre no debería ser el mes 12 🤨 #shorts",
+   "caption": "Diciembre no debería ser el mes 12 🤨 Viene de decem: diez. El año romano empezaba en marzo y el invierno ni tenía meses con nombre ❄️ Mandáselo al que ya está con la sidra en el freezer 🍾 ¿Hoy termina el mes 10 o el 12? 👇 #diciembre #añonuevo #historia #niideache",
    "guion": "Diciembre no debería ser el mes 12. Su nombre dice 10. Viene de decem: diez. Pero ojo: el año romano empezaba en marzo. Septiembre, siete. Octubre, ocho. Noviembre, nueve. Y el invierno ni tenía meses con nombre. Después sumaron enero y febrero.",
    "estilo": "tipográfico",
    "panel": {
@@ -27,11 +27,11 @@
     ],
     "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
    },
-   "estado": "propuesto",
+   "estado": "listo",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-31-a.mp4"
   },
   {
    "fecha": "2026-12-31",
