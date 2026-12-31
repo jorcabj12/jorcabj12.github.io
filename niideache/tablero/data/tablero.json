@@ -1,6 +1,6 @@
 {
- "actualizado": "31/12 14:23",
- "stats": "Suscriptores: 80 | Vistas de Shorts (90 días): 134.655\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
+ "actualizado": "31/12 17:56",
+ "stats": "Suscriptores: 81 | Vistas de Shorts (90 días): 136.544\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2026-12-31",
@@ -37,9 +37,9 @@
    "fecha": "2026-12-31",
    "slot": "b",
    "hora": "19:00",
-   "titulo": "",
-   "caption": "",
-   "guion": "Anoche el Río de la Plata subió 2 metros en 5 horas. En Palermo llegó a 3,39. Pero el empujón fue el viento. La sudestada sopla del sudeste, desde el mar. Empuja el agua contra la costa y no la deja salir. Pronosticaban 1,40 más que la tabla de mareas.",
+   "titulo": "El Río de la Plata subió 2 metros en 5 horas 🌊 #shorts",
+   "caption": "Anoche el Río de la Plata subió 2 metros en 5 horas 🌊 En Palermo llegó a 3,39. El gran empujón: la sudestada, el viento que viene del mar y no deja salir el agua 🌬️ ¿Hasta dónde llegó en tu barrio? 👇 #riodelaplata #sudestada #clima #niideache",
+   "guion": "Anoche el Río de la Plata subió 2 metros en 5 horas. En Palermo, 3,39. Pero el empujón fue el viento. La sudestada viene del mar. Apila el agua en la costa y no la deja salir. Daban 1,40 sobre la marea normal.",
    "estilo": "isométrico",
    "panel": {
     "ganchos": [
@@ -62,7 +62,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2026-12-31-b.mp4"
   },
   {
    "fecha": "2026-12-31",
