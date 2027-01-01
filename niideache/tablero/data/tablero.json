@@ -1,5 +1,5 @@
 {
- "actualizado": "31/12 20:45",
+ "actualizado": "01/01 04:19",
  "stats": "Suscriptores: 81 | Vistas de Shorts (90 días): 136.544\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -89,7 +89,7 @@
     ],
     "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
    },
-   "estado": "producido",
+   "estado": "publicado YouTube: https://youtube.com/shorts/km5qyvK8G2E | Instagram: https://www.instagram.com/reel/DhoePaRSNaJ/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -187,96 +187,6 @@
    "aprobado": false,
    "cambio": "",
    "video": "videos/2026-12-30-d.mp4"
-  },
-  {
-   "fecha": "2026-12-29",
-   "slot": "a",
-   "hora": "13:00",
-   "titulo": "Las 12 uvas del 31 nacieron como una burla 🍇😂 #shorts",
-   "caption": "Las 12 uvas nacieron como una burla 🍇😂 En Madrid, a fines del 1800, el pueblo copió a los ricos que comían uvas con champán... para cargarlos. ¿Vos comés las 12? 👇 #añonuevo #12uvas #nochevieja #niideache",
-   "guion": "Las 12 uvas del 31 nacieron como una burla. En Madrid, los ricos comían uvas con champán. Pero el pueblo los miraba. Y fue a la Puerta del Sol a comer una por campanada. Para cargarlos. La burla pegó tanto que hoy la hacés vos.",
-   "estilo": "historias (caricatura animada)",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Las 12 uvas del 31 nacieron como una burla.",
-      "puntaje": 4.4
-     },
-     {
-      "texto": "¿Comés 12 uvas el 31? Te estás burlando de los ricos.",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "La tradición de las uvas empezó como un chiste en Madrid.",
-      "puntaje": 3.6
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/wGRSSf8nTCQ | Instagram: https://www.instagram.com/reel/Dhidvp5vv_g/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-29-a.mp4"
-  },
-  {
-   "fecha": "2026-12-29",
-   "slot": "b",
-   "hora": "19:00",
-   "titulo": "El lugar que festeja el Año Nuevo 17 horas antes que vos 🎆 #shorts",
-   "caption": "Hay un lugar que recibe el Año Nuevo 17 horas antes que nosotros 🎆 Kiritimati (Kiribati): a las 7 de la mañana del 31 ya brindan. Mandáselo al que a las 12 ya está dormido 😴 ¿Vos llegás despierto? 👇 #añonuevo #kiribati #husohorario #niideache",
-   "guion": "Un lugar recibe el Año Nuevo 17 horas antes que vos. Adiviná: ¿Japón, Australia o una isla? Ni Japón ni Australia. Kiritimati, en Kiribati. A las 7 del 31 de acá, allá ya brindan. ¿Los últimos? Dos islas sin nadie.",
-   "estilo": "glow sketch",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Hay un lugar que festeja el Año Nuevo 17 horas antes que vos.",
-      "puntaje": 4.3
-     },
-     {
-      "texto": "Mientras vos desayunás el 31, en una isla ya es 2027.",
-      "puntaje": 4.1
-     },
-     {
-      "texto": "¿Quién recibe el 2027 primero? No es Japón.",
-      "puntaje": 3.8
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/nuT37TX8cf4 | Instagram: https://www.instagram.com/reel/DhjHFMUCU6Z/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-29-b.mp4"
-  },
-  {
-   "fecha": "2026-12-29",
-   "slot": "d",
-   "hora": "21:00",
-   "titulo": "El corcho del brindis sale a 55 km/h 🍾 ¿Frío o tibio? #shorts",
-   "caption": "El corcho del brindis puede salir a 55 km/h 🍾💨 Y más rápido si la botella está tibia. Mandáselo al que destapa apuntando a la gente 👀 ¿Quién la destapa en tu casa? 👇 #añonuevo #ciencia #brindis #niideache",
-   "guion": "Este corcho puede salir a 55 kilómetros por hora. Adentro: hasta el triple que una rueda de auto. ¿Más rápido frío o tibio? Tibio, a 18 grados: 55. Frío, a 4 grados: 40. El pum se lleva casi todo: al corcho, el 5%.",
-   "estilo": "3D (three.js, datos físicos)",
-   "panel": {
-    "ganchos": [
-     {
-      "texto": "Este corcho puede salir a 55 kilómetros por hora.",
-      "puntaje": 4.2
-     },
-     {
-      "texto": "La botella del brindis tiene 3 veces la presión de la rueda del auto.",
-      "puntaje": 4.0
-     },
-     {
-      "texto": "¿Frío o tibio? Uno de los dos dispara el corcho más rápido.",
-      "puntaje": 3.9
-     }
-    ]
-   },
-   "estado": "publicado YouTube: https://youtube.com/shorts/y2JoXthPfok | Instagram: https://www.instagram.com/reel/DhjUpsGzSkq/",
-   "pausado": false,
-   "aprobado": false,
-   "cambio": "",
-   "video": "videos/2026-12-29-d.mp4"
   }
  ]
 }
