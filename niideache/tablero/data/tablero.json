@@ -1,5 +1,5 @@
 {
- "actualizado": "01/01 17:50",
+ "actualizado": "01/01 19:50",
  "stats": "Suscriptores: 81 | Vistas de Shorts (90 días): 137.542\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
@@ -58,7 +58,7 @@
     ],
     "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
    },
-   "estado": "propuesto",
+   "estado": "publicado YouTube: https://youtube.com/shorts/NgXnqioCKgQ | Instagram: https://www.instagram.com/reel/Dhq1gRKtQWX/",
    "pausado": false,
    "aprobado": false,
    "cambio": "",
@@ -68,8 +68,8 @@
    "fecha": "2027-01-01",
    "slot": "d",
    "hora": "21:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Con 2 manos contás hasta 99 🖐️🖐️ #shorts",
+   "caption": "¿Hasta cuánto contás con las dos manos? 🖐️🖐️ Con el chisanbop coreano, hasta 99: el pulgar vale 5 y la mano izquierda cuenta decenas 🤯 Probá hacer 73 y comentá 👇 #matematica #trucos #corea #niideache",
    "guion": "Con dos manos se cuenta hasta 99. Método coreano: chisanbop. El truco: el pulgar vale 5. Mano derecha, unidades: cada dedo 1. Mano izquierda, decenas: dedos 10, pulgar 50. Todas arriba: 50, 90, 95… ¡99!",
    "estilo": "números brillantes",
    "panel": {
@@ -93,7 +93,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2027-01-01-d.mp4"
   },
   {
    "fecha": "2026-12-31",
