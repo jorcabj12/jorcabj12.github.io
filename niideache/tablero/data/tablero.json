@@ -1,13 +1,13 @@
 {
- "actualizado": "01/01 08:57",
+ "actualizado": "01/01 11:48",
  "stats": "Suscriptores: 81 | Vistas de Shorts (90 días): 136.544\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
   {
    "fecha": "2027-01-01",
    "slot": "a",
    "hora": "13:00",
-   "titulo": "",
-   "caption": "",
+   "titulo": "Lo que hacen los daneses a las 12 🇩🇰🪑 #shorts",
+   "caption": "¿Qué hacen los daneses a las 12? 🇩🇰 Se suben a una silla y saltan al año nuevo 🪑 Y rompían platos en la puerta de sus amigos: más platos, más te querían 🍽️ ¿Vos saltaste anoche? 👇 #añonuevo #dinamarca #tradiciones #niideache",
    "guion": "¿Qué hacen los daneses a las 12? Adiviná antes que Coco. ¿Uvas o una silla? ¡La silla! Se suben y saltan al año nuevo. No saltar trae mala suerte. Y rompían platos en lo de sus amigos. Más platos rotos, más te querían.",
    "estilo": "juego/quiz",
    "panel": {
@@ -31,7 +31,7 @@
    "pausado": false,
    "aprobado": false,
    "cambio": "",
-   "video": ""
+   "video": "videos/2027-01-01-a.mp4"
   },
   {
    "fecha": "2027-01-01",
