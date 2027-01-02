@@ -1,7 +1,100 @@
 {
- "actualizado": "02/01 03:50",
+ "actualizado": "02/01 09:03",
  "stats": "Suscriptores: 83 | Vistas de Shorts (90 días): 137.542\nNivel 1 (fans): 500 subs [16%] + 3M vistas [4%]\nNivel 2 (anuncios): 1.000 subs [8%] + 10M vistas [1%] (antes del 1/2/2027; después 20M)",
  "reels": [
+  {
+   "fecha": "2027-01-02",
+   "slot": "a",
+   "hora": "13:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Enero lleva el nombre de un dios con dos caras. Jano. Y su templo tenía una regla rarísima. Pero ¿dos caras? Una al pasado, otra al futuro. Dios de los comienzos y de las puertas. Por eso en latín enero es Ianuarius. ¿La regla? En guerra, puertas abiertas. Casi nunca se cerraron.",
+   "estilo": "pizarrón",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Enero lleva el nombre de un dios con dos caras.",
+      "puntaje": 4.1
+     },
+     {
+      "texto": "Cada enero nombrás a un dios romano sin darte cuenta.",
+      "puntaje": 3.6
+     },
+     {
+      "texto": "Un dios miraba para atrás y para adelante a la vez. Es enero.",
+      "puntaje": 3.3
+     }
+    ],
+    "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2027-01-02",
+   "slot": "b",
+   "hora": "19:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Colapinto cerró el 2026 con 204 kilómetros en bici. Y el final es lo más Colapinto de todo. Pero no fue un paseo: cinco horas y trece minutos. Con tres ciclistas de elite y 442 metros de subida. ¿Promedio? Adiviná: tres, dos, uno… ¡39 por hora! ¿El final? Pidió cinco horas de siesta para llegar a las doce.",
+   "estilo": "flat vector",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Colapinto cerró el 2026 con 204 kilómetros en bici.",
+      "puntaje": 4.3
+     },
+     {
+      "texto": "Colapinto manejó un F1 todo el año y cerró con 204 km en bici.",
+      "puntaje": 3.9
+     },
+     {
+      "texto": "¿Cuánto tarda Colapinto en hacer 204 km sin motor?",
+      "puntaje": 3.7
+     }
+    ],
+    "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
+  {
+   "fecha": "2027-01-02",
+   "slot": "d",
+   "hora": "21:00",
+   "titulo": "",
+   "caption": "",
+   "guion": "Vos estuviste adentro de tu abuela. Posta. Y el último número asusta. Pero no entero: el óvulo del que saliste. Tu mamá ya lo tenía cuando era una beba en la panza de tu abuela. Las mujeres nacen con todos: entre uno y dos millones. ¿El que asusta? Al quinto mes de embarazo, esa beba tenía siete millones.",
+   "estilo": "minimal negro (tipo Dan Koe)",
+   "panel": {
+    "ganchos": [
+     {
+      "texto": "Vos estuviste adentro de tu abuela.",
+      "puntaje": 4.5
+     },
+     {
+      "texto": "Tu mamá tenía tu óvulo antes de nacer.",
+      "puntaje": 3.8
+     },
+     {
+      "texto": "Una beba de 5 meses de embarazo tiene 7 millones de algo.",
+      "puntaje": 3.4
+     }
+    ],
+    "panel": "15 perfiles de comentarios/panel.json (frena/entero/comentaría, 1-5)"
+   },
+   "estado": "propuesto",
+   "pausado": false,
+   "aprobado": false,
+   "cambio": "",
+   "video": ""
+  },
   {
    "fecha": "2027-01-01",
    "slot": "a",
